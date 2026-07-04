@@ -108,7 +108,7 @@ export const lunchRecipes = [
     image: null,
     emoji: "🌯",
     genre: "lunch",
-    restaurantPrice: 19,
+    restaurantPrice: 21,
     homeCost: 8,
     ingredients: [
       { name: "Turkey",          qty: "1 lb",     key: "turkey" },

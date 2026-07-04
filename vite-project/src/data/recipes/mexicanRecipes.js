@@ -47,7 +47,7 @@ export const mexicanRecipes = [
     name: "Chicken Quesadillas",
     image: null,
     emoji: "🫓",
-    restaurantPrice: 17,
+    restaurantPrice: 19,
     homeCost: 6,
     ingredients: [
       { name: "Chicken Breast", qty: "1 lb", key: "chicken breast" },
