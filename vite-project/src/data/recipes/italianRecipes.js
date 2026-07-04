@@ -32,7 +32,7 @@ export const italianRecipes = [
     ingredients: [
       { name: "Ground Beef", qty: "1 lb", key: "ground beef" },
       { name: "Spaghetti", qty: "1 box", key: "spaghetti" },
-      { name: "Pasta Sauce", qty: "1 jar", key: "pasta sauce" },
+      { name: "Pasta Sauce", qty: "3 cup", key: "pasta sauce" },
       { name: "Onion", qty: "1 whole", key: "onion" },
       { name: "Garlic", qty: "2 cloves", key: "garlic" },
       { name: "Parmesan", qty: "4 oz", key: "parmesan" },
@@ -53,7 +53,7 @@ export const italianRecipes = [
     homeCost: 10,
     ingredients: [
       { name: "Pasta", qty: "1 box", key: "pasta" },
-      { name: "Pasta Sauce", qty: "1 jar", key: "pasta sauce" },
+      { name: "Pasta Sauce", qty: "3 cup", key: "pasta sauce" },
       { name: "Mozzarella", qty: "8 oz", key: "mozzarella" },
       { name: "Parmesan", qty: "4 oz", key: "parmesan" },
       { name: "Ground Beef", qty: "1 lb", key: "ground beef" },
@@ -97,7 +97,7 @@ export const italianRecipes = [
     homeCost: 11,
     ingredients: [
       { name: "Chicken Breast", qty: "1.5 lb", key: "chicken breast" },
-      { name: "Pasta Sauce", qty: "1 jar", key: "pasta sauce" },
+      { name: "Pasta Sauce", qty: "3 cup", key: "pasta sauce" },
       { name: "Mozzarella", qty: "8 oz", key: "mozzarella" },
       { name: "Parmesan", qty: "4 oz", key: "parmesan" },
       { name: "Bread Crumbs", qty: "1 cup", key: "bread crumbs" },

@@ -72,7 +72,7 @@ export const americanRecipes = [
     homeCost: 7,
     ingredients: [
       { name: "Chicken Breast", qty: "1.5 lb", key: "chicken breast" },
-      { name: "BBQ Sauce", qty: "1 bottle", key: "bbq sauce" },
+      { name: "BBQ Sauce", qty: "36 tbsp", key: "bbq sauce" },
       { name: "Hamburger Buns", qty: "1 pack", key: "hamburger buns" },
       { name: "Coleslaw Mix", qty: "1 bag", key: "coleslaw mix" },
       { name: "Mayonnaise", qty: "1/4 cup", key: "mayonnaise" },

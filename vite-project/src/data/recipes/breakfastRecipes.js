@@ -56,7 +56,7 @@ export const breakfastRecipes = [
       { name: "Milk", qty: "1.5 cups", key: "milk" },
       { name: "Bacon", qty: "1 pack", key: "bacon" },
       { name: "Butter", qty: "2 tbsp", key: "butter" },
-      { name: "Maple Syrup", qty: "1 bottle", key: "maple syrup" },
+      { name: "Maple Syrup", qty: "24 tbsp", key: "maple syrup" },
     ],
     steps: [
       "Mix pancake batter.",

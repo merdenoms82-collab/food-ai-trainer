@@ -77,7 +77,7 @@ export const ingredientMaster = {
   "apple cider vinegar":{ id: "apple cider vinegar", base_unit: "cup", package_size: 2, package_price: 4.00 },
 
   // ── CANNED, JARRED & BROTH ───────────────────────────────────────────────
-  "pasta sauce":   { id: "pasta sauce",     base_unit: "jar",   package_size: 1,   package_price: 3.00 },
+  "pasta sauce":   { id: "pasta sauce",     base_unit: "cup",   package_size: 3,   package_price: 3.00 },
   "enchilada sauce":{ id: "enchilada sauce",base_unit: "can",   package_size: 1,   package_price: 2.50 },
   "sloppy joe sauce":{ id: "sloppy joe sauce",base_unit: "can", package_size: 1,   package_price: 2.00 },
   "tomato soup":   { id: "tomato soup",     base_unit: "can",   package_size: 1,   package_price: 1.50 },
@@ -94,8 +94,8 @@ export const ingredientMaster = {
   mayonnaise:      { id: "mayonnaise",      base_unit: "cup",   package_size: 4,   package_price: 5.50 },
   mustard:         { id: "mustard",         base_unit: "tbsp",  package_size: 24,  package_price: 2.50 },
   honey:           { id: "honey",           base_unit: "tbsp",  package_size: 16,  package_price: 6.00 },
-  "maple syrup":   { id: "maple syrup",     base_unit: "bottle",package_size: 1,   package_price: 8.00 },
-  "bbq sauce":     { id: "bbq sauce",       base_unit: "bottle",package_size: 1,   package_price: 3.50 },
+  "maple syrup":   { id: "maple syrup",     base_unit: "tbsp",  package_size: 24,  package_price: 8.00 },
+  "bbq sauce":     { id: "bbq sauce",       base_unit: "tbsp",  package_size: 36,  package_price: 3.50 },
   pickles:         { id: "pickles",         base_unit: "tbsp",  package_size: 32,  package_price: 3.50 },
   "soy sauce":     { id: "soy sauce",       base_unit: "tbsp",  package_size: 30,  package_price: 3.50 },
   "teriyaki sauce":{ id: "teriyaki sauce",  base_unit: "cup",   package_size: 2,   package_price: 4.00 },
