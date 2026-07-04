@@ -128,3 +128,41 @@ export const ingredientMaster = {
   "frozen berries":{ id: "frozen berries",  base_unit: "bag",   package_size: 1,   package_price: 4.50 },
   banana:          { id: "banana",          base_unit: "whole", package_size: 1,   package_price: 0.30 },
 };
+
+// Shelf-stable ingredients assumed already owned — cost $0 in preview pricing.
+// Exported so selectors.js and tooling scripts share one source of truth.
+export const PANTRY_STAPLE_IDS = new Set([
+  "spice",               // catches salt + black pepper via key mapping
+  "olive oil",
+  "butter",              // cooking fat — universally stocked even though it's dairy
+  "garlic powder",
+  "onion powder",
+  "cayenne pepper",
+  "red pepper flakes",
+  "nutmeg",
+  "basil",
+  "parsley",
+  "dill",
+  "mustard",
+  "mayonnaise",          // refrigerated but universally stocked condiment
+  "vinegar",
+  "apple cider vinegar",
+  "soy sauce",
+  "bbq sauce",
+  "tomato paste",
+  "adobo sauce",
+  "chipotle peppers",
+  "prepared horseradish",
+  "flour",
+  "sugar",
+  "honey",
+  "bread crumbs",
+]);
+
+// Recipe ingredient key → canonical ingredientMaster key.
+// Exported so selectors.js and tooling scripts share one source of truth.
+export const INGREDIENT_KEY_ALIASES = {
+  "chicken breast": "chicken",
+  "salt":           "spice",
+  "black pepper":   "spice",
+};

@@ -2,6 +2,7 @@
 // Read-only selectors. UI must not compute cost math.
 
 import { computeWeeklySavingsEngineV1, ingredientMaster } from "../engine/index.js";
+import { PANTRY_STAPLE_IDS, INGREDIENT_KEY_ALIASES } from "../engine/ingredientMaster.js";
 import { recipePresentationById } from "./recipePresentation.js";
 
 const DEFAULT_PORTIONS = 2;
@@ -22,12 +23,8 @@ function singularizeUnit(unit) {
 
 function getRecipeIngredientId(line) {
   const rawKey = normalizeKey(line?.ingredient_id ?? line?.key ?? "");
-
   if (!rawKey) return null;
-  if (rawKey === "chicken breast") return "chicken";
-  if (rawKey === "salt") return "spice";
-  if (rawKey === "black pepper") return "spice";
-  return rawKey;
+  return INGREDIENT_KEY_ALIASES[rawKey] ?? rawKey;
 }
 
 const UNSUPPORTED_NON_QUANTITATIVE_QTY = new Set([
@@ -77,35 +74,7 @@ const VOLUME_MEASURE_UNITS = new Set([
   "liters",
 ]);
 
-// Shelf-stable ingredients assumed to be already owned by any cooking household.
-// Engine injects 9999 units of each so net_required = 0 → $0 package cost.
-const PANTRY_STAPLE_IDS = new Set([
-  "spice",                 // catches salt + black pepper via key mapping
-  "olive oil",
-  "butter",                // cooking fat — universally stocked even though it's dairy
-  "garlic powder",
-  "onion powder",
-  "cayenne pepper",
-  "red pepper flakes",
-  "nutmeg",
-  "basil",
-  "parsley",
-  "dill",
-  "mustard",
-  "mayonnaise",            // refrigerated but universally stocked condiment
-  "vinegar",
-  "apple cider vinegar",
-  "soy sauce",
-  "bbq sauce",
-  "tomato paste",
-  "adobo sauce",
-  "chipotle peppers",
-  "prepared horseradish",
-  "flour",
-  "sugar",
-  "honey",
-  "bread crumbs",
-]);
+// PANTRY_STAPLE_IDS and INGREDIENT_KEY_ALIASES are imported from ingredientMaster.js above.
 
 function buildAutoStaplePantryItems() {
   return [...PANTRY_STAPLE_IDS]

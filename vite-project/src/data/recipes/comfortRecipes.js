@@ -70,7 +70,7 @@ export const comfortRecipes = [
     name: "Loaded Baked Potatoes",
     image: null,
     emoji: "🥔",
-    restaurantPrice: 16,
+    restaurantPrice: 18,
     homeCost: 5,
     ingredients: [
       { name: "Russet Potatoes", qty: "4 whole", key: "russet potatoes" },

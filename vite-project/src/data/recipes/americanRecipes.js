@@ -46,7 +46,7 @@ export const americanRecipes = [
     name: "Sloppy Joes",
     image: null,
     emoji: "🥪",
-    restaurantPrice: 17,
+    restaurantPrice: 22,
     homeCost: 6,
     ingredients: [
       { name: "Ground Beef", qty: "1 lb", key: "ground beef" },
