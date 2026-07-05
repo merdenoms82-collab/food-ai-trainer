@@ -1,0 +1,121 @@
+[
+  {
+    "id": "r_italian_stuffed_peppers",
+    "name": "Italian Stuffed Peppers",
+    "emoji": "🫑",
+    "restaurantPrice": 24,
+    "homeCost": null,
+    "ingredients": [
+      { "name": "Bell Peppers",   "qty": "4 whole", "key": "bell peppers"   },
+      { "name": "Ground Beef",    "qty": "0.75 lb", "key": "ground beef"    },
+      { "name": "Rice",           "qty": "1 cup",   "key": "rice"           },
+      { "name": "Diced Tomatoes", "qty": "1 can",   "key": "diced tomatoes" },
+      { "name": "Mozzarella",     "qty": "4 oz",    "key": "mozzarella"     },
+      { "name": "Parmesan",       "qty": "2 oz",    "key": "parmesan"       },
+      { "name": "Garlic",         "qty": "3 cloves","key": "garlic"         },
+      { "name": "Basil",          "qty": "2 tbsp",  "key": "basil"          },
+      { "name": "Tomato Paste",   "qty": "2 tbsp",  "key": "tomato paste"   }
+    ],
+    "steps": [
+      "Cook rice until just done and set aside.",
+      "Brown ground beef with minced garlic; drain fat.",
+      "Stir in diced tomatoes, tomato paste, basil, and cooked rice; season with salt and pepper.",
+      "Slice tops off peppers and remove seeds; fill each with the beef-rice mixture.",
+      "Top with mozzarella and parmesan; bake at 375°F for 35–40 minutes until peppers are tender and cheese is golden."
+    ]
+  },
+  {
+    "id": "r_chicken_cacciatore",
+    "name": "Chicken Cacciatore",
+    "emoji": "🍗",
+    "restaurantPrice": 24,
+    "homeCost": null,
+    "ingredients": [
+      { "name": "Chicken",          "qty": "1.5 lb",  "key": "chicken"          },
+      { "name": "Bell Peppers",     "qty": "2 whole", "key": "bell peppers"     },
+      { "name": "Onion",            "qty": "1 whole", "key": "onion"            },
+      { "name": "Crushed Tomatoes", "qty": "1 can",   "key": "crushed tomatoes" },
+      { "name": "Garlic",           "qty": "4 cloves","key": "garlic"           },
+      { "name": "White Wine",       "qty": "0.5 cup", "key": "white wine"       }
+    ],
+    "steps": [
+      "Season chicken pieces with salt and pepper; brown in olive oil over medium-high heat, 3–4 minutes per side.",
+      "Remove chicken and sauté sliced onion and bell peppers in the same pan until softened.",
+      "Add minced garlic and cook 30 seconds, then pour in white wine and simmer until reduced by half.",
+      "Stir in crushed tomatoes; nestle chicken back into the sauce.",
+      "Cover and braise over low heat 25–30 minutes until chicken is cooked through and sauce has thickened."
+    ]
+  },
+  {
+    "id": "r_pasta_fagioli",
+    "name": "Pasta Fagioli",
+    "emoji": "🍲",
+    "restaurantPrice": 18,
+    "homeCost": null,
+    "ingredients": [
+      { "name": "Pasta",            "qty": "1 box",   "key": "pasta"            },
+      { "name": "Black Beans",      "qty": "1 can",   "key": "black beans"      },
+      { "name": "Kidney Beans",     "qty": "1 can",   "key": "kidney beans"     },
+      { "name": "Crushed Tomatoes", "qty": "1 can",   "key": "crushed tomatoes" },
+      { "name": "Chicken Broth",    "qty": "2 cup",   "key": "chicken broth"    },
+      { "name": "Onion",            "qty": "1 whole", "key": "onion"            },
+      { "name": "Garlic",           "qty": "4 cloves","key": "garlic"           },
+      { "name": "Carrots",          "qty": "0.25 lb", "key": "carrots"          },
+      { "name": "Celery",           "qty": "2 stalk", "key": "celery"           }
+    ],
+    "steps": [
+      "Sauté diced onion, carrots, and celery in olive oil over medium heat until softened, 5 minutes.",
+      "Add minced garlic and cook 30 seconds, then stir in crushed tomatoes and chicken broth.",
+      "Add both beans and bring to a simmer; cook 15 minutes.",
+      "Stir in pasta and cook until al dente, about 8 minutes.",
+      "Season with salt, pepper, and a drizzle of olive oil; serve with parmesan on the side."
+    ]
+  },
+  {
+    "id": "r_italian_wedding_soup",
+    "name": "Italian Wedding Soup",
+    "emoji": "🍜",
+    "restaurantPrice": 20,
+    "homeCost": null,
+    "ingredients": [
+      { "name": "Ground Beef",   "qty": "0.75 lb",  "key": "ground beef"   },
+      { "name": "Chicken Broth", "qty": "4 cup",    "key": "chicken broth" },
+      { "name": "Macaroni",      "qty": "1 box",    "key": "macaroni"      },
+      { "name": "Carrots",       "qty": "0.25 lb",  "key": "carrots"       },
+      { "name": "Onion",         "qty": "1 whole",  "key": "onion"         },
+      { "name": "Garlic",        "qty": "3 cloves", "key": "garlic"        },
+      { "name": "Eggs",          "qty": "1 whole",  "key": "eggs"          },
+      { "name": "Parmesan",      "qty": "2 oz",     "key": "parmesan"      },
+      { "name": "Bread Crumbs",  "qty": "0.25 cup", "key": "bread crumbs"  }
+    ],
+    "steps": [
+      "Mix ground beef, egg, bread crumbs, half the parmesan, salt, and pepper; roll into small meatballs.",
+      "Bring chicken broth to a simmer with diced onion, carrots, and minced garlic.",
+      "Drop meatballs into the simmering broth and cook 8 minutes.",
+      "Add macaroni and cook until al dente, about 8 more minutes.",
+      "Ladle into bowls and top with remaining parmesan."
+    ]
+  },
+  {
+    "id": "r_chicken_florentine",
+    "name": "Chicken Florentine",
+    "emoji": "🍝",
+    "restaurantPrice": 24,
+    "homeCost": null,
+    "ingredients": [
+      { "name": "Chicken",      "qty": "1.5 lb",  "key": "chicken"      },
+      { "name": "Heavy Cream",  "qty": "1 cup",   "key": "heavy cream"  },
+      { "name": "White Wine",   "qty": "0.5 cup", "key": "white wine"   },
+      { "name": "Parmesan",     "qty": "3 oz",    "key": "parmesan"     },
+      { "name": "Pasta",        "qty": "1 box",   "key": "pasta"        },
+      { "name": "Garlic",       "qty": "4 cloves","key": "garlic"       }
+    ],
+    "steps": [
+      "Cook pasta until al dente; drain and reserve a splash of pasta water.",
+      "Season chicken; sear in olive oil over medium-high heat 5–6 minutes per side until golden; set aside.",
+      "In the same pan, sauté minced garlic 30 seconds, then deglaze with white wine.",
+      "Pour in heavy cream; simmer until slightly thickened, 3–4 minutes.",
+      "Stir in grated parmesan, slice the chicken, and serve over pasta with the cream sauce."
+    ]
+  }
+]
