@@ -1,14 +1,14 @@
 /**
  * Recipe generation pipeline.
- * Run: node scripts/generate-recipes.mjs --category american --count 2 --batch 001
+ * Run: node scripts/generate-recipes.mjs --category american --count 5 --batch 001
  *
- * callLLM() is STUBBED. Replace its body with a real Anthropic SDK call when ready.
  * Generated recipes are staged to src/data/recipes/generated/batch-{NNN}.js for
  * human review. Category-file promotion is a separate manual step.
  */
 
-import { ingredientMaster, PANTRY_STAPLE_IDS } from "../src/engine/ingredientMaster.js";
-import { recipeSeed }                           from "../src/data/recipeSeed.js";
+import Anthropic                                 from "@anthropic-ai/sdk";
+import { ingredientMaster, PANTRY_STAPLE_IDS }  from "../src/engine/ingredientMaster.js";
+import { recipeSeed }                            from "../src/data/recipeSeed.js";
 import { validateBatch, computeAfter, singularize, roundMoney }
   from "../src/engine/recipeValidator.js";
 import { writeFileSync, mkdirSync, readFileSync } from "fs";
@@ -30,6 +30,7 @@ function parseArgs() {
     category: get("--category", "american"),
     count:    Math.max(1, parseInt(get("--count", "1"), 10)),
     batch:    get("--batch", "001"),
+    fromFile: get("--from-file", null),
   };
 }
 
@@ -69,57 +70,30 @@ function buildPrompt(category, existingIds) {
     .replace("{{EXISTING_IDS}}", () => idList);
 }
 
-// ── LLM call (STUBBED) ─────────────────────────────────────────────────────────
-// Replace this function body with a real Anthropic SDK call, e.g.:
-//   import Anthropic from "@anthropic-ai/sdk";
-//   const client = new Anthropic();
-//   const msg = await client.messages.create({ model: "claude-opus-4-8", ... });
-//   return msg.content[0].text;
+// ── LLM call ───────────────────────────────────────────────────────────────────
 
-let _stubIndex = 0;
+let _client;
+function getClient() {
+  if (!_client) {
+    if (!process.env.ANTHROPIC_API_KEY) {
+      throw new Error(
+        "ANTHROPIC_API_KEY is not set.\n" +
+        "Set it with: export ANTHROPIC_API_KEY=sk-ant-..."
+      );
+    }
+    _client = new Anthropic();
+  }
+  return _client;
+}
 
-const STUB_VALID = JSON.stringify({
-  id:              "r_classic_grilled_chicken",
-  name:            "Classic Grilled Chicken",
-  emoji:           "🍗",
-  restaurantPrice: 22,
-  homeCost:        null,
-  ingredients: [
-    { name: "Chicken",      qty: "2 lb",       key: "chicken"   },
-    { name: "Olive Oil",    qty: "2 tbsp",     key: "olive oil" },
-    { name: "Garlic",       qty: "3 cloves",   key: "garlic"    },
-    { name: "Lemon",        qty: "1 whole",    key: "lemon"     },
-    { name: "Salt",         qty: "to taste",   key: "spice"     },
-    { name: "Black Pepper", qty: "to taste",   key: "spice"     },
-  ],
-  steps: [
-    "Marinate chicken in olive oil, garlic, and lemon juice for 30 minutes.",
-    "Preheat grill to medium-high heat.",
-    "Grill chicken 6–7 minutes per side until cooked through.",
-    "Rest for 5 minutes before serving.",
-  ],
-});
-
-// Deliberately invalid: "ancient grain" is not in ingredientMaster.
-const STUB_INVALID = JSON.stringify({
-  id:              "r_mystery_bowl",
-  name:            "Mystery Bowl",
-  emoji:           "🥣",
-  restaurantPrice: 15,
-  homeCost:        null,
-  ingredients: [
-    { name: "Chicken",      qty: "1 lb",   key: "chicken"      },
-    { name: "Ancient Grain", qty: "1 cup", key: "ancient grain" },
-  ],
-  steps: [
-    "Cook the chicken.",
-    "Serve over ancient grain.",
-  ],
-});
-
-async function callLLM(_prompt) {
-  // Alternates valid / invalid so the smoke test exercises both filing and rejection.
-  return _stubIndex++ % 2 === 0 ? STUB_VALID : STUB_INVALID;
+async function callLLM(prompt) {
+  const msg = await getClient().messages.create({
+    model:      "claude-haiku-4-5-20251001",
+    max_tokens: 1024,
+    system:     "Output exactly one raw JSON object. No prose, no markdown fences, no commentary.",
+    messages:   [{ role: "user", content: prompt }],
+  });
+  return msg.content[0].text;
 }
 
 // ── Response parsing ───────────────────────────────────────────────────────────
@@ -242,10 +216,7 @@ function printReport(collected, batchPath) {
 // ── Main ───────────────────────────────────────────────────────────────────────
 
 async function main() {
-  const { category, count, batch } = parseArgs();
-
-  console.log(`\nGenerating ${count} recipe(s) | category: ${category} | batch: ${batch}`);
-  console.log(`[STUB MODE — callLLM() is hardcoded; wire real SDK before first real batch]\n`);
+  const { category, count, batch, fromFile } = parseArgs();
 
   const existingRecipes = recipeSeed;
   const staged          = [];   // { recipe, sanity } — passed recipes only
@@ -253,30 +224,57 @@ async function main() {
   const seenIds         = new Set(recipeSeed.map(r => r.id));
   const collected       = [];
 
-  for (let i = 0; i < count; i++) {
-    console.log(`  [${i + 1}/${count}] Generating...`);
+  // ── File mode: read pre-authored recipes, skip LLM ──────────────────────────
+  if (fromFile) {
+    const raw   = readFileSync(resolve(process.cwd(), fromFile), "utf8");
+    const list  = JSON.parse(raw);
+    const queue = Array.isArray(list) ? list : [list];
+    console.log(`\nProcessing ${queue.length} recipe(s) from file: ${fromFile} | batch: ${batch}\n`);
 
-    const prompt = buildPrompt(category, [...seenIds]);
-    const raw    = await callLLM(prompt);
-    const recipe = parseResponse(raw);
+    for (let i = 0; i < queue.length; i++) {
+      const recipe = queue[i];
+      console.log(`  [${i + 1}/${queue.length}] ${recipe.name ?? `Recipe ${i + 1}`}`);
 
-    if (!recipe) {
-      collected.push({ parseError: `Recipe ${i + 1}: failed to parse LLM response` });
-      continue;
+      recipe.homeCost = roundMoney(computeAfter(recipe.ingredients ?? []).total);
+      const sanity = sanityCheck(recipe.restaurantPrice, recipe.homeCost);
+      const result = validateBatch([recipe], [...existingRecipes, ...stagedRecipes]);
+
+      collected.push({ recipe, result, sanity });
+
+      if (result.passed) {
+        staged.push({ recipe, sanity });
+        stagedRecipes.push(recipe);
+        if (recipe.id) seenIds.add(recipe.id);
+      }
     }
 
-    // Compute homeCost from master; inject before validateBatch (savings check uses it).
-    recipe.homeCost = roundMoney(computeAfter(recipe.ingredients ?? []).total);
+  // ── LLM mode: generate via API (requires ANTHROPIC_API_KEY) ─────────────────
+  } else {
+    console.log(`\nGenerating ${count} recipe(s) | category: ${category} | batch: ${batch}\n`);
 
-    const sanity = sanityCheck(recipe.restaurantPrice, recipe.homeCost);
-    const result = validateBatch([recipe], [...existingRecipes, ...stagedRecipes]);
+    for (let i = 0; i < count; i++) {
+      console.log(`  [${i + 1}/${count}] Generating...`);
 
-    collected.push({ recipe, result, sanity });
+      const prompt = buildPrompt(category, [...seenIds]);
+      const raw    = await callLLM(prompt);
+      const recipe = parseResponse(raw);
 
-    if (result.passed) {
-      staged.push({ recipe, sanity });
-      stagedRecipes.push(recipe);
-      if (recipe.id) seenIds.add(recipe.id);
+      if (!recipe) {
+        collected.push({ parseError: `Recipe ${i + 1}: failed to parse LLM response` });
+        continue;
+      }
+
+      recipe.homeCost = roundMoney(computeAfter(recipe.ingredients ?? []).total);
+      const sanity = sanityCheck(recipe.restaurantPrice, recipe.homeCost);
+      const result = validateBatch([recipe], [...existingRecipes, ...stagedRecipes]);
+
+      collected.push({ recipe, result, sanity });
+
+      if (result.passed) {
+        staged.push({ recipe, sanity });
+        stagedRecipes.push(recipe);
+        if (recipe.id) seenIds.add(recipe.id);
+      }
     }
   }
 

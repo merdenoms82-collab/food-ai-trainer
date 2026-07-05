@@ -19,6 +19,16 @@ Set restaurantPrice to a realistic US restaurant menu price (integer, USD).
 Use your real-world knowledge of what restaurants charge — do not anchor to ingredient cost.
 The pipeline will compute the home cost independently.
 
+Category → range mapping:
+  italian, mexican, american, asian, comfort → protein main  ($18–$30)
+  breakfast, lunch                           → breakfast/lunch ($12–$20)
+  side                                       → side / salad   ($8–$14)
+  sauce                                      → sauce / condiment ($6–$10)
+
+Within your category's band, use dish-level judgment: a meatless or simple
+dish (mac & cheese, bean bowl) belongs at the low end of its band or may fit
+a lighter category — do not default every dish to the top of the range.
+
 Category price ranges (realistic targets, not strict limits):
   sauce / condiment   $6–$10
   side / salad        $8–$14
@@ -42,15 +52,14 @@ Category price ranges (realistic targets, not strict limits):
 3. Keys whose base_unit is "whole": write a bare number ("2") or "N whole".
    Example: lemon → "1" or "1 whole", not "1 ea" or "1 unit".
 
-4. Non-quantitative markers are valid for any ingredient but produce $0 cost:
-   "to taste", "pinch", "dash", "as needed"
-   Use these only for truly open-ended seasoning lines (salt, pepper, spice-type keys).
+4. Use "to taste", "pinch", "dash", or "as needed" for spice-type seasoning
+   lines only — they parse correctly but produce $0 cost.
 
 5. NEVER use a unit that is not the base_unit for that key.
    Common failure modes:
      ✗ "1 tsp" for mustard     (base_unit tbsp) → use "1/3 tbsp"
      ✗ "1 oz"  for chicken     (base_unit lb)   → use "0.0625 lb" or round up
-     ✗ "1 cup" for apple cider vinegar (base_unit cup) is fine — that IS the base unit
+     ✓ "1 cup" for apple cider vinegar (base_unit cup) is fine — that IS the base unit
      ✗ "1 tsp" for apple cider vinegar (base_unit cup) → use "1/48 cup" or "to taste"
 
 [KEY RULES]
