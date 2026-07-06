@@ -4,6 +4,7 @@
 import { computeWeeklySavingsEngineV1, ingredientMaster } from "../engine/index.js";
 import { PANTRY_STAPLE_IDS, INGREDIENT_KEY_ALIASES } from "../engine/ingredientMaster.js";
 import { recipePresentationById } from "./recipePresentation.js";
+import { recipePhotoUrls } from "../data/recipePhotos.js";
 
 const DEFAULT_PORTIONS = 2;
 
@@ -917,7 +918,8 @@ function adaptRecipeForSelectionCard(recipe, state) {
   const presentationTitle = String(presentation.title ?? "").trim();
   const recipeName = String(recipe?.name ?? "").trim();
 
-  const presentationImageUrl = String(presentation.image_url ?? "").trim();
+  const presentationImageUrl =
+    recipePhotoUrls[recipe?.id] ?? String(presentation.image_url ?? "").trim();
   const recipeImage = String(recipe?.image ?? "").trim();
 
   const previewPortions = getPreviewPortionsFromState(state, recipe?.id);

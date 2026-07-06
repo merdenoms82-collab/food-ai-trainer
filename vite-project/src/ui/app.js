@@ -14,6 +14,7 @@ import { GUIDED_PANTRY_CATALOG } from "../data/pantryCatalog.js";
 import { pantryStaplesDatabase } from "../data/pantryStaples.js";
 import { recipeSeed } from "../data/recipeSeed.js";
 import { recipePresentationById } from "../state/recipePresentation.js";
+import { recipePhotoUrls } from "../data/recipePhotos.js";
 
 /* =========================================================
    DarsNest AI Kitchen OS — app.js
@@ -1835,7 +1836,8 @@ function renderRecipeExecutionScreen(r, { forDay = null, forMealSlot = null, por
     ? `<span class="rd-save-badge">Save ${escapeHtml(money(savings))} per recipe</span>`
     : "";
 
-  const heroImageUrl = recipePresentationById[r.id]?.image_url || "";
+  const heroImageUrl =
+    recipePhotoUrls[r.id] ?? recipePresentationById[r.id]?.image_url ?? "";
 
   return `
     <div class="rd-screen">
