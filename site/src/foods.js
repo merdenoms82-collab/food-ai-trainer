@@ -129,7 +129,14 @@ Object.assign(MASTER,{"oranges":{"u":"whole","s":4,"p":3.5,"a":"Produce","l":21}
 "chia seeds":{"u":"tbsp","s":28,"p":5,"a":"Cupboard"},
 "yeast":{"u":"packet","s":3,"p":2,"a":"Cupboard"},
 "bread flour":{"u":"cup","s":18,"p":5,"a":"Cupboard"},
-"molasses":{"u":"tbsp","s":24,"p":4,"a":"Cupboard","st":1}});
+"molasses":{"u":"tbsp","s":24,"p":4,"a":"Cupboard","st":1},
+"lunch meat":{"u":"pack","s":1,"p":5,"a":"Meat","l":5},
+"bologna":{"u":"pack","s":1,"p":3,"a":"Meat","l":7},
+"string cheese":{"u":"pack","s":1,"p":5,"a":"Dairy","l":30},
+"mac and cheese":{"u":"box","s":1,"p":1.5,"a":"Cupboard"},
+"potato chips":{"u":"bag","s":1,"p":4,"a":"Cupboard"},
+"ranch dressing":{"u":"bottle","s":1,"p":3.5,"a":"Cupboard","st":1},
+"taco seasoning":{"u":"packet","s":1,"p":1,"a":"Cupboard","st":1}});
 const ART={"oranges":["tangerine"],
 "clementines":["tangerine"],
 "grapes":["grapes"],
