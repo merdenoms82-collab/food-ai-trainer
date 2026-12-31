@@ -1,4 +1,4 @@
-name: Deploy Vite to GitHub Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
@@ -24,33 +24,14 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-          cache-dependency-path: vite-project/package-lock.json
-
-      - name: Install
-        working-directory: vite-project
-        run: npm ci
-
+      # "trial" hides the site from search engines. Use "public" once the owner's name and email are in site/src/pages.js
       - name: Build
-        working-directory: vite-project
-        run: npm run build
-
-      - name: Disable Jekyll
-        run: touch vite-project/dist/.nojekyll
-
-      - name: Debug dist contents
-        run: |
-          ls -la vite-project/dist
-          ls -la vite-project/dist/assets || true
+        run: python3 -I site/build.py trial _site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: vite-project/dist
+          path: _site
 
   deploy:
     environment:
