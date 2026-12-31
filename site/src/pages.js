@@ -7,7 +7,7 @@ const WHO=OWNER.name||'its owner',MAIL=OWNER.email?`<a href="mailto:${OWNER.emai
 const PAGES={
 privacy:`<h1>Privacy</h1><p class="dim">${SINCE}</p>
 <p>DarsNest is run by ${WHO}. ${MAIL?`Questions: ${MAIL}.`:'Questions: ask the person who sent you the link.'}</p>
-<h2>What is saved</h2><p>Your pantry, household size, food choices and allergies, meal plan, budget, notes and recipes are stored in your browser, on your own device. We do not receive them, and there are no accounts.</p>
+<h2>What is saved</h2><p>Your pantry, household size, food choices and allergies, meal plan, budget, notes and recipes are stored in your browser, on your own device. We do not receive them, and there are no accounts. The browser also keeps a copy of DarsNest’s own pages and pictures, so it opens without a connection.</p>
 <h2>What others can see</h2><p>Our web host, GitHub Pages, receives your internet address and basic browser details when the app loads, as any website’s host does. We do not use ads or tracking, and we do not sell or share personal information. Because we do not track you, the app does not respond differently to “Do Not Track” signals.</p>
 <h2>Links</h2><p>Recipe and photo links open other websites, which have their own privacy rules.</p>
 <h2>Deleting your information</h2><p>Tap the people button at the top, then <b>Backup and delete</b>, then <b>Delete everything</b>. Clearing this site’s data in your browser does the same. A backup you saved stays wherever you put it until you delete it.</p>
