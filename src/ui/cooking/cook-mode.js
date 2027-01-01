@@ -12,7 +12,7 @@ import { $, closeDialog, dialogs, openDialog, render } from '../../lib/dom.js';
 import { html } from '../../lib/html.js';
 import { dollars, listWords } from '../../lib/text.js';
 import { household, markUndo, sideStorage } from '../../state/store.js';
-import { conflictFlag, labelNote, progressBar, servings } from '../components.js';
+import { conflictFlag, labelNote, mixJar, progressBar, servings } from '../components.js';
 import { on } from '../events.js';
 import { nestPicture } from '../nest-picture.js';
 import { refresh } from '../screen.js';
@@ -47,6 +47,7 @@ function preparations(recipe) {
   const { avoid, alsoAvoid } = household();
   return html`
     <p class="muted">Get out: ${listWords(ingredients)}</p>
+    ${recipe.jar && mixJar(recipe.jar)}
     ${(avoid.length > 0 || alsoAvoid) && labelNote(recipe)}
   `;
 }

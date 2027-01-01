@@ -10,7 +10,7 @@ export const TERMS_VERSION = '1';
 /** Kitchens are saved under this key. Changing it would lose them. */
 export const STORAGE_KEY = 'darsnest-kitchen-1';
 
-/** The day recipe ratings were last checked against their sources. */
+/** The day recipe ratings were last checked, for recipes that do not carry their own date. */
 export const RATINGS_CHECKED = 'December 29, 2026';
 
 /** One dinner a week in place of takeout, at a low guess for a plate. The household can change both. */

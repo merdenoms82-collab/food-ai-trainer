@@ -81,6 +81,16 @@
   font-size: 17px;
 }
 
+.jar-list {
+  display: grid;
+  gap: 6px;
+  padding-left: 22px;
+}
+
+ul.jar-list {
+  list-style: disc;
+}
+
 .recipe-source {
   display: grid;
   gap: 8px;

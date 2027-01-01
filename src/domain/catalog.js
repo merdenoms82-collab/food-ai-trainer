@@ -125,7 +125,8 @@ export function syncFamilyRecipes({ familyRecipes, customFoods }) {
   }
 }
 
-export const isSideDish = (recipe) => recipe.category === 'side' || recipe.category === 'sauce';
+/** Goes with a dinner, and is never one by itself. */
+export const isSideDish = ({ category }) => ['side', 'sauce', 'dessert'].includes(category);
 export const isMainDish = (recipe) => !isSideDish(recipe) && recipe.category !== 'breakfast';
 export const usesFood = (recipe, food) => recipe.ingredients.some((item) => item.food === food);
 export const amountOf = (recipe, food) =>

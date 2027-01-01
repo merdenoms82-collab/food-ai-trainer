@@ -176,4 +176,20 @@ export const recipeChanges = {
       note: 'without the sour cream',
     },
   ],
+  r_carrot_cake_mix_jar: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [['Fold in the carrots and the walnuts.', 'Fold in the carrots.']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_apple_oatmeal_mix_jar: [
+    {
+      without: 'nuts',
+      drop: ['Chopped Walnuts, optional'],
+      steps: [[' Top with the walnuts.', '']],
+      note: 'without the walnuts',
+    },
+  ],
 };
