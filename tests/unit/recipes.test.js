@@ -1,5 +1,6 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { findAllergens } from '../../src/domain/allergens.js';
 import { foods, recipes } from '../../src/domain/catalog.js';
 import { temperaturesFor } from '../../src/domain/temperatures.js';
 
@@ -20,6 +21,16 @@ describe('the recipe collection', () => {
     expect(recipe.photo.credit).toBeTruthy();
     expect(existsSync(photoFile(recipe.id))).toBe(true);
   });
+
+  it.each(recipes.map((recipe) => [recipe.id, recipe]))(
+    '%s names no allergen in its steps that its ingredients leave out',
+    (_, recipe) => {
+      const fromIngredients = findAllergens({ ...recipe, steps: [] }, foods);
+      expect([...recipe.allergens].filter((allergen) => !fromIngredients.has(allergen))).toEqual(
+        [],
+      );
+    },
+  );
 
   it('gives a safe temperature for poultry', () => {
     const roast = recipes.find(({ id }) => id === 'r_baked_drumsticks');

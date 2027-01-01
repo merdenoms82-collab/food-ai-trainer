@@ -64,11 +64,12 @@ export default [
       },
     ],
     steps: [
-      'Cook the sliced mushrooms in 1 tbsp oil over medium about 5 minutes. Season and set aside.',
-      'Whisk the eggs with 2 tbsp sour cream, 1/4 tsp salt and a little pepper. Stir in the ham.',
-      'Scramble in the butter about 3 minutes, until just set. Cook the eggs until the yolk and white are firm.',
-      'Spread each tortilla with sour cream. Fill with eggs, cheese, mushrooms and tomato and roll tightly.',
-      'Brown the burritos in 2 tbsp oil over medium, 2 minutes a side. Heat the ham to 165°F.',
+      'Slice the mushrooms, dice the tomato and ham and grate the mozzarella. Cook the mushrooms in 1 tbsp of the oil in a large nonstick skillet over medium heat about 5 minutes, until golden. Season with a little salt and move them to a plate.',
+      'Whisk the eggs with 2 tbsp of the sour cream, 1/4 tsp salt and a little pepper until smooth. Stir in the ham.',
+      'Melt the butter in the same skillet over medium heat. Pour in the eggs and push them gently across the pan with a spatula for about 3 minutes, until no liquid egg is left. Cook the eggs until the yolk and white are firm. Heat the ham to 165°F.',
+      "Warm the tortillas a few seconds each, so they don't crack. Spread them with the rest of the sour cream.",
+      'Spoon the eggs, cheese, mushrooms and tomato down the middle, leaving room at the ends. Fold in the two sides, then roll up tightly from the bottom.',
+      'Wipe out the skillet and heat the last 2 tbsp oil over medium heat. Set the burritos in seam side down and cook about 2 minutes a side, until golden and crisp.',
     ],
     temperatures: [
       {
@@ -147,11 +148,12 @@ export default [
       },
     ],
     steps: [
-      'Grate the potatoes, wring them dry in a clean towel and mix with the onion powder.',
-      'Heat 1 tbsp each oil and butter in a 10-inch skillet over medium. Spread the potatoes about 1/3 inch thick and season.',
-      'Cook 6 minutes without touching. Flip, season and add the rest of the oil and butter around the edges.',
-      'Cook 6 minutes more, until golden.',
-      'Serve with eggs and bacon. Cook the eggs until the yolk and white are firm.',
+      'Peel the potatoes if you like and grate them on the large holes of a grater. Wrap them in a clean kitchen towel and wring hard over the sink until no more water comes out. Dry potatoes are what makes them crisp. Mix in the onion powder.',
+      'Start the bacon in a separate skillet over medium heat, turning it now and then until crisp. Drain it on paper towels. Leave a little of the fat in the pan for the eggs.',
+      'Heat 1 tbsp each of the oil and butter in a 10-inch skillet over medium heat. Spread the potatoes in an even layer about 1/3 inch thick and sprinkle with salt and pepper.',
+      'Cook 6 minutes without touching them, until the underside is deep golden.',
+      'Cut into quarters and flip each piece. Season again and add the other 1 tbsp each oil and butter around the edges, so it runs underneath. Cook 6 minutes more, until golden and crisp.',
+      'Fry the eggs in the bacon fat over medium heat. Cook the eggs until the yolk and white are firm. Serve it all together with the chives.',
     ],
     temperatures: [
       {
@@ -241,11 +243,13 @@ export default [
       },
     ],
     steps: [
-      'Cook the bacon and keep it warm. Whisk the flour, sugar, baking powder, baking soda and 1/4 tsp salt.',
-      'Whisk the buttermilk, eggs and vanilla. Fold into the dry mix until just wet. Gently whisk in the melted butter.',
-      'Heat an oiled skillet over medium.',
-      'Pour 1/4 cup batter for each pancake. Cook about 3 minutes a side, flipping once the bubbles pop.',
-      'Keep warm in a 200°F oven. Serve with syrup and bacon.',
+      'Cook the bacon in a skillet over medium heat, turning it now and then, until crisp. Keep it warm on a tray in a 200°F oven. Melt the butter and let it cool a little.',
+      'In a large bowl, whisk the flour, sugar, baking powder, baking soda and 1/4 tsp salt.',
+      'In a second bowl, whisk the buttermilk, eggs and vanilla. Pour it into the flour mix and fold just until no dry flour shows. Gently whisk in the melted butter. Lumps are fine, and overmixing makes flat, tough pancakes.',
+      'Heat a large nonstick skillet over medium heat and wipe it with a little oil. A drop of water should sizzle.',
+      'Pour in 1/4 cup batter for each pancake, leaving room to spread. Cook about 3 minutes, until bubbles on top pop and stay open and the edges look dry.',
+      'Flip once and cook about 3 minutes more, until golden and springy. Turn the heat down if they brown before the middle is done.',
+      'Keep them warm in the oven while you cook the rest. Serve with the syrup and bacon.',
     ],
     prep: {
       dryMix: 'Measure the dry pancake mix into a jar',
@@ -303,10 +307,10 @@ export default [
       },
     ],
     steps: [
-      'Put the oats, brown sugar, cinnamon, chia seeds and a pinch of salt in a jar.',
-      'Add the milk and stir well so nothing clumps.',
-      'Cover and chill about 8 hours, or up to 12.',
-      'Top with berries and eat cold.',
+      'Put the oats, brown sugar, cinnamon, chia seeds and a pinch of salt in a jar or container with a lid. Stir, so the chia seeds are spread out.',
+      'Pour in the milk and stir well, scraping the bottom and corners. Chia seeds clump if they sit in one place.',
+      'Cover and put in the fridge for about 8 hours, or up to 12. The oats soften and the chia thickens the milk, so there is no cooking.',
+      'Stir again. If it is thicker than you like, add a splash of milk. Top with the berries and eat it cold.',
     ],
     prep: {
       nightBefore: 'Stir the oats together the night before',
@@ -350,10 +354,11 @@ export default [
       },
     ],
     steps: [
-      'Toast the bread until golden and firm.',
-      'Mash the avocado with a pinch of salt.',
-      'Spread it on the toast.',
-      'Top with a fried egg if you like. Cook the eggs until the yolk and white are firm.',
+      'Toast the bread until golden and firm. It needs to be crisp enough to hold the avocado without going soggy.',
+      'Cut the avocado in half around the pit and scoop the flesh of one half into a bowl. It should feel slightly soft when you press the skin. Mash it with a pinch of salt, as smooth or chunky as you like.',
+      'If you want the egg, heat a little oil in a small nonstick skillet over medium heat. Crack in the egg and cook until the white is set, then flip it or cover the pan. Cook the eggs until the yolk and white are firm.',
+      'Spread the avocado right to the edges of the toast.',
+      'Set the egg on top, add a little salt and pepper, and eat it while the toast is warm.',
     ],
     temperatures: [
       {
@@ -419,9 +424,11 @@ export default [
       },
     ],
     steps: [
-      'Put everything except the maple syrup in a blender.',
-      'Blend on low until it moves, then on high until smooth. Scrape down or add milk as needed.',
-      'Taste, sweeten if you like and pour into 2 glasses.',
+      'Use banana that was peeled and sliced before freezing, because a frozen whole one is hard on the blender.',
+      'Pour the almond milk into the blender first, so the blades can turn. Add the blueberries, banana, almond butter and oats. Start with the smaller amount.',
+      'Blend on low until it starts to move, then on high for about 1 minute, until smooth. If it gets stuck, stop, scrape down the sides and add a splash of almond milk.',
+      "Taste it. Add the maple syrup if it isn't sweet enough and blend for a few seconds.",
+      'Pour into 2 glasses and drink right away.',
     ],
     source: {
       site: 'Cookie and Kate',
@@ -493,11 +500,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 375°F and oil a 12-cup muffin tin. Brown the bacon 6 to 8 minutes. Keep 2 to 3 tbsp of the fat.',
-      'Cook the onion in the fat for 2 minutes. Grate the potato, squeeze it dry and cook it 7 minutes. Cool a little.',
-      'Whisk the eggs, half and half and Tabasco. Stir in the potato, spinach and 1 cup cheese.',
-      'Fill the cups and top with the bacon and the rest of the cheese.',
-      'Bake 22 to 23 minutes, until puffed and set. The middle should reach 160°F.',
+      'Heat the oven to 375°F and oil a 12-cup muffin tin well, because egg sticks. Chop the bacon, dice the onion, chop the spinach and grate the cheddar.',
+      'Cook the bacon in a large skillet over medium heat 6 to 8 minutes, until browned. Scoop it onto paper towels and keep 2 to 3 tbsp of the fat in the pan.',
+      "Cook the onion in the fat for 2 minutes. Meanwhile peel and grate the potato and squeeze it dry in a clean towel. Add it to the pan and cook 7 minutes, stirring now and then, until soft and lightly golden. Let it cool a little so it doesn't cook the eggs.",
+      'In a large bowl, whisk the eggs, half and half and Tabasco. Stir in the potato mix, spinach and 1 cup of the cheese.',
+      'Spoon the mix evenly into the 12 cups. Top with the bacon and the rest of the cheese.',
+      'Bake 22 to 23 minutes, until puffed and set, with no wobble in the middle. The middle should reach 160°F.',
+      'Cool 5 minutes, then run a knife around each one to loosen it.',
     ],
     temperatures: [
       {
@@ -572,11 +581,11 @@ export default [
       },
     ],
     steps: [
-      'In a shallow dish, beat the eggs and milk with the vanilla, cinnamon and a pinch of salt.',
-      'Heat a nonstick skillet over medium and brush it with butter.',
-      'Dip each slice so both sides are coated.',
-      'Cook 2 minutes a side, until golden, turning the heat down if it browns too fast. The middle should reach 160°F.',
-      'Work in batches with more butter. Serve with maple syrup.',
+      'In a wide, shallow dish, beat the eggs, milk, vanilla, cinnamon and a pinch of salt until no streaks of egg white are left.',
+      'Heat a large nonstick skillet over medium heat and brush it with some of the butter. It is ready when the butter foams.',
+      "Dip a slice of bread in the egg mix for a few seconds a side, so it soaks some up but doesn't fall apart. Let the extra drip off. Dip only what fits in the pan.",
+      "Cook about 2 minutes a side, until golden brown. If it browns too fast, turn the heat down and give it longer, so the inside isn't wet. The middle should reach 160°F.",
+      'Keep the slices warm in a 200°F oven while you cook the rest, with more butter each time. Serve with the maple syrup.',
     ],
     temperatures: [
       {
@@ -647,11 +656,13 @@ export default [
       },
     ],
     steps: [
-      'Fry the mushrooms in 1 tbsp butter over medium-high 1 1/2 minutes. Add the garlic, salt and pepper for 1 1/2 minutes more. Set aside.',
-      'Whisk the eggs, cream, salt and pepper.',
-      'Melt 1 tbsp butter over medium and add the eggs. Stir briefly, then tilt the pan so the runny egg flows under the edges, 2 or 3 times.',
-      'Add most of the cheese, the mushrooms, herbs and the rest of the cheese.',
-      'Cover about 30 seconds, fold and serve. Cook the eggs until the yolk and white are firm.',
+      'Slice the mushrooms, mince the garlic, grate the cheese and chop the herbs.',
+      'Melt 1 tbsp of the butter in a small nonstick skillet over medium-high heat. Cook the mushrooms 90 seconds. Add the garlic and a pinch each of salt and pepper and cook 90 seconds more, until golden. Move to a plate.',
+      'Whisk the eggs, cream and a pinch each of salt and pepper until no streaks are left.',
+      'Turn down to medium and melt the other 1 tbsp butter. Pour in the eggs and stir gently for a few seconds.',
+      'As the edges set, lift them with a spatula and tilt the pan so the runny egg flows underneath. Do this 2 or 3 times, until only a little liquid egg is left on top.',
+      'Scatter most of the cheese over one half, then the mushrooms, herbs and the rest of the cheese.',
+      'Cover about 30 seconds, or a little longer, until the top is set. Cook the eggs until the yolk and white are firm. Fold in half and slide onto a plate.',
     ],
     temperatures: [
       {
@@ -730,11 +741,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 350°F and line a rimmed sheet.',
-      'Mix the oats, nuts, cinnamon and 1 tsp fine salt. Stir in the oil, maple syrup and vanilla until coated.',
-      'Spread evenly and bake 21 to 24 minutes, stirring halfway and pressing down for clumps.',
-      'Cool completely, at least 45 minutes. Add the dried fruit and break it apart.',
-      'Layer with yogurt. It keeps in an airtight jar.',
+      'Heat the oven to 350°F and line a large rimmed baking sheet with parchment paper.',
+      'In a large bowl, mix the oats, nuts, cinnamon and 1 tsp fine salt. Pour in the oil, maple syrup and vanilla and stir until every oat is lightly coated.',
+      'Spread it on the sheet in an even layer. Press it down with the back of a spoon, which helps it form clumps.',
+      'Bake 21 to 24 minutes, stirring halfway and pressing it down again, until lightly golden. It still feels soft when it comes out and turns crisp as it cools.',
+      'Leave it alone on the sheet to cool completely, at least 45 minutes. Stirring it now breaks up the clumps.',
+      'Add the dried fruit and break the granola into pieces. Layer it with the yogurt. Keep the rest in an airtight jar.',
     ],
     prep: {
       dryMix: 'Bake the granola and keep it in a jar',
@@ -785,10 +797,11 @@ export default [
       },
     ],
     steps: [
-      'Whisk the eggs, milk and 1/8 tsp fine salt until blended.',
-      'Melt the butter in a nonstick skillet over medium-low until it foams.',
-      'Add the eggs and let the edges set. Pull them inward with a spatula, stirring gently.',
-      'Take off the heat once no liquid egg is left. Top with chives. Cook the eggs until the yolk and white are firm.',
+      'Whisk the eggs, milk and 1/8 tsp fine salt until evenly yellow, with no streaks of white.',
+      'Melt the butter in a nonstick skillet over medium-low heat until it foams. Low heat is what keeps the eggs soft.',
+      'Pour in the eggs and leave them until the edges just start to set.',
+      'Push the edges toward the middle with a spatula, slowly, again and again, so the runny egg fills the gaps. You want big, soft folds.',
+      "Take the pan off the heat as soon as no liquid egg is left. Cook the eggs until the yolk and white are firm. They keep cooking on the plate, so don't wait until they look dry. Top with the chives.",
     ],
     temperatures: [
       {
@@ -895,11 +908,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oil in an ovenproof skillet over medium-high. Cook the garlic and onion for 2 minutes.',
-      'Add the pepper for 1 minute, then the diced tomato for 2.',
-      'Stir in the crushed tomatoes, paste, broth, 1 tsp paprika, 1 tsp cumin, cayenne and 1/2 tsp salt. Simmer on medium-low 5 minutes, until thick.',
-      'Make wells and crack in the eggs. Cook 1 minute.',
-      'Bake at 350°F for 7 to 12 minutes, or cover and steam on the stove about 3 minutes. Top with herbs and serve with bread. Cook the eggs until the yolk and white are firm.',
+      'Halve and slice the onion, mince the garlic, cut the bell pepper into thin strips, dice the tomato and chop the herbs. Heat the oven to 350°F if you plan to finish it there.',
+      'Heat the oil in a medium oven-safe skillet over medium-high heat. Cook the garlic and onion 2 minutes, until they start to soften.',
+      'Add the bell pepper for 1 minute, then the fresh tomato for 2 minutes, until it breaks down.',
+      'Stir in the crushed tomatoes, tomato paste, broth, 1 tsp paprika, 1 tsp cumin, the cayenne and 1/2 tsp salt. Turn to medium-low and simmer 5 minutes. It should be thick enough that a spoon leaves a dent.',
+      'Make a small well for each egg with the back of a spoon. Crack an egg into each one and cook 1 minute, until the edges of the whites set.',
+      'Bake 7 to 12 minutes, or cover the pan and steam on the stove about 3 minutes or longer. Cook the eggs until the yolk and white are firm.',
+      'Scatter with the herbs and bring the pan to the table. The handle is very hot. Serve with the bread for dipping.',
     ],
     temperatures: [
       {
@@ -976,11 +991,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 450°F. Mix 2 cups flour, the baking powder, sugar and 3/4 tsp salt. Cut in 1/2 cup cold butter until pea-sized.',
-      'Stir in the half and half until it just holds. Pat to 3/4 inch and cut 8 rounds.',
-      'Bake 12 to 15 minutes and brush with melted butter.',
-      'Brown the sausage in 2 tbsp butter over medium-high about 5 minutes. On medium, stir in 1/4 cup flour for 3 minutes. Sausage is done at 160°F.',
-      'Slowly add the milk, 1/4 tsp salt, 1 1/2 tsp pepper and the pepper flakes. Simmer about 5 minutes, until thick. Spoon over the biscuits.',
+      'Heat the oven to 450°F. In a large bowl, whisk 2 cups of the flour, the baking powder, sugar and 3/4 tsp salt. Cut 1/2 cup cold butter into small cubes.',
+      'Work the butter into the flour with your fingertips or a fork until the pieces are the size of peas. Cold bits of butter make the biscuits flaky.',
+      'Pour in the cold half and half and stir just until the dough holds together. It will look rough.',
+      'Turn it out on a floured counter and pat it 3/4 inch thick. Cut out 8 rounds, pressing straight down without twisting so they rise. Press the scraps together for the last ones.',
+      'Set them on a baking sheet, close together. Bake 12 to 15 minutes, until risen and golden. Melt 1/2 tbsp butter and brush it over the tops.',
+      'Meanwhile melt the last 2 tbsp butter in a large skillet over medium-high heat. Cook the sausage about 5 minutes, breaking it up small, until browned. Sausage is done at 160°F.',
+      'Turn down to medium. Sprinkle in the last 1/4 cup flour and stir for 3 minutes, until no dry flour is left.',
+      'Slowly pour in the milk, stirring all the time so there are no lumps. Add 1/4 tsp salt, 1 1/2 tsp pepper and the pepper flakes. Simmer about 5 minutes, until it coats a spoon. Split the biscuits and spoon the gravy over.',
     ],
     temperatures: [
       {
@@ -1071,10 +1089,13 @@ export default [
       },
     ],
     steps: [
-      'For the hollandaise, whisk the yolks, 2 tbsp lukewarm water, lemon juice and Dijon in a small pan. Add 8 tbsp cut butter and whisk over low about 3 minutes, until it coats a spoon. Add 1/4 tsp salt and the cayenne. The eggs in this are not fully cooked. Use pasteurized eggs, above all for children, older people and anyone who is pregnant or often ill.',
-      'Brown the ham in a pan and keep it warm. Toast the muffin halves cut side down in 2 tsp butter. Heat the ham to 165°F.',
-      'Poach the eggs in barely simmering water with the vinegar. Cook the eggs until the yolk and white are firm.',
-      'Stack the ham, egg and hollandaise on the muffins and top with chives.',
+      'For the hollandaise, whisk the yolks, 2 tbsp lukewarm water, the lemon juice and Dijon in a small saucepan off the heat.',
+      'Cut 8 tbsp of the butter into pieces and add it. Set the pan over low heat and whisk all the time for about 3 minutes, until the butter melts and the sauce coats a spoon. Take it off the heat before it gets too hot, or the yolks scramble.',
+      'Whisk in 1/4 tsp salt and the cayenne. Cover and keep it somewhere warm. If it gets thick, whisk in hot water 1 tsp at a time. The eggs in this are not fully cooked. Use pasteurized eggs, above all for children, older people and anyone who is pregnant or often ill.',
+      'Brown the ham in a large skillet over medium heat, turning once, until hot and golden at the edges. Heat the ham to 165°F. Move it to a plate and cover it. Melt the last 2 tsp butter in the skillet, toast the muffin halves cut side down, then leave them there off the heat.',
+      'Bring about 3 inches of water and the vinegar to a bare simmer in a wide pot, with small bubbles and no rolling boil. Crack each egg into a small cup and slide it gently into the water.',
+      'Poach about 5 minutes. Cook the eggs until the yolk and white are firm. Lift them out with a slotted spoon and drain on a paper towel.',
+      'Put the ham on the muffins, then an egg and the hollandaise. Top with the chives and serve right away.',
     ],
     temperatures: [
       {
@@ -1178,11 +1199,12 @@ export default [
       },
     ],
     steps: [
-      'Whisk the flour, cornstarch, sugar, baking powder, baking soda and 1 tsp salt.',
-      'Whisk the egg yolks, buttermilk and oil. Beat the whites to medium peaks.',
-      'Whisk the wet mix and melted butter into the dry until smooth. Fold in the whites.',
-      'Cook in a hot waffle iron until golden. They crisp up once out.',
-      'Keep warm in a 200°F oven. Serve with berries and syrup.',
+      'Heat the waffle iron. Melt the butter and let it cool a little.',
+      'In a large bowl, whisk the flour, cornstarch, sugar, baking powder, baking soda and 1 tsp salt. The cornstarch makes them crisp.',
+      'Separate the eggs. In a second bowl, whisk the yolks, buttermilk and oil. In a third, clean bowl, beat the whites with a mixer until they stand up in soft points that bend at the tip.',
+      'Whisk the buttermilk mix and the melted butter into the flour until smooth. Gently fold in the egg whites with a spatula, just until you see no big white streaks. They make the waffles light.',
+      "Lightly oil the waffle iron if it isn't nonstick. Pour in enough batter to cover most of the plate and close the lid. Cook until golden and the steam has mostly stopped, without opening it early.",
+      'Set them in one layer on a rack in a 200°F oven to keep warm. Stacked waffles go soft. Serve with the berries and syrup.',
     ],
     prep: {
       dryMix: 'Measure the dry waffle mix into a jar',
@@ -1263,12 +1285,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 375°F. Line a 12-cup muffin tin and spray it.',
-      'Whisk the flour, baking powder and 3/4 tsp salt.',
-      'Beat the butter and sugar for 2 minutes. Beat in the eggs one at a time, then the vanilla and almond extract.',
-      'Mix in the flour and milk in turns on low, just until thick. Gently fold in the blueberries.',
-      'Fill the tin and sprinkle the turbinado sugar on top.',
-      'Bake about 30 minutes, until golden and a toothpick comes out clean. Cool 10 minutes in the pan.',
+      "Take the butter and eggs out early so they aren't cold. Heat the oven to 375°F. Line a 12-cup muffin tin with paper liners and spray the top of the tin, because the muffins spread over the edge.",
+      'Whisk the flour, baking powder and 3/4 tsp salt in a bowl.',
+      'In a large bowl, beat the butter and sugar with a mixer for 2 minutes, until pale and fluffy. Beat in the eggs one at a time, scraping down the sides. Mix in the vanilla and almond extract.',
+      'On low speed, mix in a third of the flour, then half the milk. Repeat, ending with flour. Stop as soon as it is blended. The batter is thick.',
+      "Fold in the blueberries gently with a spatula so they don't burst.",
+      'Divide between the cups. They will be very full. Sprinkle the turbinado sugar on top for a crunchy crust.',
+      'Bake about 30 minutes, until golden and a toothpick in the middle comes out clean. Cool 10 minutes in the tin, then run a knife around the tops and lift them out.',
     ],
     prep: {
       cookAhead: 'Bake the muffins',
@@ -1361,11 +1384,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 400°F. Toss the cubed potatoes with 1 1/2 tbsp oil, 1/2 tsp each smoked paprika, thyme and salt, and the onion and garlic powder. Bake on a lined tray 15 minutes.',
-      'Add the pepper and onion tossed in 1 tbsp oil. Dot over the sausage meat, squeezed from its casings, and the bacon.',
-      'Bake 20 minutes, toss and bake 15 more. Sausage is done at 160°F.',
-      'Lower the oven to 350°F. Make wells, crack in the eggs and bake about 7 minutes, until set. Cook the eggs until the yolk and white are firm.',
-      'Top with parsley.',
+      'Heat the oven to 400°F and line a large rimmed tray with parchment paper. Cut the potatoes into 1/2-inch cubes.',
+      'Toss the potatoes with 1 1/2 tbsp of the oil, 1/2 tsp each smoked paprika, thyme and salt, the onion powder and garlic powder. Spread them out and bake 15 minutes.',
+      'Meanwhile cut the bell pepper and onion into 1-inch pieces and toss with the other 1 tbsp oil. Chop the bacon.',
+      'Scatter the pepper and onion over the tray. Squeeze the sausage meat out of its casings in small lumps, dot it around and add the bacon.',
+      'Bake 20 minutes, toss everything and bake 15 minutes more, until the potatoes are soft inside and golden. Sausage is done at 160°F.',
+      'Turn the oven down to 350°F. Push the hash aside to make a gap for each egg and crack them in.',
+      'Bake about 7 minutes, or a little longer, until set. Cook the eggs until the yolk and white are firm. Top with the parsley.',
     ],
     temperatures: [
       {
@@ -1447,12 +1472,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 325°F and grease a 9x5 loaf pan.',
-      'Whisk the oil and honey. Whisk in the eggs, then the mashed bananas and milk.',
-      'Stir in 1 tsp baking soda, the vanilla, 1/2 tsp salt and 1/2 tsp cinnamon.',
-      'Fold in the flour until just combined.',
-      'Bake 55 to 60 minutes, until a toothpick comes out clean.',
-      'Cool 10 minutes in the pan, then move to a rack.',
+      'Heat the oven to 325°F and grease a 9x5 loaf pan. Use bananas with plenty of brown spots, because they are sweeter. Peel and mash them well with a fork.',
+      'In a large bowl, whisk the oil and honey. Add the eggs and whisk well, then the mashed bananas and milk. If you use coconut oil and it turns solid, warm the bowl for a few seconds.',
+      'Whisk in 1 tsp baking soda, the vanilla, 1/2 tsp salt and 1/2 tsp cinnamon.',
+      'Add the flour and stir with a large spoon just until no dry flour shows. A few lumps are fine. Too much stirring makes it heavy.',
+      'Pour it into the pan and smooth the top.',
+      'Bake 55 to 60 minutes, until a toothpick in the middle comes out clean. If the top gets dark before then, lay a piece of foil over it.',
+      "Cool 10 minutes in the pan, then turn it out onto a rack. Let it cool at least 20 minutes before slicing, so it doesn't crumble.",
     ],
     prep: {
       cookAhead: 'Bake the loaf',
@@ -1540,11 +1566,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 375°F and grease a 9-inch square dish. Toast the pecans 4 to 5 minutes.',
-      'Mix the oats, pecans, 2 tsp cinnamon, 1/4 tsp nutmeg, baking powder and 1/2 tsp salt.',
-      'Whisk the milk, maple syrup, eggs, half the melted butter and the vanilla.',
-      'Spread most of the berries in the dish. Add the oats, pour the milk mix over and top with the rest of the berries.',
-      'Bake 42 to 50 minutes, until golden. Cool a little and drizzle with the rest of the butter. The middle should reach 160°F.',
+      'Heat the oven to 375°F and grease a 9-inch square baking dish. Toast the pecans on a small tray 4 to 5 minutes, until they smell nutty, then chop them. Melt the butter.',
+      'In a bowl, mix the oats, pecans, 2 tsp cinnamon, 1/4 tsp nutmeg, the baking powder and 1/2 tsp salt.',
+      'In another bowl, whisk the milk, maple syrup, eggs, half the melted butter and the vanilla until smooth.',
+      'Spread most of the blueberries over the bottom of the dish. Frozen ones can go in as they are. Cover with the oat mix.',
+      'Pour the milk mix slowly over the oats. Jiggle the dish so it sinks in, and pat down any dry spots. Scatter the rest of the berries on top.',
+      'Bake 42 to 50 minutes, until the top is golden and the middle is set, with no liquid when you press it. The middle should reach 160°F.',
+      'Cool a few minutes, then drizzle with the rest of the butter and scoop or cut into squares.',
     ],
     temperatures: [
       {
@@ -1630,11 +1658,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 400°F. Prick the crust and bake 10 to 15 minutes, until golden. Lower the oven to 325°F.',
-      'Cook the sliced shallots in the butter over medium-low for about 8 minutes, without browning.',
-      'Whisk the eggs, cream, nutmeg, 3/4 tsp salt and cayenne.',
-      'Thaw the spinach and squeeze it very dry. Layer the shallots, cheese and spinach in the crust on a sheet pan.',
-      'Pour the eggs over. Bake 50 to 55 minutes, until set. The middle should reach 160°F.',
+      "Thaw the spinach. Heat the oven to 400°F. Prick the bottom and sides of the crust with a fork so it doesn't puff up. Bake it 10 to 15 minutes, until lightly golden. Turn the oven down to 325°F.",
+      'Thinly slice the shallots. Melt the butter in a small skillet over medium-low heat and cook them about 8 minutes, stirring often, until soft but not brown. Let them cool a little.',
+      'Squeeze the spinach in a clean towel, a handful at a time, until almost no water comes out. Wet spinach makes a soggy quiche.',
+      'Whisk the eggs, cream, nutmeg, 3/4 tsp salt and the cayenne until smooth.',
+      'Set the crust on a baking sheet, which catches drips and makes it easy to carry. Spread the shallots over the bottom, then the cheese, then the spinach, breaking up any clumps.',
+      'Pour the egg mix over slowly so it sinks in. Bake 50 to 55 minutes, until the edges are set and the center has only a slight wobble. The middle should reach 160°F.',
+      'Cool at least 15 minutes so it slices cleanly.',
     ],
     temperatures: [
       {
@@ -1726,11 +1756,13 @@ export default [
       },
     ],
     steps: [
-      'Boil the potatoes covered 7 to 10 minutes, until just tender. Drain, cool and dice.',
-      'Brown the chorizo over medium 5 to 7 minutes, until cooked through. Take it out. Sausage is done at 160°F.',
-      'Cook the diced onion and pepper in the drippings 5 to 7 minutes. Take them out.',
-      'Fry the potatoes in the oil with the chili powder about 10 minutes, stirring rarely, until crisp.',
-      'Mix it all together and top with green onions, fried eggs, sour cream and salsa. Cook the eggs until the yolk and white are firm.',
+      'Put the potatoes in a pot, cover with water, add a good pinch of salt and bring to a boil with the lid on. Cook 7 to 10 minutes, until a fork just goes in. Drain, cool and cut into small cubes. Boiling them first means they get crisp without burning.',
+      'Dice the onion and bell pepper and slice the green onions. Take the chorizo out of its casing.',
+      'Cook the chorizo in a large skillet over medium heat 5 to 7 minutes, breaking it up, until browned. Sausage is done at 160°F. Move it to a bowl and leave the fat in the pan.',
+      'Cook the onion and pepper in the fat 5 to 7 minutes, until soft. Add them to the bowl.',
+      'Add the oil to the skillet, then the potatoes and chili powder. Spread them out and cook about 10 minutes. Turn them only now and then, so each side gets time to crisp.',
+      'Return everything to the skillet and stir until hot. In another pan, fry the eggs in a little oil. Cook the eggs until the yolk and white are firm.',
+      'Serve the hash topped with the green onions, eggs, sour cream and salsa.',
     ],
     temperatures: [
       {
@@ -1812,11 +1844,14 @@ export default [
       },
     ],
     steps: [
-      'Mix the yeast, 1 tbsp maple syrup and 1 1/4 cups warm water and leave 5 minutes. Mix with the flour and 2 tsp salt for 5 to 7 minutes, then knead 2 to 3.',
-      'Cover and rise 60 to 90 minutes. Shape 8 balls into 9-inch ropes and seal into rings. Chill overnight.',
-      'Rest 1 hour at room temperature. Heat the oven to 450°F and boil a pot of water with 1 1/2 tbsp maple syrup, 2 tsp baking soda and 1/2 tbsp salt.',
-      'Boil the bagels 1 minute a side. Brush with egg white and add the seasoning.',
-      'Bake 14 to 18 minutes, until lightly golden. Serve with cream cheese, salmon and cucumber.',
+      "Stir the yeast and 1 tbsp maple syrup into 1 1/4 cups warm water. It should feel like bath water, not hot. Leave 5 minutes, until foamy. If it doesn't foam, the yeast is old and you need a new packet.",
+      'Mix in the flour and 2 tsp salt with a mixer and dough hook on medium-low for 5 to 7 minutes, until smooth. Add 1 tbsp water if it is very dry. Knead by hand 2 to 3 minutes, until it barely sticks to your fingers.',
+      'Cover the bowl and leave it somewhere warm 60 to 90 minutes, until about doubled.',
+      'Divide into 8 balls. Roll each into a 9-inch rope, wrap it around your hand so the ends overlap by about 2 inches, and roll the join on the counter to seal it. Set them on parchment, cover and chill overnight.',
+      'Take the bagels out 1 hour before baking. Heat the oven to 450°F. Boil a large pot of water with 1 1/2 tbsp maple syrup, 2 tsp baking soda and 1/2 tbsp salt.',
+      'Test one in a bowl of cool water. If it floats, they are ready. If it sinks, give them 30 minutes more.',
+      'Boil a few at a time, 1 minute a side. This gives the chewy crust. Lift them out with a slotted spoon onto a lined baking sheet, brush with the egg white and sprinkle on the seasoning.',
+      'Bake 14 to 18 minutes, until lightly golden. Cool on a rack. Split and fill with the cream cheese, salmon and sliced cucumber.',
     ],
     source: {
       site: 'Love and Lemons',
@@ -1883,11 +1918,13 @@ export default [
       },
     ],
     steps: [
-      'Sift the flour with the sugar and 1/4 tsp salt. Mix in the eggs to a thick paste.',
-      'Slowly mix in the milk until smooth, then 1/3 cup water and the oil. Cover and rest 1 hour.',
-      'Heat a 9 1/2-inch nonstick pan over medium-high and wipe with a thin film of butter.',
-      'Off the heat, pour in 1/4 cup batter and swirl.',
-      'Cook about 1 minute, flip and cook 30 seconds. Stack them up and serve with berries.',
+      'Sift the flour, sugar and 1/4 tsp salt into a large bowl. Make a dip in the middle, add the eggs and whisk until you have a thick, smooth paste.',
+      'Pour in the milk a little at a time, whisking well so there are no lumps. Whisk in 1/3 cup water and the oil. The batter should be thin, like cream.',
+      'Cover and rest 1 hour. This makes the crêpes soft and less likely to tear.',
+      'Heat a 9 1/2-inch nonstick skillet over medium-high heat. Wipe it with a thin film of butter on a paper towel.',
+      'Lift the pan off the heat, pour in 1/4 cup batter and quickly tilt and swirl until it covers the bottom. Set it back on the heat.',
+      "Cook about 1 minute, until the edges lift and the underside is golden in spots. Slide a spatula under, flip and cook 30 seconds. The first one often goes wrong, so don't worry about it.",
+      'Stack them on a plate, wiping the pan with butter between each. Fill or top with the berries.',
     ],
     source: {
       site: 'RecipeTin Eats',
@@ -1958,12 +1995,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 400°F. Thaw the crust 10 minutes, prick it and bake 10 to 15 minutes. Lower the oven to 325°F.',
-      'Fry the diced bacon over medium heat about 10 minutes, until crisp. Drain it and keep 1 tbsp fat.',
-      'Soften the chopped shallots in the fat over medium-low for 3 to 4 minutes.',
-      'Whisk the eggs, then the cream, 1/4 tsp salt, cayenne and nutmeg.',
-      'Layer the shallots, half the bacon, the Gruyère and the rest of the bacon in the crust. Pour in the eggs.',
-      'Bake 45 to 50 minutes, until set. The middle should reach 160°F.',
+      'Heat the oven to 400°F. Let a frozen crust thaw for 10 minutes, then prick it all over with a fork. Bake 10 to 15 minutes, until lightly golden. Turn the oven down to 325°F.',
+      'Dice the bacon. Cook it in a skillet over medium heat about 10 minutes, stirring now and then, until crisp. Drain it on paper towels and keep 1 tbsp of the fat in the pan.',
+      'Finely chop the shallots. Cook them in the fat over medium-low heat 3 to 4 minutes, until soft but not brown.',
+      'Whisk the eggs, then whisk in the cream, 1/4 tsp salt, the cayenne and nutmeg. Go easy on salt, because the bacon and cheese bring plenty.',
+      'Set the crust on a baking sheet. Spread the shallots over the bottom, then half the bacon, all the Gruyère and the rest of the bacon.',
+      'Pour the egg mix over slowly. Bake 45 to 50 minutes, until lightly golden, set at the edges and only slightly wobbly in the center. The middle should reach 160°F.',
+      'Cool at least 15 minutes before slicing, so it holds together.',
     ],
     temperatures: [
       {
@@ -2043,11 +2081,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 400°F. Whisk the eggs, cream and 1/2 tsp salt, then stir in the mozzarella.',
-      'Soften the pepper in the butter in an oven-safe skillet. Add the tomatoes and greens.',
-      'Pour in the eggs and dot with goat cheese if using.',
-      'Bake 15 to 17 minutes, until the center is set and reads 160°F.',
-      'Rest a few minutes and slice.',
+      'Heat the oven to 400°F. Dice the bell pepper, halve the tomatoes and roughly chop the greens.',
+      'Whisk the eggs, cream and 1/2 tsp salt until blended, then stir in the mozzarella.',
+      'Melt the butter in a 9 or 10-inch oven-safe skillet over medium heat. Cook the pepper about 3 to 5 minutes, until soft. Add the tomatoes and greens and stir until the greens wilt.',
+      'Spread the vegetables out evenly and pour in the egg mix. Dot with the goat cheese, if using.',
+      'Move the skillet straight to the oven. Bake 15 to 17 minutes, until puffed and the center is set and reads 160°F.',
+      'Rest it a few minutes, then cut into wedges. The handle stays hot, so leave a towel over it.',
     ],
     temperatures: [
       {
@@ -2134,10 +2173,12 @@ export default [
       },
     ],
     steps: [
-      'Whisk the flour, sugar, baking soda and 1/4 tsp salt.',
-      'In another bowl, mash the bananas and whisk in the buttermilk, eggs, melted butter and vanilla.',
-      'Stir the wet into the dry until just mixed. A few lumps are fine.',
-      'Cook 1/4 cup at a time in a little oil over medium, about 2 minutes a side, until golden. Makes about 12.',
+      'Melt the butter and let it cool a little. In a large bowl, whisk the flour, sugar, baking soda and 1/4 tsp salt.',
+      'In another bowl, mash the bananas with a fork until nearly smooth. Very ripe, spotty ones are sweetest. Whisk in the buttermilk, eggs, melted butter and vanilla.',
+      'Pour the wet mix into the flour and stir just until no dry flour shows. A few lumps are fine.',
+      'Heat a large nonstick skillet over medium heat and add a little of the oil. A drop of water should sizzle.',
+      'Pour in 1/4 cup at a time, leaving room to spread. Cook about 2 minutes, until bubbles form on top and the edges look set. Flip and cook about 2 minutes more, until golden.',
+      'Banana browns quickly, so turn the heat down if they get dark before the middle is cooked. Repeat with the rest, with a little more oil. Makes about 12.',
     ],
     source: {
       site: "Natasha's Kitchen",
@@ -2191,9 +2232,10 @@ export default [
       },
     ],
     steps: [
-      'Put the banana, oats, peanut butter, milk and a handful of ice in a blender.',
-      'Blend until smooth. Add a splash more milk if it is too thick.',
-      'Pour into 2 glasses and top with chocolate chips if you like.',
+      'Use a banana that was peeled and sliced before freezing, so it blends easily.',
+      'Pour the milk into the blender first, so the blades can turn. Add the banana, oats, peanut butter and a handful of ice.',
+      'Blend on low for a few seconds, then on high about 1 minute, until smooth and no bits of ice are left. Add a splash more milk if it is too thick.',
+      'Pour into 2 glasses and top with the chocolate chips if you like.',
     ],
     source: {
       site: 'Love and Lemons',

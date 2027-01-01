@@ -64,11 +64,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 390°F and line a dish with foil and baking paper.',
-      'Mix the honey, soy sauce, vinegar, sesame oil, garlic and 1/2 tsp pepper.',
-      'Lay the onion wedges and chicken in the dish, skin side down, and pour the glaze over. Bake 25 minutes.',
-      'Turn, baste and bake 25 to 35 minutes more, until browned, sticky and 165°F or more inside.',
-      'If the sauce is thin, take the chicken out and reduce the sauce for a few minutes. Turn the chicken in the glaze.',
+      'Heat the oven to 390°F. Line a baking dish with foil, then with baking paper on top, because the glaze sticks. Cut the red onion into wedges and mince the garlic.',
+      'Stir together the honey, soy sauce, vinegar, sesame oil, garlic and 1/2 tsp pepper.',
+      'Spread the onion in the dish. Lay the chicken on it, skin side down, and pour the glaze over.',
+      'Bake 25 minutes. Turn the chicken skin side up and spoon the glaze from the dish over it.',
+      'Bake 25 to 35 minutes more, until the skin is well browned and the glaze is thick and sticky. The thickest part, near the bone, should read at least 165°F. Meanwhile cook the rice.',
+      'If the glaze is still thin, move the chicken to a plate and put the dish back in the oven for a few minutes. Turn the chicken in the glaze, sprinkle with sesame seeds if you like, and serve over the rice.',
     ],
     temperatures: [
       {
@@ -181,11 +182,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the cornstarch and soy sauce until smooth. Stir in the oyster sauce, cooking wine, sesame oil, pepper and 3/4 cup water.',
-      'Heat the oil over high. Fry the garlic, then the sliced onion for 1 minute.',
-      'Add the thinly sliced chicken and cook until no pink is left. Chicken is done at 165°F inside.',
-      'Add the choy sum stems, carrot and mushrooms for 1 minute.',
-      'Add the leaves, sprouts and sauce for 1 to 2 minutes, until syrupy and still crisp. Serve over rice.',
+      'Start the rice. Mince the garlic, slice the onion and mushrooms, and cut the carrot into thin slices. Cut the choy sum into 3-inch pieces, keeping the stems and leaves apart. Slice the chicken thinly across the grain.',
+      'Stir the cornstarch into the soy sauce until there are no lumps. Add the oyster sauce, cooking wine, sesame oil, a little pepper and 3/4 cup water.',
+      'Have everything within reach, because the cooking takes about 5 minutes. Heat the oil in a wok or large skillet over high heat until very hot.',
+      'Stir the garlic for a few seconds, then add the onion for 1 minute, until it starts to soften.',
+      'Add the chicken in one layer and toss until no pink is left, a minute or two. Chicken is done at 165°F inside.',
+      'Add the choy sum stems, carrot and mushrooms and toss for 1 minute.',
+      'Add the leaves, bean sprouts and sauce. Toss 1 to 2 minutes, until the sauce is like syrup. The vegetables should still have some crunch. Spoon over the rice right away.',
     ],
     temperatures: [
       {
@@ -296,11 +299,13 @@ export default [
       },
     ],
     steps: [
-      'Whisk the BBQ sauce, maple syrup and soy sauce.',
-      'Sear the thinly sliced beef in hot oil over high heat 2 to 3 minutes without moving it, then 2 minutes more. Season and add the ginger and garlic for 1 minute.',
-      'Add 5 tbsp of the sauce for 1 minute, then take the beef out.',
-      'Sear the mushrooms 5 minutes in the clean pan. Add the onion, squash and pepper for 8 minutes.',
-      'Return the beef with 2 tbsp sauce and heat through. Top with sesame seeds. Beef is done at 145°F, then a 3-minute rest.',
+      'Start the rice. Slice the beef very thinly across the grain. Slice the mushrooms, zucchini, bell pepper and onion, mince the garlic and grate the ginger.',
+      'Whisk the barbecue sauce, maple syrup and soy sauce in a small bowl.',
+      'Heat 1 tbsp of the oil in a large, heavy skillet or wok over high heat until it shimmers. Spread the beef in one layer and leave it 2 to 3 minutes to brown. Stir and cook 2 minutes more.',
+      'Season with a little salt and pepper, add the ginger and garlic and stir for 1 minute.',
+      'Pour in 5 tbsp of the sauce and let it bubble for 1 minute. Beef is done at 145°F, then a 3-minute rest. Move the beef to a plate and wipe out the pan.',
+      'Heat another 1 tbsp oil and cook the mushrooms about 5 minutes, until golden. Add the last 1 tbsp oil and the onion, zucchini and pepper. Cook about 8 minutes, stirring now and then, until soft with golden edges.',
+      'Return the beef, add 2 tbsp of the sauce and toss until hot. Top with the sesame seeds and serve over the rice.',
     ],
     temperatures: [
       {
@@ -406,11 +411,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oil over high heat until very hot. Cook the diced onion, garlic and bacon for about 1 1/2 minutes.',
-      'Add the vegetables for 2 minutes.',
-      'Add the rice, oyster sauce, soy sauce, cooking wine and a pinch of white pepper. Toss about 1 1/2 minutes, until the liquid is gone.',
-      'Push it aside, add 1/2 tbsp oil and scramble the eggs until fully cooked. Mix them through. Cook the eggs until the yolk and white are firm.',
-      'Stir in the green onions and sesame oil. Serve at once.',
+      'Use rice that is cold and a day old, because fresh rice turns mushy. Break up the clumps with your fingers. Finely chop the onion and bacon, mince the garlic, slice the green onions and beat the eggs.',
+      'Heat 1 1/2 tbsp of the oil in a large skillet or wok over high heat until it just starts to smoke. Add the onion, garlic and bacon and stir about 90 seconds, until the bacon is light gold.',
+      'Add the frozen vegetables and stir for 2 minutes, until they are hot and the water has cooked off.',
+      'Add the rice, oyster sauce, soy sauce, cooking wine and a pinch of white pepper. Toss about 90 seconds, until the liquid is gone and the grains are evenly colored.',
+      'Push the rice to one side and add the last 1/2 tbsp oil to the empty side. Pour in the eggs and stir them there until fully cooked. Cook the eggs until the yolk and white are firm, then mix them through the rice.',
+      'Turn off the heat. Stir in the green onions and sesame oil and serve right away.',
     ],
     temperatures: [
       {
@@ -486,10 +492,12 @@ export default [
       },
     ],
     steps: [
-      'Mix the soy sauce, brown sugar, 1 tbsp water, garlic, ginger and 1 tbsp oil. Marinate the chicken 30 minutes to 24 hours in the fridge.',
-      'Heat 1 tbsp oil in a large skillet over medium. Add the chicken and throw away the marinade.',
-      'Cook 5 to 7 minutes a side, until it reaches 175°F and is lightly glazed.',
-      'Rest 5 minutes, slice and serve over rice.',
+      'Mince the garlic and grate the ginger. In a bowl or zip bag, mix the soy sauce, brown sugar, 1 tbsp water, the garlic, ginger and 1 tbsp of the oil.',
+      'Add the chicken and turn to coat. Marinate in the fridge at least 30 minutes, or up to 24 hours.',
+      'Start the rice. Heat the other 1 tbsp oil in a large skillet over medium heat.',
+      'Lift the chicken out and let the extra drip off, then lay it in the skillet. Throw away the marinade, because raw chicken has been in it.',
+      'Cook 5 to 7 minutes a side, until browned with a light glaze. The sugar can burn, so turn the heat down if it darkens fast or smokes. Chicken is safe at 165°F, but thighs are more tender at 175°F.',
+      'Rest the chicken 5 minutes so it stays juicy. Slice it and serve over the rice.',
     ],
     temperatures: [
       {
@@ -588,11 +596,13 @@ export default [
       },
     ],
     steps: [
-      'Whisk the ginger, garlic, warm broth, soy sauce, brown sugar, cornstarch and sesame oil.',
-      'Cook the broccoli in 1 tbsp oil over medium heat for 4 to 5 minutes. Take it out.',
-      'Slice the beef thinly and season it. Sear in the rest of the oil over high heat, 2 minutes a side.',
-      'Add the sauce and simmer on medium-low 3 to 4 minutes, until thick.',
-      'Return the broccoli and toss. Serve with sesame seeds. Beef is done at 145°F, then a 3-minute rest.',
+      'If you have time, put the steak in the freezer for up to 30 minutes, which makes it easy to slice. Cut the broccoli into small florets, mince the garlic and grate the ginger.',
+      'Slice the beef 1/8 to 1/4 inch thick, across the grain. The grain is the lines running through the meat, and cutting across them keeps it tender. Season with a little salt and pepper.',
+      'In a bowl, whisk the cornstarch into the soy sauce until smooth. Add the brown sugar, sesame oil, ginger, garlic and warm broth.',
+      'Heat 1 tbsp of the oil in a large skillet over medium heat. Cook the broccoli 4 to 5 minutes with the lid partly on, stirring now and then, until bright green and just tender. Move it to a plate.',
+      'Turn up to high and add the other 1 tbsp oil. Lay in the beef in one layer, in batches if needed, and sear 2 minutes a side. Beef is done at 145°F, then a 3-minute rest.',
+      'Turn down to medium-low. Whisk the sauce again, since the cornstarch sinks, and pour it in. Simmer 3 to 4 minutes, until thick and glossy.',
+      'Return the broccoli and toss. If the sauce is too thick, add a spoonful of water. Top with the sesame seeds.',
     ],
     temperatures: [
       {
@@ -720,11 +730,13 @@ export default [
       },
     ],
     steps: [
-      'Cook the rice. Mix 2 1/2 tbsp soy sauce, 1 tbsp sesame oil, 1 tbsp brown sugar, the onion, apple, garlic and ginger for the beef.',
-      'Mix 2 tbsp soy sauce, 1 tbsp sesame oil, 2 tsp brown sugar and the vinegar to drizzle.',
-      'Wilt the spinach in 2 tsp oil over high heat in two batches. Set aside.',
-      'Brown the beef in 1 tbsp oil on high until no pink is left. Add the beef sauce and cook until it is sticky but still moist. Ground meat is done at 160°F.',
-      'Spoon over rice with the spinach, carrot, romaine, avocado and green onion. Drizzle with the sauce.',
+      'Cook the rice. Grate the apple, onion and ginger finely and mince the garlic. Shred the carrot, chop the romaine, slice the green onion and cut up the avocado.',
+      'For the beef sauce, mix 2 1/2 tbsp soy sauce, 1 tbsp sesame oil, 1 tbsp brown sugar, the onion, apple, garlic and ginger.',
+      'For the sauce on top, mix 2 tbsp soy sauce, 1 tbsp sesame oil, 2 tsp brown sugar and the vinegar. Stir until the sugar melts.',
+      'Heat 2 tsp of the oil in a large nonstick skillet over high heat. Add half the spinach for about 30 seconds, then the rest for about 1 minute, until just wilted. Move it to a plate.',
+      'Heat 1 tbsp oil in the same skillet over high heat. Add the beef and break it into small crumbles until no pink is left. Ground meat is done at 160°F.',
+      'Pour in the beef sauce. Let it bubble hard, stirring often, until nearly all the liquid is gone and the beef is sticky and browned but still moist.',
+      'Divide the rice between bowls. Arrange the beef, spinach, carrot, romaine and avocado on top, then add the green onion and drizzle with the second sauce.',
     ],
     temperatures: [
       {
@@ -817,11 +829,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the oyster sauce, 1 tsp each light and dark soy, sugar and 2 tbsp water.',
-      'Heat the oil in a wok on high. Fry the garlic and chilli for 10 seconds.',
-      'Add the white part of the green onion and the bite-size chicken. Fry about 2 minutes, until cooked. Chicken is done at 165°F inside.',
-      'Add the sauce for 1 minute, until thick.',
-      'Fold in the green onion tops and basil until wilted. Serve at once over rice.',
+      'Start the rice first, because the rest takes about 5 minutes. Cut the chicken into small bite-size pieces. Finely chop the garlic and chilli, and take out the chilli seeds for less heat.',
+      'Cut the green onion into 1 1/2-inch lengths, keeping the white and green parts apart. Pull the basil leaves off the stems.',
+      'Mix the oyster sauce, 1 tsp each light and dark soy, the sugar and 2 tbsp water in a small bowl.',
+      "Heat the oil in a wok or skillet over high heat. Stir the garlic and chilli for 10 seconds. Don't let them brown.",
+      'Add the white parts of the green onion and the chicken. Stir about 2 minutes, until no pink is left. Cut a big piece open to be sure. Chicken is done at 165°F inside.',
+      'Add the sauce and let it bubble about 1 minute, until glossy and thick enough to coat the chicken.',
+      'Turn off the heat. Stir in the green onion tops and basil just until the leaves wilt. Serve right away over the rice.',
     ],
     temperatures: [
       {
@@ -933,11 +947,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the cornstarch with the dark soy sauce, then the light soy sauce, wine, sugar, sesame oil and 1/4 tsp white pepper. Toss 2 tsp with the chicken. Cook the noodles if the package says to.',
-      'Heat the oil in a wok over high until smoking. Stir-fry the onion and garlic 30 seconds.',
-      'Add the chicken for about 1 minute, until white outside. Add the carrot and pepper for 2 minutes.',
-      'Add the noodles, sauce and 1/4 cup water and toss 30 seconds.',
-      'Add the green onions and toss 1 minute, until coated and the chicken is cooked through. Chicken is done at 165°F inside.',
+      "Finely slice the onion, mince the garlic, cut the carrots into thin sticks, slice the bell pepper and cut the green onions into 2-inch lengths. Slice the chicken thinly if it isn't already.",
+      'Whisk the cornstarch into the dark soy sauce until smooth. Add the light soy sauce, cooking wine, sugar, sesame oil and 1/4 tsp white pepper. Toss 2 tsp of this with the chicken.',
+      'Check the noodle package. Some fresh noodles need a quick boil or a soak in hot water, then draining. Have them ready and loosened.',
+      'Heat the oil in a wok or large, heavy skillet over high heat until it just starts to smoke. Stir-fry the onion and garlic for 30 seconds.',
+      'Add the chicken and toss about 1 minute, until white outside. Add the carrots and pepper and toss 2 minutes more.',
+      'Add the noodles, the rest of the sauce and 1/4 cup water. Toss for 30 seconds with two spoons, lifting from the bottom.',
+      'Add the green onions and toss 1 minute, until the noodles are glossy and evenly coated. Chicken is done at 165°F inside. Serve right away.',
     ],
     temperatures: [
       {
@@ -1047,11 +1063,13 @@ export default [
       },
     ],
     steps: [
-      'Toss the thinly sliced beef in the cornstarch. Mix the ginger, garlic, brown sugar, 1/3 cup water, soy sauce and Sriracha.',
-      'Cook the carrot and pepper in 1 tbsp oil and the butter over medium-high until just tender. Take them out.',
-      'Raise to high. Sear the beef in batches in 1 tbsp oil, about 2 minutes a side.',
-      'Return the vegetables with the green onion and add the sauce.',
-      'Simmer on medium-low about 3 minutes, until thick. Serve over rice. Beef is done at 145°F, then a 3-minute rest.',
+      'Start the rice. If you have time, put the steak in the freezer for up to 30 minutes so it firms up, then slice it thinly across the grain. Cut the carrot into thin sticks, slice the bell pepper, cut the green onions into long pieces, mince the garlic and grate the ginger.',
+      'Toss the beef with the cornstarch until every slice is coated. This gives crisp edges and thickens the sauce.',
+      'Mix the ginger, garlic, brown sugar, 1/3 cup water, the soy sauce and the Sriracha.',
+      'Heat 1 tbsp of the oil with the butter in a large skillet over medium-high heat. Cook the carrot and pepper until just tender but still a bit crisp. Move them to a plate.',
+      'Turn up to high and add the other 1 tbsp oil. Sear the beef in batches, in one layer, about 2 minutes a side, until browned and crisp at the edges. Beef is done at 145°F, then a 3-minute rest.',
+      'Return the vegetables with the green onions. Pour in the sauce and turn down to medium-low.',
+      'Simmer about 3 minutes, until the sauce is thick and shiny. Thin it with a spoonful of water if needed. Serve over the rice.',
     ],
     temperatures: [
       {
@@ -1128,11 +1146,11 @@ export default [
       },
     ],
     steps: [
-      'Whisk the cold stock, cornstarch, ginger, garlic powder and a pinch of white pepper in a saucepan until smooth.',
-      'Heat on high until simmering, stirring now and then.',
-      'Whisk the eggs in a measuring cup.',
-      'Stir the broth in a circle and pour in the eggs in a thin stream. Cook the eggs until the yolk and white are firm.',
-      'Off the heat, stir in the sesame oil. Season and top with green onions.',
+      'Put the stock in a saucepan while it is still cold. Add the cornstarch, ginger, garlic powder and a pinch of white pepper and whisk until there are no lumps. Cornstarch clumps if it goes into hot liquid.',
+      'Heat on high, stirring now and then, until it simmers and thickens slightly.',
+      'Meanwhile whisk the eggs in a measuring cup with a spout, so they are easy to pour. Slice the green onions.',
+      'Stir the soup in one direction so it swirls. While it moves, slowly pour in the eggs in a thin stream. They set into ribbons. Give it a few more seconds: cook the eggs until the yolk and white are firm.',
+      'Take it off the heat and stir in the sesame oil. Taste it, because it often needs salt, depending on the stock. Top with the green onions and serve right away.',
     ],
     temperatures: [
       {
@@ -1227,11 +1245,13 @@ export default [
       },
     ],
     steps: [
-      'Cut the chicken into 1-inch cubes, toss in 1/2 cup cornstarch and shake off the extra.',
-      'Whisk 1/2 cup cold water, the soy sauce, vinegar, hoisin, sugar and 1 1/2 tbsp cornstarch.',
-      'Fry the chicken in the oil in 2 or 3 batches until golden and 165°F inside. Keep 1 tbsp oil in the pan.',
-      'Cook the garlic, ginger and pepper flakes about 30 seconds.',
-      'Add the sauce and simmer 1 minute. Toss in the chicken. Serve over rice.',
+      'Start the rice. Cut the chicken into 1-inch cubes. Mince the garlic and ginger.',
+      'Toss the chicken in 1/2 cup of the cornstarch until coated, then shake off the extra in a strainer.',
+      'Whisk 1/2 cup cold water, the soy sauce, vinegar, hoisin, sugar and the last 1 1/2 tbsp cornstarch until smooth.',
+      'Heat the oil in a large nonstick skillet over medium-high heat until it shimmers. Cook the chicken in 2 or 3 batches, with space between the pieces. Leave it until golden underneath, then turn. It is done when golden all over and 165°F inside. Move it to a plate.',
+      'Pour out all but 1 tbsp of the oil. Add the garlic, ginger and pepper flakes and stir about 30 seconds, until you can smell them.',
+      'Whisk the sauce again and pour it in. Simmer 1 minute, until thick and glossy.',
+      'Add the chicken and toss to coat. Serve right away over the rice, because the crust softens as it sits.',
     ],
     temperatures: [
       {
@@ -1324,11 +1344,12 @@ export default [
       },
     ],
     steps: [
-      'Stir the teriyaki, hoisin, soy sauce, vinegar, sesame oil, brown sugar, garlic and ginger until the sugar melts.',
-      'Marinate the salmon slices for 20 minutes. Heat the oven to 400°F and grease a foil-lined pan.',
-      'Bake 12 to 16 minutes, until flaky. Fish is done at 145°F, or when it flakes easily and is no longer see-through.',
-      'Meanwhile boil the leftover marinade 3 to 4 minutes, until thick.',
-      'Brush it over the salmon and top with green onion.',
+      'Mince the garlic and grate the ginger. Stir them with the teriyaki sauce, hoisin, soy sauce, vinegar, sesame oil and brown sugar until the sugar melts.',
+      'Cut the salmon into strips about 2 inches wide. Put them in a dish, pour the sauce over, cover and marinate in the fridge for 20 minutes.',
+      'Meanwhile heat the oven to 400°F. Line a large rimmed baking sheet with foil and grease the foil.',
+      'Lay the salmon on the sheet, skin side down, and keep the leftover marinade. Bake 12 to 16 minutes, checking early if the pieces are thin. Fish is done at 145°F, or when it flakes easily and is no longer see-through.',
+      'While it bakes, pour the marinade into a small saucepan. Bring it to a full boil and cook 3 to 4 minutes, until slightly thick. It must boil, because raw fish has been in it.',
+      'Brush the glaze over the salmon and top with sliced green onion.',
     ],
     temperatures: [
       {
@@ -1487,13 +1508,15 @@ export default [
       },
     ],
     steps: [
-      'Blend the apple, 3 garlic cloves, ginger, 1 tbsp soy sauce, honey and 2 tsp sesame oil. Marinate the thinly sliced beef in the fridge for 30 minutes or overnight.',
-      'Mix the gochujang, mirin, vinegar, 1 1/2 tsp soy sauce, 3 tsp sugar, 1 garlic clove and 2 1/2 tsp sesame oil for the sauce.',
-      'Soak the shiitake in boiling water for 30 minutes, drain and slice. Fry 2 minutes over medium-high, then 1 minute with a little soy, sugar and garlic.',
-      'Fry the carrot sticks 5 to 8 minutes and the zucchini about 4 minutes.',
-      'Wilt the spinach with garlic and squeeze it dry. Steam the sprouts 3 to 5 minutes, drain and season with fish sauce.',
-      'Sear the beef on high for 3 to 4 minutes. Fry the eggs. Beef is done at 145°F, then a 3-minute rest. Cook the eggs until the yolk and white are firm.',
-      'Fill bowls with warm rice, then the vegetables, beef and an egg. Finish with sesame seeds and sesame oil, with the sauce on the side.',
+      'Slice the beef as thinly as you can. Half an hour in the freezer first makes that easier. Blend the apple, 3 garlic cloves, the ginger, 1 tbsp soy sauce, the honey and 2 tsp sesame oil. Mix with the beef and chill 30 minutes, or overnight.',
+      'Soak the shiitake in boiling water for 30 minutes. Meanwhile cut the carrots and zucchini into thin sticks about 2 inches long and mince the rest of the garlic.',
+      'For the sauce, stir the gochujang, mirin, vinegar, 1 1/2 tsp soy sauce, 3 tsp sugar, 1 minced garlic clove and 2 1/2 tsp sesame oil until the sugar dissolves.',
+      'Squeeze the shiitake dry and slice them. Cook in a little of the vegetable oil over medium-high heat for 2 minutes. Add a splash of soy sauce, a pinch of sugar and a little garlic and stir for 1 minute. Move to a plate.',
+      'In the same skillet, with a little oil each time, cook the carrots 5 to 8 minutes until tender, then the zucchini about 4 minutes. Keep each vegetable in its own pile.',
+      'Cook the spinach with a little garlic just until it wilts, then squeeze out the water. Steam the bean sprouts 3 to 5 minutes, drain, and season with the fish sauce.',
+      'Drain the beef and sear it in a little oil over high heat 3 to 4 minutes, until browned with dark edges. Beef is done at 145°F, then a 3-minute rest.',
+      'Fry the eggs in a little oil. Cook the eggs until the yolk and white are firm.',
+      'Put warm rice in each bowl. Arrange the vegetables and beef on top in sections and finish with an egg, the sesame seeds and the last of the sesame oil. Serve the sauce on the side and mix it all together as you eat.',
     ],
     temperatures: [
       {
@@ -1620,12 +1643,13 @@ export default [
       },
     ],
     steps: [
-      'Soak the noodles in boiling water for 5 minutes. Drain and rinse them cold.',
-      'Stir together the tamarind, brown sugar, fish sauce and oyster sauce.',
-      'Heat the oil in a large nonstick pan over high heat. Fry the sliced onion and garlic for 30 seconds, then the thinly sliced chicken for 1 1/2 minutes. Chicken is done at 165°F inside.',
-      'Push it aside, scramble the eggs in the space, then mix. Cook the eggs until the yolk and white are firm.',
-      'Add the sprouts, tofu, noodles and sauce. Toss about 1 1/2 minutes, until the sauce is absorbed.',
-      'Toss in the chives and half the peanuts. Serve at once with the rest of the peanuts and lime.',
+      "Put the noodles in a large bowl, cover with boiling water and soak 5 minutes. Drain and rinse with cold water so they don't stick. Use them within about 10 minutes.",
+      'Meanwhile stir together the tamarind, brown sugar, fish sauce and oyster sauce. Slice the onion, mince the garlic, slice the chicken thinly, beat the eggs, chop the peanuts and cut the chives into 1-inch lengths.',
+      'Have everything next to the stove, because this cooks in about 5 minutes. Heat about 2 tbsp of the oil in a large nonstick skillet over high heat. Stir the onion and garlic for 30 seconds.',
+      'Add the chicken and stir for about 90 seconds, until no pink shows. Chicken is done at 165°F inside.',
+      'Push the chicken to one side and add a little more oil to the empty side. Pour in the eggs and scramble them. Cook the eggs until the yolk and white are firm, then mix them with the chicken.',
+      'Add the bean sprouts, tofu, noodles and sauce. Toss gently about 90 seconds, until the noodles have soaked up the sauce.',
+      'Toss in the chives and half the peanuts. Serve right away with the rest of the peanuts and lime wedges to squeeze over.',
     ],
     temperatures: [
       {
@@ -1751,11 +1775,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oil in a heavy pot over medium-high. Fry the curry paste, garlic, ginger and 1 tbsp lemongrass paste for 2 to 3 minutes, until mostly dry.',
-      'Stir in the broth and coconut milk. Add 1 tsp fish sauce, 1 tsp sugar and 6 torn lime leaves, and bring to a simmer.',
-      'Add the sliced chicken and bubble gently for 7 minutes. Chicken is done at 165°F inside.',
-      'Add the sliced eggplant for 5 minutes. Taste and add more fish sauce or sugar.',
-      'Add the snow peas for 2 minutes, then stir in the basil and lime juice. Serve over rice.',
+      'Start the rice. Slice the chicken, cut the eggplants into 1/2-inch rounds, trim the snow peas, mince the garlic and grate the ginger.',
+      'Heat the oil in a heavy pot over medium-high heat. Add the curry paste, garlic, ginger and 1 tbsp lemongrass paste. Stir all the time for 2 to 3 minutes, until the paste looks dry and smells strong. This is where most of the flavor comes from.',
+      'Pour in the broth and coconut milk and stir until the paste dissolves. Add 1 tsp fish sauce, 1 tsp sugar and 6 torn lime leaves. Bring to a simmer.',
+      'Add the chicken. Turn the heat down so it bubbles gently and cook 7 minutes. Chicken is done at 165°F inside.',
+      'Add the eggplant and cook 5 minutes, until soft. Taste the sauce. Add more fish sauce if it needs salt, or more sugar if it is too sharp.',
+      'Add the snow peas for 2 minutes, so they stay a little crisp.',
+      'Take it off the heat and stir in the basil and the juice of the lime. Serve over the rice.',
     ],
     temperatures: [
       {
@@ -1854,11 +1880,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the yogurt, 1 tbsp lemon juice, 1 tsp turmeric, 2 tsp garam masala, 1/2 tsp chili powder, 1 tsp cumin, grated ginger and garlic. Coat the chicken pieces. Chill for 3 to 24 hours.',
-      'Heat the butter in a large pan over high heat. Lift the chicken from the marinade and cook 3 minutes, until white all over.',
-      'Add 1 cup passata, the cream, sugar, 1 1/4 tsp salt and any marinade left in the bowl.',
-      'Simmer on low for 20 minutes, until the chicken is 165°F inside.',
-      'Cook the rice meanwhile. Spoon the curry over it.',
+      'Cut the chicken into bite-size pieces. Grate the ginger and mince the garlic.',
+      'In a bowl, mix the yogurt, 1 tbsp lemon juice, 1 tsp turmeric, 2 tsp garam masala, 1/2 tsp chili powder, 1 tsp cumin, the ginger and garlic. Stir in the chicken, cover and chill 3 to 24 hours.',
+      'Melt the butter in a large skillet over high heat. Lift the chicken out of the bowl without wiping it off and keep what is left in the bowl.',
+      "Cook the chicken about 3 minutes, stirring, until the outside is white all over. It won't brown much.",
+      'Add 1 cup passata, the cream, sugar, 1 1/4 tsp salt and the marinade left in the bowl. Stir well and bring to a simmer.',
+      'Turn the heat to low and simmer 20 minutes, stirring now and then. The sauce thickens and turns a deeper orange. The chicken should be 165°F inside.',
+      'Cook the rice while it simmers. Taste the sauce for salt and spoon the curry over the rice.',
     ],
     temperatures: [
       {
@@ -1951,11 +1979,12 @@ export default [
       },
     ],
     steps: [
-      'Toast 1 1/2 tbsp curry powder and 1 tsp cumin in a dry deep skillet over medium-low for about 1 minute.',
-      'Add the oil, onion, garlic and ginger and cook about 5 minutes, until soft.',
-      'Add the drained chickpeas, tomato sauce and coconut milk. Bring to a simmer, then cook on medium-low 15 minutes.',
-      'Stir in the kale for about 5 minutes, until wilted.',
-      'Season with salt and serve over rice.',
+      'Start the rice. Dice the onion, mince the garlic and grate the ginger. Pull the kale off its stems and chop it. Drain and rinse the chickpeas.',
+      'Put 1 1/2 tbsp curry powder and 1 tsp cumin in a large, deep skillet with no oil. Stir over medium-low heat about 1 minute, until they smell toasty. Watch them, because spices burn fast.',
+      'Add the oil, onion, garlic and ginger. Cook about 5 minutes, stirring often, until the onion is soft and see-through.',
+      'Add the chickpeas, tomato sauce and coconut milk. Turn up to medium-high, stir and bring to a simmer.',
+      'Turn down to medium-low and simmer 15 minutes, stirring now and then, until slightly thick.',
+      'Stir in the kale and cook about 5 minutes, until as soft as you like it. Taste and add salt, about 1/2 tsp. Serve over the rice.',
     ],
     prep: {
       cookAhead: 'Cook the curry, not the rice',
@@ -2054,11 +2083,12 @@ export default [
       },
     ],
     steps: [
-      'Crush the dry ramen in its package and throw away the seasoning packet. Mix the soy sauce, sesame oil and brown sugar. Mix the mayonnaise and Sriracha.',
-      'Cook 1/2-inch pieces of chicken in the oil over medium-high 3 to 5 minutes, adding the garlic and ginger halfway, until cooked through. Chicken is done at 165°F inside.',
-      'Add the coleslaw mix for 2 minutes.',
-      'Add the sauce for 1 to 2 minutes.',
-      'Off the heat, stir in the crushed ramen. Top with green onions and the Sriracha mayo.',
+      'Crush the ramen into small pieces while it is still in the package, using a rolling pin or a heavy can. Throw away the seasoning packet.',
+      'Mix the soy sauce, sesame oil and brown sugar. In another small bowl, mix the mayonnaise and Sriracha, if using. Mince the garlic, grate the ginger, slice the green onions and cut the chicken into 1/2-inch pieces.',
+      'Heat the oil in a large skillet over medium-high heat. Cook the chicken 3 to 5 minutes, stirring now and then. Add the garlic and ginger halfway through. Chicken is done at 165°F inside.',
+      'Add the coleslaw mix and stir about 2 minutes, until it starts to soften but still has some crunch.',
+      'Pour in the sauce and toss 1 to 2 minutes, until everything is coated.',
+      'Turn off the heat and stir in the crushed ramen right before serving, so it stays crunchy. Top with the green onions and drizzle with the Sriracha mayo.',
     ],
     temperatures: [
       {
@@ -2144,11 +2174,12 @@ export default [
       },
     ],
     steps: [
-      'Toss the shrimp with the cornstarch, 1/4 tsp salt and 1/4 tsp pepper. Leave 10 minutes.',
-      'Sear the shrimp in some of the oil over medium-high, 1 minute a side. Take them out. Shrimp is done when it is white and opaque all the way through.',
-      'Scramble the eggs over medium and take them out. Cook the eggs until the yolk and white are firm.',
-      'Cook the green onion for 30 seconds. Spread in the rice and cook 1 to 2 minutes, flip and cook 1 to 2 more.',
-      'Add the soy sauce, sesame oil and thawed vegetables. Stir in the shrimp and eggs until hot.',
+      'Peel and devein the shrimp and pat them dry. Toss with the cornstarch, 1/4 tsp salt and 1/4 tsp pepper and leave 10 minutes. Meanwhile thaw the vegetables, chop the green onions, beat the eggs and break up the cold rice with your fingers.',
+      'Heat 2 tbsp of the oil in a large nonstick skillet over medium-high heat until a drop of water sizzles. Lay in the shrimp in one layer and cook 1 minute a side. Shrimp is done when it is white and opaque all the way through. Move it to a plate.',
+      'Turn down to medium. Pour in the eggs and stir until no liquid egg is left. Cook the eggs until the yolk and white are firm, then add them to the plate. Wipe out the pan.',
+      'Turn back up to medium-high and heat the last 1 tbsp oil. Stir the green onions for 30 seconds.',
+      'Add the rice and spread it out. Leave it 1 to 2 minutes so it toasts, then stir and leave it 1 to 2 minutes more. It should sizzle the whole time.',
+      'Stir in the soy sauce, sesame oil and vegetables. Return the shrimp and eggs and toss until everything is hot.',
     ],
     temperatures: [
       {
@@ -2274,12 +2305,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the cornstarch with 1 tbsp light soy, then add 1 1/2 tbsp dark soy, the vinegar, cooking wine, sugar and sesame oil.',
-      'Toss the bite-size chicken with 1 1/2 tbsp of that sauce and rest 10 to 20 minutes. Stir 1/3 cup water into the rest.',
-      'Heat the oil in a wok on high. Fry the garlic, ginger and chillies for 30 seconds.',
-      'Add the chicken until it turns white, then the white parts of the green onion. Cook about 2 minutes, until done. Chicken is done at 165°F inside.',
-      'Add the sauce and Sichuan pepper. Stir until it cooks down to a thick syrup.',
-      'Stir in the peanuts and green onion tops. Serve with rice.',
+      'Start the rice. Cut the chicken into bite-size pieces. Mince the garlic, grate the ginger, and slice the green onions, keeping the white and green parts apart. Cut the dried chillies into short pieces and shake out most of the seeds.',
+      'Stir the cornstarch into 1 tbsp light soy sauce until smooth. Add 1 1/2 tbsp dark soy sauce, the vinegar, cooking wine, sugar and sesame oil.',
+      'Toss the chicken with 1 1/2 tbsp of this sauce and leave it 10 to 20 minutes. Stir 1/3 cup water into the rest of the sauce.',
+      'Heat the oil in a wok or large skillet over high heat. Stir the garlic, ginger and chillies for 30 seconds. Turn on the fan, because frying chillies can make you cough.',
+      'Add the chicken and stir until the outside turns white. Add the white parts of the green onion and cook about 2 minutes more. Chicken is done at 165°F inside.',
+      'Pour in the sauce and add the Sichuan pepper. Simmer, stirring, until it cooks down to a thick, dark syrup.',
+      'Turn off the heat and stir in the peanuts and green onion tops. Serve with the rice. The chillies are for flavor, so you can leave them on the plate.',
     ],
     temperatures: [
       {
@@ -2390,11 +2422,12 @@ export default [
       },
     ],
     steps: [
-      'Press the tofu 15 to 30 minutes. Whisk the soy sauce, 1/3 cup water, honey, vinegar, ginger, garlic and 1 tbsp cornstarch.',
-      'Cube the tofu and toss with 1 tbsp oil, then 1 tbsp cornstarch, salt and pepper.',
-      'Fry in two batches over medium-high, 4 to 5 minutes a side, until crisp.',
-      'Cook the broccoli, pepper and onion in the rest of the oil 5 minutes.',
-      'Add the cashews, sauce and tofu and cook 1 to 2 minutes, until thick. Serve over rice.',
+      'Wrap the tofu in a clean towel, set something heavy on top and press it 15 to 30 minutes. Less water means a crisper crust. Start the rice.',
+      'Cut the broccoli into small florets, the bell pepper into pieces and the onion into thin wedges. Whisk the soy sauce, 1/3 cup water, honey, vinegar, ginger, minced garlic and 1 tbsp of the cornstarch.',
+      'Cut the tofu into 1/2-inch slabs, then into cubes. Toss gently with 1 tbsp of the oil, then with the other 1 tbsp cornstarch and a little salt and pepper.',
+      'Heat 1 tbsp oil in a large nonstick skillet over medium-high heat. Fry half the tofu 4 to 5 minutes without moving it, until golden and crisp, then flip and do the other side. Repeat with the rest. Move it to a plate.',
+      'Add the last of the oil with the broccoli, pepper and onion. Cook 5 minutes, stirring now and then, until the color is bright and a fork goes in with a little push.',
+      'Add the cashews. Whisk the sauce again and pour it in with the tofu. Cook 1 to 2 minutes, stirring gently, until thick and glossy. Serve over the rice.',
     ],
     prep: {
       sauce: 'the sauce',
@@ -2512,12 +2545,14 @@ export default [
       },
     ],
     steps: [
-      'Mix the cubed pork with half a grated onion, 1 tsp each garlic and ginger, the baking soda, 2 tsp cornstarch and 2 tbsp soy sauce. Marinate 18 to 24 hours in the fridge.',
-      'Mix the sugar, vinegar, pineapple juice, ketchup, Worcestershire, 1 tbsp soy, oyster sauce, 4 tsp cornstarch and 1/2 cup water.',
-      'Toss the pork with 5 tbsp cornstarch, rest 5 minutes, then coat in 1/2 cup more.',
-      'Fry in 350°F oil for 3 minutes and drain. Raise the oil to 390°F and fry 1 1/2 minutes more, until deep golden and 145°F or more inside.',
-      'Stir-fry the garlic, ginger and onion 1 1/2 minutes, then the peppers for 2. Add the sauce and pineapple for 2 minutes, until thick.',
-      'Toss in the pork for 10 seconds and serve at once.',
+      'Cut the pork into 3/4-inch cubes. Mix it with half an onion, grated, 1 tsp each minced garlic and grated ginger, the baking soda, 2 tsp cornstarch and 2 tbsp soy sauce. Cover and marinate in the fridge 18 to 24 hours.',
+      'For the sauce, whisk the sugar, vinegar, pineapple juice, ketchup, Worcestershire, 1 tbsp soy sauce, the oyster sauce, 4 tsp cornstarch and 1/2 cup water. Cut the other onion and the bell peppers into 1-inch pieces. Mince the rest of the garlic and ginger.',
+      'Mix 5 tbsp cornstarch into the pork and leave it 5 minutes, until sticky. Then toss it in another 1/2 cup cornstarch and shake off the extra.',
+      'Pour about 1 inch of oil into a deep, heavy pot and heat it to 350°F. Fry the pork in batches for 3 minutes, until light gold. Drain on a rack. Never leave hot oil alone on the stove.',
+      'Raise the oil to 390°F. Fry the pork again in batches for about 90 seconds, until deep golden and very crisp. It should be at least 145°F inside. The second fry keeps it crisp under the sauce.',
+      'Heat a little oil in a very large skillet over high heat. Stir the garlic, ginger and onion for 90 seconds, then add the peppers for 2 minutes.',
+      'Whisk the sauce again and pour it in with the pineapple. Simmer 2 minutes, until thick and shiny.',
+      'Add the pork, toss for 10 seconds to coat, and serve right away.',
     ],
     temperatures: [
       {
@@ -2610,11 +2645,12 @@ export default [
       },
     ],
     steps: [
-      'Pound the chicken to 1/2 inch and cut into 1 1/2-inch pieces.',
-      'Whisk 1/4 cup soy sauce, 3 tbsp brown sugar, the zest of 1 lime, oil, garlic, 1 tbsp curry powder, 1/2 tsp ginger, 1/4 tsp cardamom and 1/2 tsp salt. Coat the chicken and chill at least 4 hours.',
-      'Simmer the coconut milk, peanut butter, 1/4 cup brown sugar, 2 tbsp soy sauce and curry paste over medium heat for about 3 minutes. Stir in 3 tbsp lime juice.',
-      'Heat the grill to high and oil it. Thread the chicken on skewers.',
-      'Grill about 10 minutes, turning once, until it reaches 165°F. Serve with the sauce.',
+      'Cover the chicken with parchment or plastic wrap and pound it to an even 1/2 inch thick. Cut it into 1 1/2-inch pieces.',
+      'In a large bowl, whisk 1/4 cup soy sauce, 3 tbsp brown sugar, the grated zest of 1 lime, the oil, minced garlic, 1 tbsp curry powder, 1/2 tsp ginger, 1/4 tsp cardamom and 1/2 tsp salt. Stir in the chicken, cover and chill at least 4 hours or overnight.',
+      "If your skewers are wooden, soak them in water for 30 minutes so they don't burn.",
+      'For the sauce, put the coconut milk, peanut butter, 1/4 cup brown sugar, 2 tbsp soy sauce and the curry paste in a saucepan. Simmer over medium heat about 3 minutes, whisking, until smooth. Take it off the heat and stir in 3 tbsp lime juice.',
+      'Heat the grill to high and oil the grates. Thread the chicken onto the skewers and throw away the marinade.',
+      'Grill about 10 minutes, turning once, until browned and 165°F inside. Serve with the warm peanut sauce for dipping.',
     ],
     temperatures: [
       {
@@ -2695,10 +2731,11 @@ export default [
       },
     ],
     steps: [
-      'Boil the pasta in well-salted water until al dente.',
-      'Whisk the soy sauce, vinegar, sesame oil, ginger, chili garlic sauce, garlic powder and 1/4 tsp pepper.',
-      'Drain the pasta and toss it with the sauce and green onions right away.',
-      'Serve warm or cold. It keeps up to 4 days in the fridge.',
+      'Bring a large pot of well-salted water to a boil. Cook the pasta until just tender, for the time on the box.',
+      'While it cooks, slice the green onions. Whisk the soy sauce, vinegar, sesame oil, ginger, chili garlic sauce, garlic powder and 1/4 tsp pepper in a small bowl.',
+      'Drain the pasta well and put it back in the pot, off the heat.',
+      'Pour the sauce over right away, add the green onions and toss until every noodle is coated. Hot pasta soaks up the sauce best.',
+      'Taste and add a little more salt, sesame oil or chili sauce if you like. Serve warm or cold. It keeps up to 4 days in the fridge.',
     ],
     prep: {
       cookAhead: 'Make the noodles, eat cold or warm',
@@ -2803,12 +2840,13 @@ export default [
       },
     ],
     steps: [
-      'Start the rice. Mix the soy sauce, 2 tbsp water, sesame oil, brown sugar, vinegar, ginger, garlic, 1/2 tbsp cornstarch and the sesame seeds.',
-      'Whisk the egg with 2 tbsp cornstarch, salt and pepper. Coat 1-inch pieces of chicken in it.',
-      'Get the oil very hot in a skillet over medium heat. Spread the chicken in one layer and leave it until golden.',
-      'Flip, break the pieces apart and cook until browned and 165°F inside.',
-      'Pour in the sauce and stir gently until it thickens.',
-      'Serve over rice with green onions.',
+      'Start the rice. Trim the chicken and cut it into 1-inch pieces. Mince the garlic, grate the ginger and slice the green onions.',
+      'For the sauce, mix the soy sauce, 2 tbsp water, sesame oil, brown sugar, vinegar, ginger, garlic, 1/2 tbsp of the cornstarch and the sesame seeds.',
+      'In a large bowl, whisk the egg, the other 2 tbsp cornstarch and a pinch each of salt and pepper until frothy. Add the chicken and toss to coat.',
+      'Heat the oil in a large skillet over medium heat until very hot and swirl it around. Spread the chicken in one layer. Leave it alone until golden brown underneath, so the coating sets.',
+      'Flip the chicken and break apart any pieces that stuck together. Cook until browned on the other side and 165°F inside. Stir as little as you can, or the coating comes off.',
+      'Stir the sauce again and pour it in. Toss gently and let it bubble until thick and shiny, then turn off the heat.',
+      'Serve over the rice with the green onions.',
     ],
     temperatures: [
       {
@@ -2890,11 +2928,12 @@ export default [
       },
     ],
     steps: [
-      'Mix the soy sauce, vinegar, oil, honey, 2 bay leaves, garlic and 1 tbsp peppercorns. Marinate the chicken in the fridge a few hours or overnight.',
-      'Put it all in a pot with about 1/2 cup water. Cover and bring to a boil, then simmer on medium-low 30 minutes, until the chicken reaches 165°F.',
-      'Broil the chicken on high 5 to 10 minutes, until browned.',
-      'Boil the liquid hard until halved.',
-      'Brush the sauce over the chicken and serve with rice.',
+      'In a large bowl or zip bag, mix the soy sauce, vinegar, oil, honey, 2 bay leaves, the garlic and 1 tbsp peppercorns. Add the chicken and turn to coat. Marinate in the fridge a few hours or overnight.',
+      'Put the chicken in a large pot, in one layer if it fits. Pour in the marinade and about 1/2 cup water.',
+      'Cover and bring to a boil over high heat. Turn down to medium-low and simmer 30 minutes, until the chicken reaches 165°F next to the bone. Start the rice.',
+      'Set an oven rack near the top and turn on the broiler. Move the chicken to a foil-lined baking sheet, skin side up. Broil 5 to 10 minutes, until browned and crisp. Watch it closely.',
+      'Meanwhile boil the liquid in the pot hard, with no lid, until about half is left and it looks syrupy. Take out the bay leaves and peppercorns.',
+      'Brush the sauce over the chicken and serve it on the rice with more sauce.',
     ],
     temperatures: [
       {
@@ -3011,11 +3050,12 @@ export default [
       },
     ],
     steps: [
-      'Whisk the peanut butter, Sriracha, brown sugar, lime juice, 2 tsp soy sauce, garlic and broth.',
-      'Press the tofu 30 minutes. Cut it up and toss with 1 tbsp soy sauce, the sesame oil and cornstarch.',
-      'Fry in 1 tbsp oil over medium about 10 minutes, until browned. Take it out.',
-      'Cook the vegetables in 1 tbsp oil until hot.',
-      'Return the tofu, add the sauce and heat through. Serve over rice.',
+      'Wrap the tofu in a clean towel, set something heavy on top and press it for 30 minutes, so it browns well. Start the rice.',
+      "For the sauce, whisk the peanut butter, Sriracha, brown sugar, juice of the lime, 2 tsp soy sauce, minced garlic and the broth until smooth. Use half the Sriracha if you don't like heat.",
+      'Cut the tofu into slabs, then into small triangles or cubes. Toss gently with 1 tbsp soy sauce, the sesame oil and the cornstarch.',
+      'Heat 1 tbsp of the oil in a large nonstick skillet over medium heat. Cook the tofu about 10 minutes, turning it every few minutes, until browned and crisp on all sides. Move it to a plate.',
+      'Add the other 1 tbsp oil and the frozen vegetables. Cook over medium heat, stirring now and then, until hot all the way through and no water is left in the pan.',
+      'Return the tofu, pour in the sauce and stir until hot. Add a splash of water if it gets thick. Serve over the rice with the cilantro.',
     ],
     prep: {
       sauce: 'the peanut sauce',
@@ -3109,11 +3149,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the yogurt, 1 1/2 tsp salt and 1 tsp each turmeric, garam masala, coriander and cumin. Coat the chicken and chill at least 1 hour.',
-      'Broil on the top rack 7 to 8 minutes, until browned and 165°F inside. Cut into pieces.',
-      'Cook the onion and ginger in the butter over medium 5 to 7 minutes. Add 1 1/4 tsp each garam masala and coriander and 1 3/4 tsp cumin for 2 minutes.',
-      'Add the tomatoes, cream, 1/2 cup water, sugar, 1 tsp salt and pepper. Boil, then simmer about 15 minutes, until thick.',
-      'Stir in the chicken until hot. Top with cilantro and serve over rice.',
+      'Cut the chicken into 2-inch chunks. Mix the yogurt, 1 1/2 tsp salt and 1 tsp each turmeric, garam masala, coriander and cumin. Stir in the chicken, cover and chill at least 1 hour or overnight.',
+      'Finely chop the onion, grate the ginger and chop the cilantro. Set an oven rack at the top and turn on the broiler. Line a baking sheet with foil and set a greased rack on it if you have one.',
+      "Spread the chicken on the rack. Broil 7 to 8 minutes without turning, until browned in spots and 165°F inside. Give it another minute or two if it isn't there yet.",
+      'Melt the butter in a large, deep skillet over medium heat. Cook the onion and ginger 5 to 7 minutes, until soft but not brown.',
+      'Add 1 1/4 tsp each garam masala and coriander and 1 3/4 tsp cumin. Stir for 2 minutes, until they smell strong.',
+      'Add the tomatoes, cream, 1/2 cup water, the sugar, 1 tsp salt and some pepper. Bring to a boil, then turn down to medium-low and simmer uncovered about 15 minutes, until thick. Start the rice.',
+      'Stir in the chicken and simmer a few minutes, until hot. Top with the cilantro and serve over the rice.',
     ],
     temperatures: [
       {

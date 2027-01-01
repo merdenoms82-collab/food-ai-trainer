@@ -1,5 +1,6 @@
 /** One step at a time in large type, with timers, ending with an egg in the nest. */
 import { recipeById } from '../../domain/catalog.js';
+import { durationsIn } from '../../domain/durations.js';
 import { logMeal, mealCookedNow, totalSaved } from '../../domain/pantry.js';
 import { fillDinners } from '../../domain/planner.js';
 import { leftoverDinners } from '../../domain/scaling.js';
@@ -27,22 +28,6 @@ const RESUME_WITHIN_MS = 4 * 60 * 60 * 1000;
 let cooking = null;
 
 const updateWakeLock = () => keepAwake((cook.open && cooking !== null) || hasTimers());
-
-const DURATION =
-  /(\d+)(?:\s*[–-]\s*(\d+))?\s*(minutes?|mins?|hours?|seconds?)\b(?:\s+(?:and\s+)?(\d+)\s*(minutes?|mins?)\b)?/gi;
-
-/** Timers for the times a step mentions, such as "1 hour and 30 minutes". */
-function timersFor(step) {
-  return [...step.matchAll(DURATION)].map(([, count, , unit, extraCount, extraUnit]) => {
-    let secondsPerUnit = 60;
-    if (/hour/i.test(unit)) secondsPerUnit = 3600;
-    else if (/sec/i.test(unit)) secondsPerUnit = 1;
-    return {
-      seconds: count * secondsPerUnit + (extraCount ?? 0) * 60,
-      label: [count, unit, extraCount, extraUnit].filter(Boolean).join(' '),
-    };
-  });
-}
 
 function temperatureLine(recipe) {
   const targets = temperaturesFor(recipe)
@@ -81,7 +66,7 @@ function stepView() {
         ${isFirst && conflictFlag(recipe)}
         <p class="cook-step__text">${text}</p>
         ${temperatureLine(recipe)}
-        ${timersFor(text).map(
+        ${durationsIn(text).map(
           ({ seconds, label }) =>
             html`<div><button class="button button--secondary" data-click="start-timer" data-seconds="${seconds}"
               data-label="${recipe.name}, step ${step + 1}">Start ${label} timer</button></div>`,

@@ -70,11 +70,12 @@ export default [
       },
     ],
     steps: [
-      'Put the chicken, drained beans, salsa, corn, garlic, 1 tbsp chili powder, 1/2 tbsp cumin, 1/2 tsp oregano, cayenne, pepper and 1/4 cup water in a slow cooker. Stir.',
-      'Set the cooker to low for 8 hours, or to high for 4. Chicken is done at 165°F inside.',
-      'Cook the rice near the end.',
-      'Shred the chicken with a fork and season with salt.',
-      'Fill bowls with rice, chicken, cheddar and green onion.',
+      'Drain and rinse the beans and mince the garlic. Put the chicken in the slow cooker with the beans, salsa, corn, garlic, 1 tbsp chili powder, 1/2 tbsp cumin, 1/2 tsp oregano, the cayenne, a little pepper and 1/4 cup water.',
+      'Stir, then push the chicken down so the sauce covers it. This keeps it from drying out.',
+      'Cover and cook on low for 8 hours, or on high for 4. Leave the lid on, because lifting it lets the heat out. Chicken is done at 165°F inside and should pull apart easily.',
+      'About 30 minutes before you eat, cook the rice. Grate the cheddar and slice the green onions.',
+      'Shred the chicken right in the pot with two forks and stir it into the sauce. Taste and add salt.',
+      'Fill bowls with the rice, then the chicken, and top with the cheddar and green onions.',
     ],
     temperatures: [
       {
@@ -191,11 +192,13 @@ export default [
       },
     ],
     steps: [
-      'Cook the garlic and 1 chopped onion in the oil over high heat for 2 minutes.',
-      'Add the beef and brown it for 2 minutes, breaking it up.',
-      'Add the garlic and onion powder, 2 tsp each cumin and paprika, 1 tsp oregano, cayenne, 1 tsp salt and 1/4 tsp pepper. Cook 2 minutes, until the beef is cooked through. Ground meat is done at 160°F.',
-      'Stir in the tomato paste and 1/4 cup water for 1 minute, until dry.',
-      'Fill the shells and add the cheese, lettuce, tomato, onion and sour cream.',
+      "Chop the onions and keep about a third of it aside for the topping. Mince the garlic, dice the tomatoes, shred the lettuce and grate the cheese if it isn't already.",
+      'Heat the oil in a large skillet over high heat. Cook the garlic and the larger share of onion for 2 minutes, stirring, until it softens.',
+      'Add the beef and break it up with a spoon for 2 minutes, until mostly browned.',
+      'Add the garlic powder, onion powder, 2 tsp each cumin and paprika, 1 tsp oregano, the cayenne, 1 tsp salt and 1/4 tsp pepper. Cook 2 minutes more, until no pink is left. Ground meat is done at 160°F.',
+      'Stir in the tomato paste and 1/4 cup water. Cook about 1 minute, until the water is gone but the beef is still juicy.',
+      'Warm the taco shells as the box says, so they turn crisp.',
+      'Spoon the beef into the shells. Add the cheese first so it melts, then the lettuce, tomato, onion and sour cream.',
     ],
     temperatures: [
       {
@@ -268,11 +271,13 @@ export default [
       },
     ],
     steps: [
-      'Mix 1/2 tsp each smoked paprika, oregano and cumin with the garlic powder and 3/4 tsp salt. Rub it on the chicken.',
-      'Sear in 1 1/2 tbsp oil over medium-high 2 to 3 minutes. Flip and cook on medium 3 to 4 minutes more, until it reaches 165°F.',
-      'Simmer the salsa and 1/2 cup water in the pan on medium-low 7 to 9 minutes, until thick. Shred the chicken and stir it in off the heat.',
-      'Wipe out the skillet and heat 1/2 tbsp oil over medium.',
-      'Cover a tortilla with cheese and put filling on half. Fold when the cheese mostly melts and cook 1 to 2 minutes a side, until crisp. Repeat.',
+      'Mix 1/2 tsp each smoked paprika, oregano and cumin with the garlic powder and 3/4 tsp salt. If you are using breasts, slice them in half sideways so they cook quickly. Rub the spices all over the chicken.',
+      'Heat 1 1/2 tbsp of the oil in a large nonstick skillet over medium-high heat. Cook the chicken 2 to 3 minutes, until browned underneath. Flip, turn down to medium and cook 3 to 4 minutes more, until it reaches 165°F. Move it to a cutting board.',
+      'Pour the salsa and 1/2 cup water into the same skillet and scrape up the brown bits. Simmer over medium-low heat 7 to 9 minutes, until thick and no longer watery.',
+      'Shred the chicken with two forks. Take the skillet off the heat and stir the chicken into the salsa. Move it to a bowl and wipe out the skillet.',
+      'Heat the last 1/2 tbsp oil in the skillet over medium heat and lay in a tortilla. Cover it with a quarter of the cheese and put a quarter of the filling on one half.',
+      'When most of the cheese has melted, fold it over. Cook 1 to 2 minutes a side, until crisp and golden. Turn the heat down if it browns too fast.',
+      'Repeat with the rest, adding a little oil if the pan is dry. Let each one sit a minute before cutting, so the cheese stays inside.',
     ],
     temperatures: [
       {
@@ -350,11 +355,13 @@ export default [
       },
     ],
     steps: [
-      'Brown the beef over medium-high for about 5 minutes. Drain all but 2 to 3 tbsp of the fat.',
-      'Add the onion, 1 tsp cumin, 1/2 tsp smoked paprika and 1/4 to 1/2 tsp chili powder for 3 to 4 minutes.',
-      'Add the tomatoes and beans with their juices. Simmer on medium-low 8 to 10 minutes, until the liquid is gone. Season. Ground meat is done at 160°F.',
-      'Put half the cheese on the tortillas, add about 2/3 cup filling each and top with the rest. Fold in the sides and roll tightly.',
-      'Fry seam down in a little oil over medium for 3 to 5 minutes, turning until golden.',
+      "Dice the onion. Open the beans and tomatoes, but don't drain them, because the juices become the sauce.",
+      'Brown the beef in a large skillet over medium-high heat for about 5 minutes, breaking it up, until no pink is left. Spoon off all but 2 to 3 tbsp of the fat.',
+      'Add the onion, 1 tsp cumin, 1/2 tsp smoked paprika and 1/4 to 1/2 tsp chili powder. Cook 3 to 4 minutes, until the onion is soft.',
+      'Add the tomatoes and beans with their juices. Simmer on medium-low 8 to 10 minutes, stirring now and then, until the liquid is gone. A wet filling makes soggy burritos. Ground meat is done at 160°F. Taste for salt.',
+      'Warm the tortillas a few seconds each in a dry pan or the microwave so they fold without cracking.',
+      'Sprinkle half the cheese down the middle of the tortillas. Add about 2/3 cup filling to each and top with the rest of the cheese. Fold in the two sides, then roll up tightly from the bottom.',
+      'Heat the oil in a clean skillet over medium heat. Set the burritos seam side down, which seals them. Cook 3 to 5 minutes, turning, until golden on all sides.',
     ],
     temperatures: [
       {
@@ -486,13 +493,14 @@ export default [
       },
     ],
     steps: [
-      'Mix 1 tbsp each cumin, paprika and oregano with the onion powder, garlic powder, cayenne, 1 tsp salt and pepper.',
-      'Stir the flour into 2 tbsp hot oil over medium heat for 20 seconds. Add 2 tbsp of the spice mix, the broth and passata, and simmer 4 minutes, until syrupy.',
-      'Rub the chicken with 1 tbsp oil and the rest of the spice. Sear in a hot pan until cooked to 165°F, rest 2 minutes and chop.',
-      'In the same pan cook the onion and garlic 1 minute and the pepper 2 minutes. Add the beans, chicken, corn and 1/4 cup water for 2 minutes. Heat the oven to 350°F.',
-      'Fill the tortillas with about 2/3 cup filling and 1 cup of the cheese in total. Roll them up.',
-      'Spread a little sauce in a 9x13 pan, add the enchiladas seam down, and top with the rest of the sauce and cheese.',
-      'Bake 20 to 25 minutes, until melted and golden. Scatter with cilantro. The middle should reach 165°F.',
+      'Mix 1 tbsp each cumin, paprika and oregano with the onion powder, garlic powder, cayenne, 1 tsp salt and some pepper. Dice the bell pepper and onion, mince the garlic and drain the corn.',
+      'For the sauce, heat 2 tbsp of the oil in a saucepan over medium heat. Stir in the flour for 20 seconds. Add 2 tbsp of the spice mix, then whisk in the broth a little at a time and the passata. Simmer about 4 minutes, stirring, until like syrup.',
+      'Rub the chicken with 1 tbsp oil and the rest of the spice mix. Cook in a large skillet over medium-high heat, turning once, until browned and 165°F in the thickest part. Rest 2 minutes, then chop it small.',
+      'Heat the oven to 350°F. In the same skillet, with a little more oil if it is dry, cook the onion and garlic 1 minute, then the pepper 2 minutes.',
+      'Add the beans, chicken, corn and 1/4 cup water. Stir 2 minutes, until the beans loosen and everything is mixed.',
+      'Warm the tortillas so they bend. Spoon about 2/3 cup filling down the middle of each, add a little cheese, using 1 cup in all, and roll up.',
+      'Spread a little sauce in a 9x13 baking dish so nothing sticks. Lay in the enchiladas seam side down. Pour the rest of the sauce over and top with the rest of the cheese.',
+      'Bake 20 to 25 minutes, until the cheese is golden and the sauce bubbles. The middle should reach 165°F. Scatter with the cilantro.',
     ],
     temperatures: [
       {
@@ -604,10 +612,12 @@ export default [
     ],
     steps: [
       'Heat the oven to 400°F. Mix 1 tbsp chili powder, 1/2 tbsp paprika, 1/4 tsp cumin, the onion powder, garlic powder, cayenne, sugar and 1/2 tsp salt.',
-      'Slice the onion and peppers into 1/4-inch strips and the chicken into thin strips. Put it all on a large sheet pan.',
-      'Toss with the oil and spices and spread it out.',
-      'Bake 35 to 40 minutes, stirring once halfway, until the chicken reaches 165°F.',
-      'Squeeze half the lime over the hot pan. Serve in tortillas with sour cream, cilantro and more lime.',
+      'Cut the onion and bell peppers into 1/4-inch strips. Then, on a separate board, cut the chicken into thin strips about the same size.',
+      'Put it all on a large sheet pan. Drizzle with the oil, sprinkle on the spices and toss with your hands until everything is coated. Wash your hands after.',
+      'Spread it out as flat as you can. Use two pans if it is piled up, or it will steam.',
+      'Bake 35 to 40 minutes, stirring once halfway, until the edges of the vegetables are browned and the chicken reaches 165°F.',
+      'Warm the tortillas, wrapped in foil, in the oven for the last 5 minutes. Cut the lime into wedges and chop the cilantro.',
+      'Squeeze half the lime over the hot pan and scrape up the browned bits. Serve in the tortillas with the sour cream, cilantro and the rest of the lime.',
     ],
     temperatures: [
       {
@@ -697,11 +707,12 @@ export default [
       },
     ],
     steps: [
-      'Poke one side of the steak all over with a fork.',
-      'Whisk the soy sauce, lime juice, oil, sugar, 1 tsp cumin, 1 1/2 tsp chile powder and garlic. Coat the steak and chill 4 to 8 hours, turning once.',
-      'Heat the grill to high and oil the grates.',
-      'Grill covered 5 to 6 minutes a side for medium-rare. 145°F is the food-safe mark.',
-      'Rest 5 minutes and slice thinly across the grain. Serve in warm tortillas with onion and cilantro.',
+      'Poke one side of the steak all over with a fork, so the marinade gets in.',
+      'Mince the garlic. In a large zip bag or dish, mix the soy sauce, lime juice, oil, sugar, 1 tsp cumin, 1 1/2 tsp chile powder and the garlic. Add the steak and turn to coat. Chill 4 to 8 hours, turning it once.',
+      'Heat the grill to high with the lid closed, then oil the grates. Lift the steak out and throw away the marinade.',
+      'Grill with the lid closed 5 to 6 minutes a side for medium-rare, until well browned. 145°F in the thickest part is the food-safe mark, so give it a few more minutes to get there.',
+      'Rest the steak on a board for 5 minutes. Warm the tortillas on the grill for a few seconds a side and wrap them in a towel.',
+      'Look for the lines running through the meat and slice thinly across them, which makes each bite tender. Serve in the tortillas with the onion and cilantro.',
     ],
     temperatures: [
       {
@@ -784,11 +795,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F. Mix the beef with 1 tsp salt and a heaping 1/4 tsp baking soda and rest 20 minutes.',
-      'Halve and core the peppers. Drizzle with 1 tbsp oil, salt lightly and roast about 20 minutes.',
-      'Cook the onion in 2 tbsp oil over medium 3 to 4 minutes. Add the garlic for 1 minute.',
-      'Add the beef, 1 1/2 tsp chili powder, 1/2 tsp cumin and a little oregano. Cook on medium-high 4 to 5 minutes, until no pink is left. Simmer with the tomato sauce 2 to 3 minutes. Ground meat is done at 160°F.',
-      'Off the heat, stir in the rice and half the cheese. Fill the peppers, top with the rest and bake 10 to 15 minutes. The middle should reach 165°F.',
+      'Heat the oven to 425°F. In a bowl, mix the beef with 1 tsp salt and 1/4 tsp baking soda. Leave it 20 minutes. The baking soda keeps the beef tender.',
+      'Cut the peppers in half from top to bottom and pull out the seeds. Set them cut side up in a baking dish, drizzle with 1 tbsp of the oil and sprinkle with a little salt. Roast about 20 minutes, until they start to soften and brown.',
+      'Meanwhile dice the onion and mince the garlic. Heat the other 2 tbsp oil in a large skillet over medium heat and cook the onion 3 to 4 minutes, until soft. Stir in the garlic for 1 minute.',
+      'Add the beef, 1 1/2 tsp chili powder, 1/2 tsp cumin and a little oregano. Turn up to medium-high and cook 4 to 5 minutes, breaking up the meat, until no pink is left. Ground meat is done at 160°F.',
+      'Stir in the tomato sauce and simmer 2 to 3 minutes, until slightly thick. Take it off the heat and stir in the rice and half the cheese. Taste for salt.',
+      'Pour off any liquid that has collected in the peppers. Fill them, top with the rest of the cheese and bake 10 to 15 minutes, until the cheese is melted and bubbling. The middle should reach 165°F.',
     ],
     temperatures: [
       {
@@ -912,12 +924,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 350°F. Mix the garlic powder, 2 tsp paprika, 2 tsp cumin, cayenne, 1 3/4 tsp salt and pepper.',
-      'Coat the chicken in 1 1/2 tbsp of the spice, a little oil and 1 tbsp lime juice. Marinate in the fridge for 1 hour if you have time.',
-      'Sear the chicken in a lidded ovenproof pan over medium-high heat, 4 minutes skin down and 1 1/2 minutes on the other side. Set it aside.',
-      'Cook the onion, garlic and pepper for 3 minutes. Stir in the rice, broth, passata, corn, drained beans and the rest of the spice.',
-      'Lay the chicken on top, skin up. Bake covered for 25 minutes, then uncovered for 15, until the chicken reaches 165°F.',
-      'Rest 10 minutes. Squeeze over lime, fluff the rice and add cilantro.',
+      'Mix the garlic powder, 2 tsp paprika, 2 tsp cumin, the cayenne, 1 3/4 tsp salt and some pepper.',
+      'Pat the chicken dry. Rub it with 1 1/2 tbsp of the spice mix, a little of the oil and 1 tbsp lime juice. Marinate in the fridge for 1 hour if you have time.',
+      'Heat the oven to 350°F. Dice the onion and bell pepper, mince the garlic, and drain and rinse the beans.',
+      'Heat the rest of the oil in an oven-safe pan with a lid over medium-high heat. Cook the chicken skin side down 4 minutes, until golden. Turn for 90 seconds, then move it to a plate. It finishes in the oven.',
+      'In the same pan, cook the onion, garlic and pepper 3 minutes, until soft. Stir in the dry rice, then the broth, passata, corn, beans and the rest of the spice mix. Bring to a simmer.',
+      'Lay the chicken on top, skin side up. Cover and bake 25 minutes. Take off the lid and bake 15 minutes more, until the rice is tender and the chicken reaches 165°F next to the bone.',
+      'Rest 10 minutes, so the rice finishes soaking up the liquid. Move the chicken aside, squeeze lime over the rice and fluff it with a fork. Top with the cilantro.',
     ],
     temperatures: [
       {
@@ -1012,12 +1025,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the chopped tomatoes, half the onion, the cilantro, lime juice and 1/4 tsp salt.',
-      'Cook the rest of the onion in 2 tsp oil over medium for 3 to 6 minutes. Add the cumin for 30 seconds, then the drained beans and 1/4 cup water. Cover 5 minutes, mash half, and cook 2 to 3 minutes until thick.',
-      'Simmer the salsa, then keep it warm on low.',
-      'Warm the tortillas one at a time. Spread with beans and cheese.',
-      'Fry the eggs over medium in 1 tsp oil each. Cook the eggs until the yolk and white are firm.',
-      'Top each tortilla with an egg, salsa and the fresh tomato mix.',
+      'Chop the tomatoes and mix them with half the onion, the cilantro, lime juice and 1/4 tsp salt. Set this fresh salsa aside. Drain and rinse the beans.',
+      'Heat 2 tsp of the oil in a saucepan over medium heat. Cook the rest of the onion 3 to 6 minutes, until soft. Stir in the cumin for 30 seconds.',
+      'Add the beans and 1/4 cup water. Cover and cook 5 minutes. Mash about half the beans with a fork, then cook uncovered 2 to 3 minutes, until thick. Season with salt and pepper and keep warm.',
+      'Bring the red salsa to a simmer in a small pan, then keep it warm on the lowest heat.',
+      'Warm the tortillas one at a time in a dry skillet over medium heat, until soft and lightly browned in spots. Spread each with beans and sprinkle with the cheese.',
+      'Heat 1 tsp oil for each egg in the skillet over medium heat. Crack in the eggs and cook until the whites are set, then flip or cover the pan. Cook the eggs until the yolk and white are firm.',
+      'Put an egg on each tortilla, spoon the warm salsa around it and top with the fresh tomato mix.',
     ],
     temperatures: [
       {
@@ -1118,11 +1132,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oil and butter in a large pot over medium. Cook the onions, garlic and pepper about 15 minutes, until soft.',
+      "Roughly chop the onions and bell pepper and smash the garlic. It all gets blended, so they don't have to be neat.",
+      'Heat the oil and butter in a large pot over medium heat. Cook the onions, garlic and pepper about 15 minutes, stirring often, until very soft. Turn the heat down if they start to brown.',
       'Stir in the flour for 1 minute.',
-      'Add the broth, cut-up tortillas, 1 tbsp cumin, 2 tsp chili powder, 1/2 tsp salt and the cayenne. Boil, then simmer on low 15 minutes.',
-      'Off the heat, blend until smooth.',
-      'Stir in the chicken and heat through. Top with sour cream, or avocado, corn and lime. Heat the cooked chicken to 165°F.',
+      'Cut the tortillas into pieces. Add them with the broth, 1 tbsp cumin, 2 tsp chili powder, 1/2 tsp salt and the cayenne. The tortillas thicken the soup and give it a corn flavor.',
+      'Bring to a boil, then turn to low and simmer 15 minutes, stirring now and then.',
+      'Take the pot off the heat and blend until smooth, with a stick blender or in batches in a blender. Fill it no more than half and hold the lid down with a towel, because hot soup can spray.',
+      'Return it to the pot, stir in the chicken and warm until hot all through. Heat the cooked chicken to 165°F. Taste for salt and top with the sour cream, or with avocado, corn and lime.',
     ],
     temperatures: [
       {
@@ -1206,11 +1222,13 @@ export default [
       },
     ],
     steps: [
-      'Cut the beef into 12 to 15 pieces and season with 1 tsp each kosher salt and pepper. Sear in hot oil over high heat in batches until deep brown.',
-      'Put it in a slow cooker.',
-      'Blend the ale or broth, chipotles, vinegar, lime juice, garlic, 4 tsp cumin, 2 tsp oregano and 1/2 tsp cloves until smooth. Pour over the beef and add 4 bay leaves.',
-      'Cook 8 hours on low or 6 hours on high. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
-      'Shred with two forks and toss with 3 to 4 ladles of the sauce. Serve in tortillas.',
+      'Cut the beef into 12 to 15 large pieces and trim off big lumps of fat. Pat it dry and season with 1 tsp each kosher salt and pepper.',
+      "Heat the oil in a large, heavy skillet over high heat. Brown the beef in batches, a couple of minutes on each side, until deep brown. Don't crowd the pan. Move it to the slow cooker.",
+      'Blend the ale or broth, chipotles, vinegar, lime juice, garlic, 4 tsp cumin, 2 tsp oregano and 1/2 tsp cloves until smooth. Chipotles are hot, so use fewer for a mild version.',
+      'Pour the sauce over the beef and tuck in 4 bay leaves.',
+      'Cover and cook 8 hours on low or 6 hours on high. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
+      'Take out the bay leaves. Move the beef to a big bowl, shred it with two forks and toss with 3 to 4 ladles of the sauce, so it is juicy but not swimming.',
+      'Warm the tortillas in a dry skillet and fill them with the beef.',
     ],
     temperatures: [
       {
@@ -1328,11 +1346,13 @@ export default [
       },
     ],
     steps: [
-      'Cook the garlic and onion in the oil over high heat until soft. Brown the beef, breaking it up.',
-      'Add the onion powder, 2 tsp each cumin and paprika, 1 tsp oregano, cayenne, 1 tsp salt, tomato paste and 2 tbsp water. Cook 2 minutes more, until the beef is cooked through. Ground meat is done at 160°F.',
-      'Heat the oven to 350°F. Spread half the chips on a tray and add half the cheese sauce, beef and cheese. Repeat. Our Nacho Cheese Sauce works here.',
-      'Bake 15 minutes, until the cheese melts.',
-      'Top with green onions and serve with the guacamole, salsa and sour cream.',
+      'Chop the onion, mince the garlic and slice the green onions. Heat the oil in a large skillet over high heat and cook the garlic and onion about 2 minutes, until soft.',
+      'Add the beef and break it up until browned.',
+      'Add the onion powder, 2 tsp each cumin and paprika, 1 tsp oregano, the cayenne, 1 tsp salt, the tomato paste and 2 tbsp water. Cook 2 minutes more, until no pink is left. Ground meat is done at 160°F.',
+      'Heat the oven to 350°F. Warm the cheese sauce so it pours. Our Nacho Cheese Sauce works here.',
+      'Spread half the chips on a large baking tray. Spoon over half the cheese sauce and half the beef and scatter on half the grated cheese. Repeat with the rest. Two thin layers mean fewer dry chips.',
+      'Bake 15 minutes, until the cheese has melted and the edges of the chips are toasted.',
+      'Meanwhile mash the avocados with a little salt for a quick guacamole. Top the nachos with the green onions and serve right away with the guacamole, salsa and sour cream.',
     ],
     temperatures: [
       {
@@ -1451,11 +1471,12 @@ export default [
       },
     ],
     steps: [
-      'Cook the onion, jalapeño and garlic in 1 tbsp oil over medium 2 to 3 minutes.',
-      'Add the flour, 2 tbsp chili powder, 1/2 tsp cumin, garlic powder, cayenne, 3/4 tsp salt and the rest of the oil. Cook 2 minutes.',
-      'Stir in the tomato paste, drained beans, both cans of tomatoes, corn and broth. Scrape the pot.',
-      'Add the chicken, cover and boil, then simmer on medium-low 45 minutes, until it reaches 165°F.',
-      'Shred the chicken and stir it back in.',
+      'Dice the onion, mince the garlic and finely chop the jalapeño. Leave out its seeds for less heat. Drain and rinse the beans.',
+      'Heat 1 tbsp of the oil in a large pot over medium heat. Cook the onion, jalapeño and garlic 2 to 3 minutes, until they start to soften.',
+      'Add the other 2 tbsp oil, the flour, 2 tbsp chili powder, 1/2 tsp cumin, the garlic powder, cayenne and 3/4 tsp salt. Stir for 2 minutes. It makes a thick paste that flavors and thickens the soup.',
+      'Stir in the tomato paste, beans, both cans of tomatoes with their juice, the corn and the broth. Scrape the bottom of the pot so nothing sticks.',
+      'Add the chicken, whole. Cover and bring to a boil, then turn to medium-low and simmer 45 minutes, until the chicken reaches 165°F and shreds easily.',
+      'Lift out the chicken, pull it apart with two forks and stir it back in. Taste for salt.',
     ],
     temperatures: [
       {
@@ -1530,11 +1551,12 @@ export default [
       },
     ],
     steps: [
-      'Mix the chicken, cream cheese, cheese, taco seasoning and salsa verde.',
-      'Warm the tortillas in a skillet 15 to 30 seconds a side, without browning.',
-      'Spread 3 tbsp of filling on each and roll it up.',
-      'Heat 1/2 inch of oil to 350°F.',
-      'Fry seam down, 3 or 4 at a time, 2 to 3 minutes a side, until golden. Drain on paper towels. Heat the cooked chicken to 165°F.',
+      'Take the cream cheese out early so it softens. Mix it with the chicken, shredded cheese, taco seasoning and salsa verde until it holds together.',
+      "Warm the tortillas in a dry skillet over medium heat 15 to 30 seconds a side, until they bend easily. Don't brown them, or they crack. Keep them under a towel.",
+      'Spread 3 tbsp of filling in a line near one edge of each tortilla. Roll it up tightly and set it seam side down. A toothpick holds any that come loose.',
+      'Pour 1/2 inch of oil into a deep skillet and heat it to 350°F. The edge of a tortilla should sizzle right away.',
+      'Fry 3 or 4 at a time, seam side down first, for 2 to 3 minutes. Turn and fry 2 to 3 minutes more, until golden and crisp. Never leave hot oil alone on the stove.',
+      'Drain on paper towels and take out any toothpicks. Heat the cooked chicken to 165°F. Cut one open to check that the middle is hot.',
     ],
     temperatures: [
       {
@@ -1665,11 +1687,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 375°F. Mix the cumin, cayenne, 1 tsp salt and 1/4 tsp pepper and coat the fish.',
-      'Drizzle with the oil and dot with butter on a lined sheet. Bake 20 to 25 minutes. Broil 3 to 5 minutes at the end to brown it. Fish is done at 145°F, or when it flakes easily and is no longer see-through.',
-      'Whisk the sour cream, mayonnaise, 2 tbsp lime juice, garlic powder and Sriracha.',
-      'Toast the tortillas in a dry skillet over medium-high.',
-      'Fill with fish, shredded cabbage, avocado, tomato, onion, cilantro, cheese and sauce. Serve with lime.',
+      'Heat the oven to 375°F and line a rimmed baking sheet. Mix the cumin, cayenne, 1 tsp salt and 1/4 tsp pepper. Pat the fish dry and rub the spices on both sides.',
+      'Lay the fish on the sheet, drizzle with the oil and dot with small pieces of the butter.',
+      'Bake 20 to 25 minutes, checking thin pieces early. Broil 3 to 5 minutes at the end to brown the edges, watching closely. Fish is done at 145°F, or when it flakes easily and is no longer see-through.',
+      'For the sauce, whisk the sour cream, mayonnaise, 2 tbsp lime juice, the garlic powder and Sriracha.',
+      'Shred the cabbage finely, dice the tomatoes and red onion, slice the avocado, chop the cilantro and crumble the cheese. Cut the rest of the limes into wedges.',
+      'Toast the tortillas in a dry skillet over medium-high heat until soft with a few brown spots. Use two for each taco, because small corn tortillas tear easily.',
+      'Break the fish into large pieces. Fill the tortillas with fish and vegetables, add the cheese and sauce, and serve with the lime wedges.',
     ],
     temperatures: [
       {
@@ -1785,11 +1809,13 @@ export default [
       },
     ],
     steps: [
-      'Very finely chop the shallot, jalapeño and garlic. Mix with the diced tomato, avocado, 1 tbsp lime juice, cilantro and 3/4 tsp salt.',
-      'Toss the shrimp with olive oil, chili powder, cayenne and 1/2 tsp salt.',
-      'Grill over medium heat, 1 1/2 to 2 minutes a side, until opaque. A hot skillet works too. Shrimp is done when it is white and opaque all the way through.',
-      'Warm the tortillas 20 seconds a side.',
-      'Fill with shrimp, salsa and shredded cabbage. Serve with sour cream and lime.',
+      'Very finely chop the shallot, jalapeño and garlic. Dice the tomato and avocado. Mix them gently with 1 tbsp lime juice, the cilantro and 3/4 tsp salt.',
+      'Shred the cabbage finely. Cut the rest of the limes into wedges.',
+      'Peel and devein the shrimp and pat them dry. Toss with the olive oil, chili powder, cayenne and 1/2 tsp salt.',
+      "Heat the grill to medium and oil the grates, or heat a large skillet over medium-high. Thread small shrimp on skewers so they don't fall through.",
+      'Cook the shrimp 90 seconds to 2 minutes a side, until they curl and turn pink. Shrimp is done when it is white and opaque all the way through. Take them off right away, since they turn tough fast.',
+      'Warm the tortillas about 20 seconds a side on the grill or in a dry skillet.',
+      'Fill them with the shrimp, avocado salsa and cabbage. Serve with the sour cream and lime wedges.',
     ],
     temperatures: [
       {
@@ -1867,12 +1893,12 @@ export default [
       },
     ],
     steps: [
-      'Rub the pork with 2 1/2 tsp salt, 1 tsp pepper, 1 tbsp oregano, 2 tsp cumin and 1 tbsp oil.',
-      'Put it in a slow cooker fat side up with the onion, jalapeño, garlic and orange juice.',
-      'Cook 10 hours on low or 7 hours on high. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
-      'Cool a little and shred. Skim the fat and boil the juices down to about 2 cups if there is more.',
-      'Heat 1 tbsp oil in a skillet on high. Crisp the pork in batches with some of the juices until the bottom is golden, then turn briefly.',
-      'Spoon over more juices and serve in tortillas.',
+      'Pat the pork dry. Mix 2 1/2 tsp salt, 1 tsp pepper, 1 tbsp oregano, 2 tsp cumin and 1 tbsp of the oil, and rub it all over the pork.',
+      'Chop the onion and jalapeño and mince the garlic. Put the pork in the slow cooker with the fatty side up, so the fat melts down over it. Scatter the vegetables on top and pour in the orange juice.',
+      'Cover and cook 10 hours on low or 7 hours on high. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
+      'Lift out the pork, let it cool a little, and shred it with two forks. Spoon the fat off the juices. If there are more than about 2 cups, boil them in a pan until reduced.',
+      'Heat the other 1 tbsp oil in a large skillet over high heat. Spread out some of the pork in one layer and drizzle with a little juice. Leave it until the bottom is golden and crisp, then turn it briefly. Do this in batches.',
+      'Spoon more of the juices over so it stays moist. Serve in warm tortillas.',
     ],
     temperatures: [
       {
@@ -1977,10 +2003,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F. Bake the tortillas 4 minutes, flip and bake 4 to 5 minutes more, until crisp.',
-      'Brown the beef with the onion, garlic powder, 1 tsp salt and taco seasoning. Ground meat is done at 160°F.',
-      'Warm the refried beans.',
-      'Layer the tortillas with beans, beef, lettuce, tomato, avocado, pico, cheese and cilantro.',
+      'Heat the oven to 425°F. Lay the tortillas on two baking sheets in one layer. Bake 4 minutes, flip, and bake 4 to 5 minutes more, until crisp and golden at the edges. They get crisper as they cool.',
+      'Meanwhile finely chop the onion, shred the lettuce, dice the tomatoes and avocado, and chop the cilantro.',
+      'Cook the beef and onion in a large skillet over medium-high heat, breaking up the meat, until no pink is left, about 5 to 7 minutes. Spoon off extra fat.',
+      'Stir in the garlic powder, 1 tsp salt and the taco seasoning. Add a splash of water if it looks dry and cook for 1 minute. Ground meat is done at 160°F.',
+      'Warm the refried beans in a small pan over medium-low heat, stirring, until spreadable.',
+      'Spread each tortilla with beans, which holds everything else on. Add the beef, lettuce, tomato, avocado, pico, cheese and cilantro. Eat right away, while they are crisp.',
     ],
     temperatures: [
       {
@@ -2093,11 +2121,13 @@ export default [
       },
     ],
     steps: [
-      'Mix the flour, 1 tbsp chili powder, 1 tsp cumin, garlic powder, 1/4 tsp oregano, a pinch of cinnamon and 1/4 tsp salt.',
-      'Heat the oil over medium until a little flour sizzles. Cook the spice mix for 1 minute.',
-      'Whisk in the tomato paste, then the broth. Simmer 5 to 7 minutes.',
-      'On the lowest heat stir in the cilantro and vinegar. Toss in the chips until coated.',
-      'Top with cheese, radish, avocado, fried eggs and lime. Serve right away. Cook the eggs until the yolk and white are firm.',
+      'Mix the flour, 1 tbsp chili powder, 1 tsp cumin, the garlic powder, 1/4 tsp oregano, a pinch of cinnamon and 1/4 tsp salt. Have the tomato paste and broth ready beside the stove.',
+      "Heat the oil in a large skillet over medium heat. It is ready when a pinch of flour sizzles. Add the spice mix and whisk for 1 minute, until it smells toasty. Don't walk away, because it burns fast.",
+      'Whisk in the tomato paste. Slowly pour in the broth, whisking all the time so there are no lumps.',
+      'Simmer 5 to 7 minutes, whisking often, until it is a little thicker and coats a spoon.',
+      'While it simmers, fry the eggs in a little oil in another pan. Cook the eggs until the yolk and white are firm. Slice the radish and avocado and cut the lime into wedges.',
+      'Turn the sauce to the lowest heat and stir in the cilantro and vinegar. Add the chips and fold gently until coated.',
+      'Serve right away, before the chips go soft, topped with the cheese, radish, avocado and eggs. Squeeze the lime over.',
     ],
     temperatures: [
       {
@@ -2217,11 +2247,13 @@ export default [
       },
     ],
     steps: [
-      'Mix 5 tbsp olive oil, 1 tbsp lime zest, 4 garlic cloves, 1 1/4 tsp chili powder, 1/2 tsp coriander, 1/4 tsp oregano, the honey, 1 1/4 tsp salt and 1/2 tsp pepper. Marinate the chicken in the fridge at least 6 hours.',
-      'Blend the jalapeño, cilantro, 1 garlic clove, mayonnaise, sour cream, 1 tbsp lime juice, 2 tbsp olive oil and 1/2 tsp salt until smooth. Chill.',
-      'Heat the grill to high and oil the grates. Grill the chicken covered 2 to 3 minutes a side, until it reaches 165°F.',
-      'Cut it into bites.',
-      'Fill bowls with warm rice, then chicken, beans, corn, tomato, avocado and the green sauce.',
+      'If you are using breasts, pound them to an even 1/2 inch thick. Grate the zest of the limes, then squeeze them.',
+      'In a large zip bag or bowl, mix 5 tbsp olive oil, 1 tbsp lime zest, 4 minced garlic cloves, 1 1/4 tsp chili powder, 1/2 tsp coriander, 1/4 tsp oregano, the honey, 1 1/4 tsp salt and 1/2 tsp pepper. Add the chicken, turn to coat and chill at least 6 hours.',
+      'For the green sauce, blend the jalapeño, cilantro, 1 garlic clove, the mayonnaise, sour cream, 1 tbsp lime juice, 2 tbsp olive oil and 1/2 tsp salt until smooth. Take out the jalapeño seeds first if you want it mild. Keep it in the fridge.',
+      'Heat the grill to high and oil the grates. Lift out the chicken and throw away the marinade.',
+      'Grill with the lid closed 2 to 3 minutes a side, until browned and 165°F in the thickest part. A hot skillet on medium-high works too.',
+      'Rest the chicken a few minutes, then cut it into bite-size pieces. Warm the rice, beans and corn, dice the tomatoes and slice the avocado.',
+      'Fill bowls with the rice, then the chicken, beans, corn, tomatoes and avocado, and spoon the green sauce over.',
     ],
     temperatures: [
       {
@@ -2313,12 +2345,14 @@ export default [
       },
     ],
     steps: [
-      'Toast the dried chiles, remove the stems and seeds and soak in boiling water for 30 minutes. Blend with 2 cups of the soaking water until smooth.',
-      'Sear the cubed pork in 1 tbsp oil over medium-high for 8 to 10 minutes. Take it out.',
-      'Cook the onion in the rest of the oil 4 to 5 minutes, then the garlic for 1 to 2.',
-      'Add 7 cups stock, the drained hominy, 2 bay leaves, 1 tbsp cumin, 1 tbsp oregano, the pork and the chile sauce.',
-      'Cover and simmer on medium-low 1 1/2 to 2 hours, until the pork shreds easily. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
-      'Shred the pork and return it. Season and add toppings.',
+      'Pull the stems off the dried chiles and shake out the seeds. Toast them in a dry pot over medium heat for a few seconds a side, just until you can smell them. Burnt chiles turn bitter.',
+      'Cover the chiles with boiling water and soak 30 minutes, until soft. Blend them with 2 cups of the soaking water for about 1 minute, until smooth.',
+      'Cut the pork into 1 1/2-inch cubes and pat dry. Dice the onion and mince the garlic. Drain and rinse the hominy.',
+      'Heat 1 tbsp of the oil in a large soup pot over medium-high heat. Brown the pork 8 to 10 minutes, turning it now and then. Move it to a plate.',
+      'Add the other 1 tbsp oil and the onion. Cook 4 to 5 minutes, until soft, then stir in the garlic for 1 to 2 minutes.',
+      'Add 7 cups stock, the hominy, 2 bay leaves, 1 tbsp cumin, 1 tbsp oregano, the pork and the chile sauce. Bring to a simmer.',
+      'Cover and turn to medium-low. Simmer 1 hour and 30 minutes to 2 hours. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
+      'Lift out the pork, shred it with two forks and return it. Take out the bay leaves. Add the last cup of stock if the soup is too thick, and taste for salt. Top with the cabbage and a squeeze of lime.',
     ],
     temperatures: [
       {
@@ -2400,10 +2434,12 @@ export default [
       },
     ],
     steps: [
-      'Drain the beans and tip them into a bowl with the frozen corn, no need to thaw.',
-      'Finely chop the onion, garlic and cilantro. Stir them in with the cheddar and taco seasoning.',
-      'Spoon about 1/2 cup onto half of each tortilla and fold it over.',
-      'Cook in a skillet over medium heat until both sides are browned and the cheese has melted. Slice and serve. Uncooked ones freeze for up to 3 months.',
+      "Drain and rinse the beans and shake off the water, so the filling isn't wet. Put them in a large bowl with the frozen corn. There is no need to thaw it.",
+      'Finely chop the onion, garlic and cilantro and grate the cheddar. Stir them into the beans with the taco seasoning until evenly mixed.',
+      'Spoon about 1/2 cup of filling onto half of each tortilla, spread it almost to the edge and fold the other half over.',
+      'Heat a skillet over medium heat, with no oil for a crisp, dry outside or a little oil for a richer one. Cook one or two at a time for a few minutes a side, until browned and crisp and the cheese has melted.',
+      'Keep the heat at medium, because on high the tortilla burns while the middle is still cold.',
+      'Let them cool a minute, then cut into wedges. Uncooked ones freeze for up to 3 months: stack them with parchment paper between.',
     ],
     source: {
       site: 'Budget Bytes',
@@ -2486,11 +2522,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F. Cook the beef, shallot, garlic, tomato paste, 1/2 tsp cumin, 1/2 tsp chili powder and 1/4 tsp salt in the oil over medium for about 3 minutes, until no pink is left. Ground meat is done at 160°F.',
-      'Add 2 tbsp water for 1 minute. Cool about 30 minutes.',
-      'Stir in the cheese and cilantro.',
-      'Put about 1 1/2 tbsp on each dough round, brush the edge with beaten egg, fold and pinch shut.',
-      'Bake on a lined sheet 15 to 17 minutes, until golden. Cool 10 minutes.',
+      'Thaw the dough in the fridge if it is frozen, and keep it cold until you need it. Heat the oil in a skillet over medium heat until it shimmers.',
+      'Add the beef, shallot, garlic, tomato paste, 1/2 tsp cumin, 1/2 tsp chili powder and 1/4 tsp salt. Break up the meat and cook about 3 minutes, until no pink is left. Ground meat is done at 160°F.',
+      'Add 2 tbsp water and cook 1 minute more, so the filling is moist. Cool it about 30 minutes. Warm filling makes the dough soft and hard to seal.',
+      'Heat the oven to 425°F with a rack in the middle. Line a large baking sheet with parchment paper. Beat the egg.',
+      "Stir the cheese and cilantro into the cool beef. Cut puff pastry into 4 to 5-inch circles if you don't have dough rounds.",
+      "Put about 1 1/2 tbsp of filling on each round. Don't overfill, or they burst. Brush the edge with the egg, fold into a half moon and press the edges shut with a fork. Brush the tops with egg.",
+      'Bake 15 to 17 minutes, until puffed and deep golden. Cool 10 minutes, because the filling is very hot.',
     ],
     temperatures: [
       {
@@ -2597,11 +2635,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F. Toss the sweet potato chunks with 2 tbsp oil, the cayenne and 1/4 tsp salt. Roast 30 to 40 minutes, tossing halfway.',
-      'Cook the onion in 1 tbsp oil. Add 2 tsp cumin, 1/4 tsp chili powder, the drained beans and 1/3 cup water. Simmer, mash half and add 1 tsp lime juice.',
-      'Toast the pepitas for 5 minutes. Blend them with the avocados, cilantro, jalapeño, garlic, 2 tbsp lime juice, 2 tbsp water and 1/2 tsp salt.',
-      'Warm the tortillas.',
-      'Fill with beans, sweet potato, the avocado dip and feta.',
+      'Heat the oven to 425°F and line a large sheet pan. Peel the sweet potatoes if you like and cut them into 1-inch chunks. Toss with 2 tbsp of the oil, the cayenne and 1/4 tsp salt and spread in one layer.',
+      'Roast 30 to 40 minutes, tossing halfway, until soft inside and browned at the edges.',
+      'Meanwhile chop the onion and drain and rinse the beans. Heat the other 1 tbsp oil in a saucepan over medium heat and cook the onion until soft, about 5 minutes.',
+      'Stir in 2 tsp cumin and 1/4 tsp chili powder for about 30 seconds. Add the beans and 1/3 cup water, cover and simmer 5 minutes. Mash about half the beans, then stir in 1 tsp lime juice. Keep warm.',
+      'Toast the pepitas in a dry skillet over medium heat about 5 minutes, stirring often, until they pop and turn golden.',
+      'Blend the pepitas with the avocados, cilantro, jalapeño, garlic, 2 tbsp lime juice, 2 tbsp water and 1/2 tsp salt until mostly smooth. Take the seeds out of the jalapeño for less heat.',
+      'Warm the tortillas in a dry skillet, a few seconds a side. Fill with the beans and sweet potato, then the avocado dip and feta.',
     ],
     source: {
       site: 'Cookie and Kate',
@@ -2691,11 +2731,13 @@ export default [
       },
     ],
     steps: [
-      'Brown the beef in the oil over medium heat. Drain extra fat.',
-      'Add the onion and garlic and cook until soft.',
-      'Add the corn, drained beans and the tomatoes with their juice.',
-      'Stir in the tomato paste, both seasonings and 2 cups water.',
-      'Bring to a boil, then simmer uncovered on medium-low for 15 minutes, stirring now and then. Ground meat is done at 160°F.',
+      'Dice the onion and mince the garlic. Drain and rinse both cans of beans.',
+      'Heat the oil in a large soup pot over medium heat. Add the beef and break it up until browned with no pink left. Spoon off extra fat.',
+      'Add the onion and garlic. Cook about 5 minutes, stirring now and then, until soft.',
+      'Add the corn, beans and the tomatoes with their juice.',
+      'Stir in the tomato paste, taco seasoning, ranch seasoning and 2 cups water until the paste has dissolved.',
+      'Turn up the heat and bring to a boil. Turn to medium-low and simmer uncovered 15 minutes, stirring now and then. Ground meat is done at 160°F.',
+      'Taste before adding salt, because the seasoning packets are salty.',
     ],
     temperatures: [
       {
@@ -2794,11 +2836,12 @@ export default [
       },
     ],
     steps: [
-      'Brown the beef in the oil about 3 minutes. Add the onion for 3 to 4 minutes, then the garlic for 30 seconds.',
-      'Stir in the taco seasoning and 1/2 tsp salt.',
-      'Add the tomatoes, drained beans, corn, rice and stock. Bring to a boil.',
-      'Cover and simmer on low about 15 minutes, until the rice is tender. Ground meat is done at 160°F.',
-      'Top with the cheese, cover and rest 5 minutes off the heat.',
+      'Dice the onion, mince the garlic, and drain and rinse the beans.',
+      'Heat the oil in a large, deep skillet with a tight lid over medium-high heat. Brown the beef about 3 minutes, breaking it up. Add the onion and cook 3 to 4 minutes, until soft. Stir in the garlic for 30 seconds.',
+      'Stir in the taco seasoning and 1/2 tsp salt until the meat is coated.',
+      'Add the tomatoes with their juice, the beans, corn, dry rice and stock. Stir once, scraping the bottom, and bring to a boil.',
+      'Cover and turn to low. Simmer about 15 minutes without lifting the lid, until the rice is tender and the liquid is absorbed. If the rice is still firm, add a splash of water and give it a few more minutes. Ground meat is done at 160°F.',
+      'Take it off the heat. Sprinkle the cheese over, cover and rest 5 minutes, until melted.',
     ],
     temperatures: [
       {
@@ -2894,11 +2937,12 @@ export default [
       },
     ],
     steps: [
-      'Cook the onion and garlic in the oil over medium until soft. Add the beef and brown it.',
-      'Stir in the taco seasoning, tomatoes, chiles, pasta and broth.',
-      'Cover and bring to a boil.',
-      'Turn to medium-low and simmer about 10 minutes, stirring often, until the pasta is tender. Ground meat is done at 160°F.',
-      'Stir in the cheddar and top with green onions.',
+      'Dice the onion, mince the garlic, grate the cheddar and slice the green onions.',
+      'Heat the oil in a large, deep skillet or pot over medium heat. Cook the onion and garlic until soft, about 3 to 5 minutes. Add the beef and break it up until browned with no pink left.',
+      'Stir in the taco seasoning, the tomatoes with their juice, the green chiles, the dry pasta and the broth. Push the pasta under the liquid.',
+      'Cover, turn up the heat and bring to a full boil.',
+      "Give it a stir and turn to medium-low. Simmer about 10 minutes, stirring often so the pasta doesn't stick, until it is tender and the sauce is thick. Ground meat is done at 160°F. Add a splash of broth if it dries out first.",
+      'Turn off the heat and stir in the cheddar until melted. Top with the green onions.',
     ],
     temperatures: [
       {

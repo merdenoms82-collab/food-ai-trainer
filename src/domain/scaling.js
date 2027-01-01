@@ -169,7 +169,7 @@ export function scaleAmount(text, factor, indivisible) {
 
 /** What follows an amount that is meant per piece or per batch, not in total. */
 const PER_PIECE =
-  /^(?: of)? ?(?:filling\b|batter|oil each|at a time|onto half|on each|sauce on|sauce, leaving|in it|slices of cheese and|can\b)/;
+  /^(?: of)? ?(?:filling\b|batter|oil each|oil for each|each(?=[.,;)])|at a time|onto half|on each|sauce on|sauce over the dough|sauce, leaving|in it|slices of cheese and|can\b)/;
 
 export function scaleStep(step, factor) {
   if (factor === 1) return step;

@@ -51,11 +51,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 450°F with a rack in the top third. Line a sheet pan.',
-      'Lay the salmon in the middle and the asparagus around it. Oil and season both.',
-      'Mash the butter with the lemon juice, garlic, parsley, 1 tsp salt and 1/4 tsp pepper.',
-      'Spread most of it on the salmon and dot the rest on the asparagus. Top the salmon with lemon slices.',
-      'Bake 10 to 12 minutes, then broil 2 to 3 minutes, until it reaches 145°F.',
+      'Take the butter out early so it softens. Set an oven rack in the top third and heat the oven to 450°F. Line a rimmed sheet pan with parchment paper.',
+      'Snap or cut the tough, woody ends off the asparagus. Mince the garlic, chop the parsley and slice the lemon.',
+      'Lay the salmon down the middle of the pan, skin side down, and the asparagus on both sides. Drizzle the asparagus with the oil. Season everything lightly with salt and pepper.',
+      'Mash the butter with the lemon juice, garlic, parsley, 1 tsp salt and 1/4 tsp pepper until blended.',
+      'Spread about three quarters of it over the salmon and dot the rest on the asparagus. Lay the lemon slices on the fish.',
+      'Bake 10 to 12 minutes, closer to 10 for thin pieces. Broil 2 to 3 minutes to brown the top, watching it closely.',
+      'The salmon is done when it flakes easily with a fork and reads 145°F in the thickest part. Spoon the butter from the pan over the top.',
     ],
     temperatures: [
       {
@@ -133,12 +135,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the grill to high. Mash the bread and milk into a chunky paste.',
-      'Stir in 2 1/2 tsp kosher salt, 1 tsp pepper, the minced garlic, Worcestershire and ketchup.',
-      'Add the beef and sliced scallions. Mix by hand until just combined.',
-      'Shape 8 patties, 3/4 inch thick, with a dent in the middle of each.',
-      'Oil the grates. Grill covered 2 to 4 minutes, until browned, then flip and finish. Ground beef is safe at 160°F.',
-      'Toast the buns on the cooler side and fill them.',
+      'Heat the grill to high with the lid closed. Mince the garlic and thinly slice the scallions, if using.',
+      'Cut the crusts off the bread and cut it into small cubes. In a large bowl, mash it with the milk using a fork until you have a chunky paste. This keeps the burgers juicy even when cooked through.',
+      'Stir in 2 1/2 tsp kosher salt, 1 tsp pepper, the garlic, Worcestershire and ketchup.',
+      'Add the beef and scallions. Mix with your hands until just combined. Too much mixing makes tough burgers.',
+      "Divide into 8 patties, about 3/4 inch thick and a little wider than the buns, since they shrink. Press a shallow dent in the middle of each so they don't puff up.",
+      "Oil the grates. Grill with the lid closed 2 to 4 minutes, until browned underneath. Flip and cook a few minutes more. Don't press them, which squeezes out the juice.",
+      'Check the middle with a thermometer: ground beef is safe at 160°F. Toast the buns cut side down on the cooler side of the grill for about a minute.',
+      'Set the burgers on the buns and add your favorite toppings.',
     ],
     temperatures: [
       {
@@ -234,11 +238,13 @@ export default [
       },
     ],
     steps: [
-      'Mash 1/2 tsp baking soda into the beef and rest it 20 minutes. Heat the oven to 350°F.',
-      'Melt 2 tbsp butter over medium heat. Cook the diced onion, pepper and garlic for 4 to 6 minutes.',
-      'Add the beef, 3/4 tsp salt, 1/2 tsp pepper, 1 1/2 tsp smoked paprika, 3/4 tsp cumin, 1/2 tsp oregano and 3/4 tsp dry mustard. Break it up and brown it, about 3 minutes.',
-      'Stir in the tomato sauce, tomato paste, Worcestershire and hot sauce. Simmer uncovered 10 minutes, until thick and the beef is cooked through. Ground meat is done at 160°F.',
-      'Butter the buns and toast them in the oven for 5 minutes, then fill.',
+      'In a bowl, mash 1/2 tsp baking soda into the beef with your hands and leave it 20 minutes. It sounds odd, but it keeps the meat tender. Heat the oven to 350°F.',
+      'Meanwhile finely dice the onion and bell pepper and chop the garlic.',
+      'Melt 2 tbsp of the butter in a large skillet over medium heat until it bubbles. Cook the onion, pepper and garlic 4 to 6 minutes, stirring often, until soft.',
+      'Add the beef, 3/4 tsp salt, 1/2 tsp pepper, 1 1/2 tsp smoked paprika, 3/4 tsp cumin, 1/2 tsp oregano and 3/4 tsp dry mustard. Break the meat up small and cook about 3 minutes, until mostly browned.',
+      'Stir in the tomato sauce, tomato paste, Worcestershire and hot sauce. Turn the heat down and simmer uncovered about 10 minutes, until thick enough to sit on a bun. Ground meat is done at 160°F.',
+      'While it simmers, spread the last of the butter on the cut sides of the buns. Set them butter side up on a baking sheet and toast in the oven about 5 minutes.',
+      'Taste the filling for salt, then pile it onto the buns.',
     ],
     temperatures: [
       {
@@ -311,11 +317,12 @@ export default [
       },
     ],
     steps: [
-      'Pound breasts to 1/2 inch. Whisk the oil, garlic, brown sugar, 2 tsp paprika, 1 tsp each cumin and chili powder, the cayenne and 1 1/4 tsp salt.',
-      'Coat the chicken and marinate 6 to 24 hours in the fridge.',
-      'Heat the grill to high and oil the grates.',
-      'Grill covered 2 to 3 minutes. Flip and brush with sauce.',
-      'Cook 2 to 3 minutes more, until it reaches 165°F. Serve with the rest of the sauce.',
+      'If you are using breasts, cover them with plastic wrap and pound to an even 1/2 inch thick. Tenderloins are fine as they are. Mince the garlic.',
+      'In a large bowl or zip bag, mix the oil, garlic, brown sugar, 2 tsp smoked paprika, 1 tsp each cumin and chili powder, the cayenne and 1 1/4 tsp salt.',
+      'Add the chicken and turn it until coated. Cover and marinate in the fridge 6 to 24 hours.',
+      'When you are ready to cook, heat the grill to high and oil the grates. Pour about half the barbecue sauce into a small bowl for brushing. Keep the rest clean for the table.',
+      'Grill the chicken with the lid closed 2 to 3 minutes, until marked underneath. Flip it and brush the cooked side with sauce. Sauce burns easily, which is why it goes on late.',
+      'Cook 2 to 3 minutes more, until the thickest part reads 165°F. Tenderloins finish first. Serve with the clean sauce.',
     ],
     temperatures: [
       {
@@ -413,12 +420,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 350°F. Soak the bread crumbs in the milk for 1 minute.',
-      'Whisk the egg with 1 tsp Worcestershire, 1 tsp Italian seasoning, garlic powder, 1 tsp salt and 1/4 tsp pepper.',
-      'Gently mix the beef, crumbs, egg and finely chopped onion. Shape a loaf about 8 by 6 inches.',
-      'Stir the ketchup, brown sugar, 1 tbsp Worcestershire and mustard into a glaze. Brush a thin layer over the loaf.',
-      'Bake 30 minutes. Spread on the rest of the glaze.',
-      'Bake 20 to 25 minutes more, until 160°F inside. Rest 5 to 10 minutes before slicing.',
+      'Heat the oven to 350°F with a rack in the middle. Line a baking sheet with parchment paper. Chop the onion very finely, since big pieces make the loaf fall apart.',
+      'Stir the bread crumbs into the milk and leave them 1 minute. This keeps the meatloaf moist.',
+      'In a large bowl, whisk the egg with 1 tsp of the Worcestershire, the Italian seasoning, garlic powder, 1 tsp salt and 1/4 tsp pepper.',
+      'Add the beef, soaked crumbs and onion. Mix gently with your hands and stop as soon as it is blended.',
+      'Shape a loaf on the baking sheet, about 8 by 6 inches and 1 1/2 inches high.',
+      'Stir together the ketchup, brown sugar, the other 1 tbsp Worcestershire and the mustard. Brush a thin layer over the loaf and save the rest.',
+      'Bake 30 minutes. Take it out and spread on the rest of the glaze.',
+      'Bake 20 to 25 minutes more, until the center reads 160°F. Rest 5 to 10 minutes before slicing, so the juices stay in.',
     ],
     temperatures: [
       {
@@ -497,11 +506,13 @@ export default [
       },
     ],
     steps: [
-      'Mix 1 cup buttermilk with 1 1/2 tsp salt and 1/4 tsp each cayenne, garlic powder and paprika. Soak the chicken in the fridge at least 4 hours.',
-      'Mix the flour, baking powder, 1 heaping tsp salt, 3/4 tsp pepper and 3/4 tsp each garlic powder and paprika. Stir in 3 tbsp buttermilk until clumpy.',
-      'Press the chicken into the coating.',
-      'Heat 3/4 inch of oil to 350°F. Fry in batches a few minutes a side, until golden and 165°F inside.',
-      'Drain on paper towels.',
+      'In a large bowl, mix 1 cup of the buttermilk with 1 1/2 tsp salt and 1/4 tsp each cayenne, garlic powder and paprika. Trim off any white tendon from the chicken, add the chicken and turn to coat.',
+      'Cover and soak in the fridge at least 4 hours, or up to a day.',
+      'In a shallow dish, mix the flour, baking powder, 1 heaping tsp salt, 3/4 tsp pepper and 3/4 tsp each garlic powder and paprika. Drizzle in the last 3 tbsp buttermilk and stir with a fork until you see small clumps. They fry up extra crunchy.',
+      'Lift the chicken out a few pieces at a time and press it firmly into the flour on both sides. Use one hand for wet and one for dry to keep them from caking.',
+      'Pour 3/4 inch of oil into a deep, heavy pot and heat over medium-high to 350°F. Without a thermometer, drop in a cube of bread: it should sizzle right away.',
+      'Lower in a few pieces at a time, away from you, without crowding. Fry a few minutes a side, until deep golden and 165°F inside. Turn the heat down if they brown too fast.',
+      'Drain on paper towels. Let the oil come back to 350°F between batches. Never leave hot oil alone on the stove.',
     ],
     temperatures: [
       {
@@ -589,11 +600,12 @@ export default [
       },
     ],
     steps: [
-      'Bake the bacon on a foil-lined sheet at 400°F for 15 to 20 minutes. Drain.',
-      'Mix the mayonnaise, sour cream and mustard.',
-      'Butter the bread on both sides and toast in a pan over medium-high until golden.',
-      'Spread 1 tbsp sauce on 4 slices. Layer on the lettuce, tomato, bacon and avocado, with salt and pepper.',
-      'Spread sauce on the other slices, close and cut in half.',
+      'Heat the oven to 400°F. Line a rimmed baking sheet with foil and lay the bacon on it in one layer.',
+      'Bake 15 to 20 minutes, until browned and crisp. Thicker bacon takes longer. Drain it on paper towels.',
+      'Meanwhile mix the mayonnaise, sour cream and mustard. Wash the lettuce and dry it well, so the bread stays crisp. Cut the tomatoes into thick slices and the avocado into thin ones.',
+      'Spread the butter on both sides of the bread. Toast it in a dry skillet over medium-high heat until golden on each side.',
+      'Spread about 1 tbsp sauce on each of 4 slices. Layer on the lettuce, tomato, bacon and avocado. Sprinkle the tomato and avocado with a little salt and pepper.',
+      'Spread sauce on the other slices and set them on top, sauce side down. Cut in half and eat right away.',
     ],
     prep: {
       sauce: 'the sandwich sauce',
@@ -685,12 +697,14 @@ export default [
       },
     ],
     steps: [
-      'Season the roast with 4 tsp kosher salt and 1 1/2 tsp pepper. Leave it out for up to 1 hour. Heat the oven to 325°F.',
-      'Sear in the oil in a Dutch oven over medium-high, about 3 minutes a side. Take it out.',
-      'On medium, cook the onion 4 to 5 minutes, the garlic 30 seconds and the tomato paste 2 minutes.',
-      'Add the wine, scrape the pot and boil down by about a quarter.',
-      'Add the stock, 2 bay leaves, 1 tsp thyme, the roast and carrots. Bring to a simmer, cover and bake 3 to 4 hours, until fork-tender. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it shreds easily.',
-      'Shred the beef. Thicken the sauce with the cornstarch mixed with 2 tbsp cold water if you like. Top with parsley.',
+      'Season the roast all over with 4 tsp kosher salt and 1 1/2 tsp pepper. Let it stand at room temperature for up to 1 hour, no longer. Heat the oven to 325°F with a rack in the lower third.',
+      'Chop the onion, mince the garlic, chop the parsley, and peel the carrots and cut them into large chunks.',
+      'Heat the oil in a large Dutch oven or oven-safe pot over medium-high heat. Brown the roast about 3 minutes on each side, leaving it alone until each side is a deep golden brown. Take it out.',
+      'Turn down to medium. Cook the onion 4 to 5 minutes, until soft. Stir in the garlic for 30 seconds, then the tomato paste for 2 minutes.',
+      'Pour in the wine and scrape up everything stuck to the pot. Let it bubble 2 to 3 minutes, until about a quarter is gone.',
+      'Add the stock, 2 bay leaves and 1 tsp thyme. Put in the roast and carrots and bring to a simmer.',
+      "Cover tightly and bake 3 to 4 hours. The meat is safe at 145°F after a 3-minute rest, but it is still tough then. Keep going until it pulls apart easily with two forks. If it doesn't, give it another 30 minutes.",
+      'Take out the bay leaves and pull the beef into large pieces. For a thicker sauce, stir the cornstarch into 2 tbsp cold water, add it to the simmering pot and stir until it thickens. Top with the parsley.',
     ],
     temperatures: [
       {
@@ -791,10 +805,13 @@ export default [
       },
     ],
     steps: [
-      'Hard-boil the eggs, cool them in ice water, peel and chop.',
-      'Mix in the celery, onion, dill and chives.',
-      'Whisk the mayonnaise, Dijon, lemon juice, garlic, paprika, 1/4 tsp salt and 1/4 tsp pepper.',
-      'Fold the dressing into the eggs. Serve on bread. It keeps 3 to 5 days in the fridge.',
+      'Put the eggs in a pot, cover them with cold water by an inch and bring to a boil. Turn off the heat, cover and leave 12 minutes. The yolks should be firm all the way through.',
+      'Move the eggs to a bowl of ice water until completely cold, about 10 minutes. This makes them easier to peel.',
+      'Meanwhile finely chop the celery, red onion, dill and chives, and mince the garlic.',
+      'In a small bowl, whisk the mayonnaise, Dijon, lemon juice, garlic, paprika, 1/4 tsp salt and 1/4 tsp pepper.',
+      'Peel the eggs under running water, pat dry and chop them into chunky pieces. Put them in a bowl with the celery, onion and herbs.',
+      'Pour the dressing over and fold gently until coated. Taste for salt and pepper, then spoon onto the bread.',
+      "Keep leftovers in the fridge for 3 to 5 days, and don't leave it out for more than 2 hours.",
     ],
     temperatures: [
       {
@@ -912,11 +929,14 @@ export default [
       },
     ],
     steps: [
-      'Cut the chicken into 6 cutlets and pound to 1/2 inch. Marinate in the fridge, in the buttermilk, hot sauce and 1 tsp each salt, pepper, onion powder and garlic powder for 2 to 4 hours.',
-      'Mix the flour, baking powder, paprika, 1 tsp each onion powder, garlic powder and pepper, and 2 tsp salt. Coat the chicken.',
-      'Heat 1 inch of oil to 350°F and hold it at 300 to 325°F. Dip the chicken in the flour again.',
-      'Fry 3 to 4 minutes, flip and fry 2 to 3 more, until it reaches 165°F. Rest on a rack.',
-      'Toast the buns and stack with mayonnaise, lettuce, tomato and pickles.',
+      'Cut each breast in half sideways to make 6 cutlets. Cover with plastic wrap and pound to an even 1/2 inch thick.',
+      'In a bowl, mix the buttermilk, hot sauce and 1 tsp each salt, pepper, onion powder and garlic powder. Add the chicken, cover and marinate in the fridge 2 to 4 hours.',
+      'In a shallow dish, mix the flour, baking powder, paprika, 1 tsp each onion powder, garlic powder and pepper, and 2 tsp salt.',
+      'Lift out each piece, let the extra drip off, and press it firmly into the flour on both sides.',
+      'Pour 1 inch of oil into a deep, heavy pot and heat it to 350°F. Just before frying, press each piece in the flour again. This gives a craggy, crisp crust.',
+      'Fry 2 pieces at a time for 3 to 4 minutes. Flip and fry 2 to 3 minutes more, until deep golden and 165°F inside. Keep the oil between 300 and 325°F while you fry.',
+      'Drain on a wire rack, which keeps the bottom crisp. Never leave hot oil alone on the stove.',
+      'Toast the buns. Spread with mayonnaise and stack with the lettuce, chicken, sliced tomato and pickles.',
     ],
     temperatures: [
       {
@@ -1005,11 +1025,13 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 350°F and butter a baking sheet.',
-      'Cook the sliced onions in the oil and 2 tbsp butter over medium-high for 5 minutes. Add the sugar and cook 5 more, until browned. Take them out.',
-      'Add 3 cups water and the au jus mix to the pan and simmer as the package says.',
-      'Split the rolls. Layer mayonnaise, beef, onions and provolone. Close, brush with 2 tbsp melted butter and sprinkle with sesame seeds.',
-      'Bake 12 to 15 minutes, until the cheese melts. Serve with the au jus for dipping.',
+      'Heat the oven to 350°F and butter a rimmed baking sheet. Cut the onions into thin slices.',
+      'Heat the oil and 2 tbsp of the butter in a large skillet over medium-high heat. Cook the onions 5 minutes, stirring now and then, until soft. Sprinkle in the sugar and cook about 5 minutes more, until golden brown. Move them to a plate.',
+      'Pour 3 cups water into the same skillet and scrape up the brown bits. Stir in the au jus mix and simmer as the packet says. Keep it warm on low.',
+      'With a long bread knife, slice the rolls in half sideways without pulling them apart. Set the bottoms on the baking sheet.',
+      'Spread the mayonnaise on the bottoms. Layer on the beef, folding the slices, then the onions and the cheese. Put the tops on.',
+      'Melt the last 2 tbsp butter, brush it over the tops and sprinkle with the sesame seeds.',
+      'Bake uncovered 12 to 15 minutes, until the cheese melts and the tops are golden. Pull the rolls apart and serve with cups of the warm au jus for dipping.',
     ],
     source: {
       site: "Natasha's Kitchen",
@@ -1083,11 +1105,12 @@ export default [
       },
     ],
     steps: [
-      'Halve the chicken, pound to 1/4 inch and cut each piece in half.',
-      'Set out the flour mixed with the garlic salt, paprika and 1/2 tsp pepper, the beaten eggs, and the panko.',
-      'Coat the chicken in flour, egg and panko. Rest 10 minutes if you can.',
-      'Fry in hot oil over medium, 3 to 4 minutes a side, until golden and 165°F inside.',
-      'Drain, salt right away and serve with lemon.',
+      'Slice each breast in half sideways. Cover with plastic wrap and pound to about 1/4 inch thick, then cut each piece in half.',
+      'Set out 3 shallow dishes. Mix the flour with the garlic salt, paprika and 1/2 tsp pepper in the first. Beat the eggs in the second. Put the panko in the third.',
+      'Coat each piece in the flour and shake off the extra. Dip it in the egg, then press it into the panko on both sides. Rest 10 minutes if you have time, which helps the coating stick.',
+      'Heat the oil in a large skillet over medium heat until it shimmers. Add a few pieces with space between them.',
+      'Fry 3 to 4 minutes a side, until crisp and golden and 165°F inside. Turn the heat down if they brown too fast. Add a little oil between batches.',
+      'Drain on paper towels and sprinkle with salt right away, while it still sticks. Squeeze the lemon over to serve.',
     ],
     temperatures: [
       {
@@ -1152,11 +1175,14 @@ export default [
       },
     ],
     steps: [
-      'Let the steaks sit out for 20 minutes, then season them.',
-      'Sear in very hot oil, 2 minutes a side for medium-rare, and sear the fat edge. 145°F is the food-safe mark. Rest under foil.',
-      'Take the pan off the flame to add the brandy, then simmer about 1 minute.',
-      'Add the broth and boil 2 to 3 minutes, until halved.',
-      'On medium, stir in the cream and peppercorns and simmer about 2 minutes, until thick. Spoon over the steaks.',
+      'Take the steaks out of the fridge 20 minutes before cooking. Crush the peppercorns coarsely with the bottom of a heavy pan. Measure out the brandy, broth and cream.',
+      'Pat the steaks dry, then season both sides with salt and pepper just before they go in.',
+      'Heat the oil in a heavy skillet over high heat until it just starts to smoke. Lay in the steaks and sear 2 minutes a side for medium-rare. Hold them on edge with tongs to brown the strip of fat.',
+      '145°F in the middle is the food-safe mark, so cook them a minute or two longer to reach it. Move to a plate and cover loosely with foil for at least 3 minutes.',
+      'Turn off the burner before you add the brandy, because it can catch fire. Put the pan back on medium-high heat and simmer about 1 minute, scraping up the brown bits, until the sharp alcohol smell fades.',
+      'Add the broth and boil 2 to 3 minutes or longer, until about half is left.',
+      "Turn down to medium. Stir in the cream and peppercorns. Simmer gently about 2 minutes, until the sauce coats a spoon. Don't boil it hard.",
+      'Taste before you add any salt. Spoon the sauce over the steaks.',
     ],
     temperatures: [
       {
@@ -1239,10 +1265,12 @@ export default [
       },
     ],
     steps: [
-      'Season the chops and sear in the oil over medium heat 5 to 7 minutes a side. Take them out.',
-      'Cook the sliced onion and apple wedges in the butter until soft.',
-      'Add the broth, brown sugar, cinnamon and nutmeg.',
-      'Return the chops. Simmer about 10 minutes, until the sauce cooks down and the pork reaches 145°F. Rest 3 minutes.',
+      'Thinly slice the onion. Core the apples and cut them into wedges. Pat the chops dry and season both sides with salt and pepper.',
+      'Heat the oil in a large, heavy skillet over medium heat. Cook the chops 5 to 7 minutes on the first side without moving them, until a brown crust forms. Flip and do the same on the other side. Move them to a plate.',
+      'Add the butter, onion and apples to the skillet. Cook until the onion is soft, stirring and scraping up the brown bits.',
+      'Stir in the broth, brown sugar, cinnamon and nutmeg.',
+      'Return the chops with any juices. Simmer about 10 minutes, until the sauce has cooked down and the apples are soft. The pork should read 145°F in the thickest part.',
+      'Take the pan off the heat and rest the chops 3 minutes. Spoon the apples and sauce over them.',
     ],
     temperatures: [
       {
@@ -1308,11 +1336,12 @@ export default [
       },
     ],
     steps: [
-      'Cut the chicken into bite-size pieces.',
-      'Mix the flour, garlic powder and 1 1/2 tsp salt. Coat the chicken in the flour, then buttermilk, then panko.',
-      'Heat 1 inch of oil to 350°F.',
-      'Fry in small batches until golden and 165°F inside.',
-      'Drain on paper towels and salt while hot.',
+      'Cut the chicken into 1-inch pieces and pat them dry.',
+      'Set out 3 shallow bowls: the flour mixed with the garlic powder and 1 1/2 tsp salt, the buttermilk, and the panko.',
+      'Working with a handful at a time, toss the chicken in the flour, dip it in the buttermilk, then roll it in the panko until covered.',
+      'Pour 1 inch of oil into a deep, heavy pan and heat it over medium heat to 350°F. Use a thermometer if you can. Oil that is too cool makes the coating greasy.',
+      'Lower in a small batch with space between the pieces. Turn them as they cook, until golden brown all over and 165°F inside. Cut one of the biggest pieces open to check that no pink is left.',
+      'Lift them onto paper towels and sprinkle with salt while hot. Let the oil come back to 350°F before the next batch. Never leave hot oil alone on the stove.',
     ],
     temperatures: [
       {
@@ -1402,11 +1431,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 300°F. Mix 4 tsp salt, 1 tbsp each paprika, cumin, garlic powder, dry mustard and brown sugar, and 1 tsp pepper. Rub it all over the pork in a roasting pan.',
-      'Roast uncovered 6 to 6 1/2 hours, until it reaches 195°F.',
-      'Simmer the ketchup, vinegar, 3/4 cup brown sugar, mustard, garlic and cayenne about 10 minutes, until a little thick.',
-      'Rest the pork under foil 10 minutes. Pour off the fat, add 3/4 cup water to the pan, scrape and boil down by half. Stir it into the sauce for 5 minutes.',
-      'Shred the pork and toss with about two thirds of the sauce. Pile onto buns.',
+      'Heat the oven to 300°F with a rack below the middle. Pat the pork dry.',
+      'Mix 4 tsp salt, 1 tbsp each paprika, cumin, garlic powder, dry mustard and brown sugar, and 1 tsp pepper. Rub it over every side of the pork. Set the pork in a roasting pan, fat side up.',
+      'Roast uncovered 6 hours to 6 hours and 30 minutes. It is ready when a thermometer in the thickest part, away from the bone, reads 195°F and a fork twists in easily. If the top gets too dark, lay foil over it loosely.',
+      'For the sauce, mince the garlic. Simmer the ketchup, vinegar, 3/4 cup brown sugar, the mustard, garlic and cayenne in a saucepan over medium heat about 10 minutes, until slightly thick.',
+      'Move the pork to a board, cover loosely with foil and rest it 10 minutes.',
+      'Pour the fat out of the roasting pan. Set the pan over a burner, add 3/4 cup water and scrape up the brown bits. Boil until about half is left. Stir this into the sauce and simmer 5 minutes.',
+      'While the pork is warm, pull it apart with two forks and throw away the bone and large bits of fat. Toss with about two thirds of the sauce.',
+      'Pile the pork onto the buns and pass the rest of the sauce.',
     ],
     temperatures: [
       {
@@ -1481,11 +1513,13 @@ export default [
       },
     ],
     steps: [
-      'Spread the cut rolls with the butter and garlic. Toast on medium until golden.',
-      'Cook the diced onion with a little oil and salt until soft and browned. Take it out.',
-      'Slice the steak very thinly and brown it on high. Add 1/2 tsp salt and 1/2 tsp pepper, then the onion. Beef is done at 145°F, then a 3-minute rest.',
-      'Make 4 piles, lay 2 slices of cheese on each and take the pan off the heat.',
-      'Spread mayonnaise on the rolls and scoop in the filling.',
+      'If you have time, put the steak in the freezer for 20 to 30 minutes. Firm meat is much easier to slice thin. Dice the onion, mince the garlic and soften the butter.',
+      'Slice the steak as thinly as you can, across the grain. Cut the rolls open along one side, about three quarters of the way through.',
+      'Mix the butter and garlic and spread it on the cut sides of the rolls. Toast them cut side down in a large skillet over medium heat until golden. Set aside.',
+      'Add about 1 tbsp oil to the skillet, then the onion and a pinch of salt. Cook over medium heat, stirring now and then, until soft and golden brown. Move to a plate.',
+      'Turn the heat to high and add a little more oil. Spread the steak in one layer and leave it a couple of minutes to brown, then flip. Add 1/2 tsp salt and 1/2 tsp pepper and cook until no pink is left. Beef is done at 145°F, then a 3-minute rest. Stir in the onion.',
+      'In the pan, divide the meat into 4 piles. Lay 2 slices of cheese on each and turn off the heat. The cheese melts on its own.',
+      'Spread a thin layer of mayonnaise on the rolls. Scoop a pile into each one with a wide spatula.',
     ],
     temperatures: [
       {
@@ -1586,12 +1620,13 @@ export default [
       },
     ],
     steps: [
-      'Pat the wings very dry and toss them with the baking powder and 3/4 tsp kosher salt.',
-      'Bake on a rack at 250°F on a low shelf for 30 minutes.',
-      'Move them up, raise the oven to 425°F and bake 40 to 50 minutes more, turning the tray once, until dark golden and very crisp. Chicken is done at 165°F inside.',
-      'Whisk the melted butter, hot sauce, brown sugar and 1/4 tsp salt until the sugar melts.',
-      'Mash the blue cheese with the sour cream, then mix in the mayonnaise, garlic, lemon juice and enough milk to thin it.',
-      'Toss the hot wings in the sauce. Serve with the dip and celery.',
+      'Line a rimmed baking sheet with foil, set a rack on it and brush the rack with oil. Place one oven shelf low and one high, and heat the oven to 250°F.',
+      'Pat the wings very dry with paper towels. This matters most for crisp skin. Toss them with the baking powder and 3/4 tsp kosher salt until evenly coated. Use baking powder, not baking soda, which tastes awful here.',
+      'Set the wings on the rack, skin side up, and bake on the low shelf for 30 minutes. This melts the fat under the skin.',
+      'Move the tray to the high shelf and turn the oven up to 425°F. Bake 40 to 50 minutes more, turning the tray around once. They are ready when dark golden and very crisp. Chicken is done at 165°F inside.',
+      'For the dip, mash the blue cheese into the sour cream. Mix in the mayonnaise, minced garlic, lemon juice and enough milk to make it spoonable. Cut the celery into sticks.',
+      'For the sauce, melt the butter and whisk in the hot sauce, brown sugar and 1/4 tsp salt until the sugar dissolves.',
+      'Toss the hot wings in the sauce just before you eat. They stay crisp about 10 to 15 minutes. Serve with the dip and celery.',
     ],
     temperatures: [
       {
@@ -1677,11 +1712,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F. Toss the potatoes, carrots and onion with the oil, half the garlic head, 2 rosemary sprigs, 1/2 tsp salt and 1/4 tsp pepper in a roasting pan.',
-      'Season inside the chicken with some of 2 1/2 tsp salt and 3/4 tsp pepper. Fill it with the rest of the garlic, the lemon and rosemary.',
-      'Brush with melted butter and season the outside. Tie the legs and tuck in the wings.',
-      'Roast uncovered on the vegetables 80 to 90 minutes, until the thigh reaches 165°F.',
-      'Rest 15 minutes under loose foil.',
+      'Heat the oven to 425°F. Cut the potatoes, carrots and onion into large chunks. Cut the head of garlic across the middle and the lemon in half.',
+      'In a roasting pan, toss the vegetables with the oil, half the garlic head, 2 rosemary sprigs, 1/2 tsp salt and 1/4 tsp pepper.',
+      "Take out any packet from inside the chicken. Pat the chicken very dry, inside and out, for crisp skin. Don't rinse it, which spreads germs around the sink.",
+      'Season the inside with 1/2 tsp salt and 1/4 tsp pepper. Put in the other half of the garlic, the lemon and the rest of the rosemary.',
+      'Melt the butter and brush it all over the skin. Sprinkle with 2 tsp salt and 1/2 tsp pepper. Tie the legs together with kitchen string and tuck the wing tips underneath.',
+      'Set the chicken on the vegetables, breast side up. Roast uncovered 80 to 90 minutes. If the breast gets too dark after the first half hour, lay a piece of foil over it.',
+      'Check the thickest part of the thigh without touching the bone. It should read 165°F, and the juices should run clear.',
+      'Rest the chicken 15 minutes under loose foil before carving. Stir the vegetables in the pan juices and serve alongside.',
     ],
     temperatures: [
       {
@@ -1795,12 +1833,14 @@ export default [
       },
     ],
     steps: [
-      'Mix 2 1/2 tsp paprika, 1 1/2 tsp each thyme and oregano, 2 tsp garlic powder, the onion powder, cayenne, 1 1/2 tsp salt and 1/2 tsp pepper. Rub the ribs and rest them in the fridge for 20 minutes or overnight.',
-      'Heat the oven to 320°F. Pour the cider into a pan, add the ribs in one layer, cover with foil and bake 1 1/2 hours.',
-      'Simmer the ketchup, vinegar, 1/2 cup water, molasses, brown sugar, mustard powder, 1 1/2 tsp garlic powder, Worcestershire and hot sauce over medium for 45 minutes, until thick.',
-      'Uncover the ribs, raise the oven to 350°F, drizzle with oil and bake 15 minutes.',
-      'Move to a lined tray. Brush the bony side with sauce and bake 10 minutes.',
-      'Turn meaty side up, brush and bake 5 minutes. Repeat 2 or 3 times until sticky. The meat is safe at 145°F after a 3-minute rest, but keep cooking until it is tender.',
+      'Mix 2 1/2 tsp paprika, 1 1/2 tsp each thyme and oregano, 2 tsp garlic powder, the onion powder, cayenne, 1 1/2 tsp salt and 1/2 tsp pepper.',
+      'Pat the ribs dry. If there is a thin, shiny skin on the bony side, loosen it with a knife and pull it off with a paper towel. Rub the spice mix on both sides, using most on the meaty side. Rest in the fridge 20 minutes, or overnight.',
+      'Heat the oven to 320°F. Lay the ribs in one layer in a roasting pan and pour the cider around them. Cover tightly with foil and bake 1 hour and 30 minutes, until fairly tender.',
+      'Meanwhile put the ketchup, vinegar, 1/2 cup water, the molasses, brown sugar, mustard powder, 1 1/2 tsp garlic powder, the Worcestershire and hot sauce in a saucepan. Simmer over medium heat about 45 minutes, stirring now and then, until thick.',
+      'Uncover the ribs. Turn the oven up to 350°F, drizzle the ribs with the oil and bake 15 minutes to form a crust.',
+      'Move the ribs to a foil-lined baking sheet, bony side up. Brush with sauce and bake 10 minutes.',
+      'Turn them meaty side up, brush with sauce and bake 5 minutes. Brush and bake again 2 or 3 more times, until sticky and dark at the edges.',
+      'The meat is safe at 145°F after a 3-minute rest, but keep cooking until two forks pull it apart easily. Cut between the bones and serve with the rest of the sauce.',
     ],
     temperatures: [
       {
@@ -1946,12 +1986,14 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 350°F. Cook the bacon in the oil in a Dutch oven over medium-high for 30 seconds, add the sausage for 3 minutes, then take them out.',
-      'Sear the chicken until golden and take it out. Sear the shrimp 1 1/2 minutes a side and set aside.',
-      'Cook the butter, garlic, onion, celery and peppers for 3 to 4 minutes. Stir in the rice.',
-      'Add the broth, tomato paste, tomatoes, 4 tsp paprika, 1 tsp thyme, garlic powder, onion powder, cayenne, 1/2 tsp salt and pepper. Return the meats, but not the shrimp.',
-      'When it bubbles, stir once, cover and bake 20 to 30 minutes, until the rice is done. Chicken is done at 165°F inside. Sausage is done at 160°F.',
-      'Stir in the shrimp and green onions. Cover and bake 3 minutes more, then fluff. Shrimp is done when it is white and opaque all the way through.',
+      'Heat the oven to 350°F. Cut the chicken into 1-inch pieces and the sausage into 1/4-inch slices. Chop the bacon. Cut the onion, celery and bell peppers into 1/2-inch pieces, mince the garlic and slice the green onions. Peel the shrimp.',
+      'Heat the oil in a Dutch oven or oven-safe pot over medium-high heat. Stir the bacon for 30 seconds, add the sausage and cook 3 minutes, until golden. Scoop them onto a plate.',
+      'Brown the chicken on all sides in the same pot and add it to the plate. It finishes in the oven. Sear the shrimp 90 seconds a side and set them aside on their own.',
+      'Add the butter, garlic, onion, celery and peppers. Cook 3 to 4 minutes, until they start to soften. Stir in the dry rice until every grain is shiny.',
+      'Add the broth, tomato paste, tomatoes, 4 tsp paprika, 1 tsp thyme, the garlic powder, onion powder, cayenne, 1/2 tsp salt and some pepper. Return the bacon, sausage and chicken, but not the shrimp.',
+      'Bring to a simmer. When bubbles cover the surface, stir once and push the rice under the liquid. Cover and bake 20 minutes, then check. It often needs 5 to 10 minutes more.',
+      'It is ready when the rice is tender with a little bite and the liquid is absorbed. Chicken is done at 165°F inside. Sausage is done at 160°F.',
+      'Stir in the shrimp and green onions, cover and bake 3 minutes more. Shrimp is done when it is white and opaque all the way through. Fluff with a fork.',
     ],
     temperatures: [
       {
@@ -2085,11 +2127,14 @@ export default [
       },
     ],
     steps: [
-      'Cook half the onion, the garlic and pepper in the oil over medium-high 3 minutes. Brown the beef. Add the tomato paste for 1 minute.',
-      'Add 3 tsp each smoked paprika and cumin, 1 1/2 tsp oregano, the garlic and onion powder, cayenne, tomatoes, water, bouillon and 3/4 tsp salt.',
-      'Simmer on low with the lid partly on for 3 hours. Ground meat is done at 160°F.',
-      'Blend 1 1/2 cups of the chili and stir it back in. Pan-fry or grill the hot dogs. Heat the hot dogs to 165°F.',
-      'Fill the buns with mustard, onion, a hot dog, chili and cheese. Bake at 350°F for 7 to 10 minutes.',
+      'Finely chop the onion and bell pepper and mince the garlic. Set half the onion aside for serving.',
+      'Heat the oil in a heavy pot over medium-high heat. Cook the other half of the onion, the garlic and the pepper for 3 minutes, until soft.',
+      'Add the beef and break it up as it browns, until no pink is left. Stir in the tomato paste for 1 minute.',
+      'Add 3 tsp each smoked paprika and cumin, 1 1/2 tsp oregano, the garlic powder, onion powder and cayenne. Pour in the tomatoes and water, crumble in the bouillon and add 3/4 tsp salt.',
+      "Bring to a simmer, then turn the heat to low. Set the lid on with a gap and cook 3 hours, stirring now and then so it doesn't stick. The beef should be very tender and the sauce thick. Ground meat is done at 160°F.",
+      'Scoop out 1 1/2 cups of the chili, blend it smooth and stir it back in. Now it clings to the hot dogs.',
+      'Heat the oven to 350°F. Brown the hot dogs in a skillet or on the grill over medium-high heat. Heat the hot dogs to 165°F.',
+      'Open the buns and set them in a baking dish. Add mustard, some of the onion, a hot dog, plenty of chili and the cheese. Bake 7 to 10 minutes, until the cheese melts.',
     ],
     temperatures: [
       {
@@ -2205,11 +2250,12 @@ export default [
       },
     ],
     steps: [
-      'Mix the mayonnaise, chili garlic sauce, lemon juice, horseradish, garlic, Worcestershire and onion. Season.',
-      'Warm the corned beef in the oil over medium heat.',
-      'Butter one side of each bread slice. Spread the other side with the dressing.',
-      'Layer the beef, cheese and drained sauerkraut and close, buttered sides out.',
-      'Cook over medium 4 to 6 minutes, flipping once, until crisp and melted.',
+      'In a small bowl, mix the mayonnaise, chili garlic sauce, lemon juice, horseradish, minced garlic, Worcestershire and grated onion. Season with a little salt and pepper.',
+      'Put the sauerkraut in a strainer and press out as much liquid as you can. Wet sauerkraut makes soggy bread.',
+      'Heat the oil in a large skillet over medium heat. Warm the corned beef just until hot, then move it to a plate. Wipe out the skillet.',
+      'Soften the butter and spread it on one side of each slice of bread. Turn the slices over and spread the dressing on the other side.',
+      'On half the slices, buttered side down, layer a slice of cheese, the corned beef, the sauerkraut and another slice of cheese. Close with the other slices, buttered side up.',
+      'Cook over medium heat 4 to 6 minutes in total, flipping once, until the bread is crisp and golden and the cheese has melted. If the bread browns first, turn the heat down. Cut in half and serve hot.',
     ],
     prep: {
       sauce: 'the dressing',
@@ -2313,12 +2359,13 @@ export default [
       },
     ],
     steps: [
-      'Cube the chicken and toss it with 2 tsp smoked paprika, 1 tsp oregano, 1 tsp thyme, the garlic powder, onion powder, cayenne, salt and pepper.',
-      'Brown it in hot oil and butter over medium-high heat for a few minutes.',
-      'Add the diced onion and cook 3 minutes.',
-      'Add the dry penne, tomatoes with their juice and the broth. Cover and bring to a full boil.',
-      'Uncover and simmer about 10 minutes, stirring often, until the pasta is tender and the chicken is 165°F inside.',
-      'Stir in the cream cheese until it melts. Top with green onions.',
+      'Cut the chicken into 1/2-inch to 3/4-inch cubes. Dice the yellow onion, slice the green onions and cut the cream cheese into chunks.',
+      'In a bowl, mix 2 tsp smoked paprika, 1 tsp oregano, 1 tsp thyme, the garlic powder, onion powder, cayenne, and 1/4 tsp each salt and pepper. Add the chicken and toss until coated. Use less cayenne for a milder dish.',
+      'Heat the oil and butter in a large, deep skillet over medium-high heat until the butter foams. Brown the chicken about 2 minutes a side. It is not cooked through yet.',
+      'Add the yellow onion and cook about 3 minutes, until it starts to soften, scraping up the brown bits.',
+      'Add the dry penne, the tomatoes with their juice and the broth. Stir, cover and bring to a full boil.',
+      'Take off the lid and turn down to medium-low. Simmer about 10 minutes, stirring every couple of minutes, until the pasta is tender, the sauce is thick and the chicken is 165°F inside. Add a splash of broth if it dries out first.',
+      'Add the cream cheese and stir until melted and smooth. Top with the green onions.',
     ],
     temperatures: [
       {
@@ -2384,10 +2431,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 425°F.',
+      'Heat the oven to 425°F. Line a sheet pan with parchment paper or foil for easy cleaning.',
       'Mix 1 tsp smoked paprika, 1/4 tsp oregano, the garlic powder, onion powder, cayenne, 1/2 tsp salt and 1/4 tsp pepper.',
-      'Toss the drumsticks in the oil and spices. Space them out on a sheet pan.',
-      'Bake 40 minutes, flipping once halfway, until they reach 175°F inside.',
+      'Pat the drumsticks dry with paper towels, so the skin can crisp. Toss them with the oil in a large bowl, then with the spices until coated all over.',
+      'Lay them on the pan with space between each one. Use two pans if they touch, or they will steam.',
+      'Bake 40 minutes, turning them over halfway. Check small ones a few minutes early.',
+      'Push a thermometer into the thickest part, not touching the bone. Chicken is safe at 165°F, but drumsticks are more tender at 175°F. The skin should be deep brown.',
     ],
     temperatures: [
       {
@@ -2471,10 +2520,12 @@ export default [
       },
     ],
     steps: [
-      'Drain the tuna well. Slice the green onions and chop the parsley.',
-      'Mix everything except the oil until it holds together.',
-      'Shape into 4 patties.',
-      'Fry in the oil over medium about 5 minutes a side, until browned and hot through. The middle should reach 160°F.',
+      'Drain the tuna well and press out the liquid, so the patties hold together. Slice the green onions and chop the parsley.',
+      'Put the tuna, green onions, parsley, bread crumbs, egg, mayonnaise, lemon juice and seasoning salt in a bowl. Mix until it just holds together when you squeeze it.',
+      'Divide into 4 equal parts and shape them into flat patties, about 3/4 inch thick.',
+      'Heat a large skillet over medium heat, then add the oil and swirl it around.',
+      'Fry the patties about 5 minutes without moving them, until the underside is golden and crisp. Flip gently with a wide spatula and cook about 5 minutes more.',
+      'The middle should reach 160°F, because of the egg. Serve hot.',
     ],
     temperatures: [
       {
@@ -2606,11 +2657,12 @@ export default [
       },
     ],
     steps: [
-      'Cook the garlic and onion in the oil over high 1 minute. Add the chopped carrot and celery for 3 minutes.',
-      'Add the beef and brown it about 3 minutes.',
-      'Stir in the macaroni, corn, broth, hot sauce, tomatoes, tomato paste, garlic powder, 1 tsp each chili powder and oregano, 1 1/4 tsp salt and pepper.',
-      'Simmer, then cover and cook on medium-low about 8 minutes, stirring now and then. Ground meat is done at 160°F.',
-      'Stir in the cheddar, top with the mozzarella and cover 2 minutes off the heat. Finish with green onion.',
+      'Chop the onion, carrot and celery small and mince the garlic. Grate the cheddar and mozzarella. Slice the green onion.',
+      'Heat the oil in a large, deep skillet or pot with a lid over medium-high heat. Cook the onion and garlic 1 minute. Add the carrot and celery and cook 3 minutes, until soft.',
+      'Turn up to high. Add the beef and break it into crumbles for about 3 minutes, until no pink is left.',
+      'Stir in the dry macaroni, corn, broth, hot sauce, tomatoes, tomato paste, garlic powder, 1 tsp each chili powder and oregano, 1 1/4 tsp salt and some pepper. Push the pasta under the liquid.',
+      "When it bubbles, turn down to medium-low and cover. Cook about 8 minutes, stirring now and then so it doesn't stick. Stop when the pasta is tender but still firm and the sauce is loose. Ground meat is done at 160°F.",
+      'Take the pan off the heat and stir in the cheddar. Scatter the mozzarella on top and cover for 2 minutes, until melted. Finish with the green onion.',
     ],
     temperatures: [
       {
@@ -2723,11 +2775,13 @@ export default [
       },
     ],
     steps: [
-      'Cook the onion and garlic in the oil until soft. Add the beef and brown it.',
-      'Stir in the flour and chili powder for 1 minute.',
-      'Add the tomato sauce, tomatoes, drained beans, corn, macaroni and broth.',
-      'Cover and boil, then simmer on medium-low about 15 minutes, stirring often, until the pasta is tender. Ground meat is done at 160°F.',
-      'Off the heat, stir in the cheese until melted.',
+      'Dice the onion and mince the garlic. Drain and rinse both cans of beans.',
+      'Heat the oil in a large pot over medium heat. Cook the onion and garlic 1 to 2 minutes, until they start to soften.',
+      'Add the beef and break it up as it browns, until no pink is left. Pour off the fat if there is a lot.',
+      'Sprinkle in the flour and chili powder. Stir for 1 minute so the flour cooks. Keep it moving, because chili powder burns easily.',
+      'Add the tomato sauce, diced tomatoes with their juice, beans, corn, dry macaroni and broth. Scrape the bottom of the pot to lift anything stuck.',
+      'Cover and bring to a boil over high heat. Turn down to medium-low and simmer about 15 minutes, stirring often, until the pasta is tender and most of the liquid is absorbed. Ground meat is done at 160°F.',
+      'Take the pot off the heat and stir in the cheese until melted and creamy.',
     ],
     temperatures: [
       {
@@ -2799,11 +2853,13 @@ export default [
       },
     ],
     steps: [
-      'Cut each breast in half through the middle to make 4 thin steaks. Season with salt and pepper and coat in the flour.',
-      'Sear in most of the butter over high 2 to 3 minutes a side, until golden.',
-      'Turn down to medium-high. Add the garlic and the rest of the butter, then the vinegar, soy sauce and honey.',
-      'Simmer about 1 minute, until syrupy.',
-      'Turn the chicken in the sauce. It is done at 165°F.',
+      'Lay each breast flat and slice it in half sideways to make thin steaks. Season both sides with salt and pepper. Mince the garlic and measure out the honey, vinegar and soy sauce, because the sauce cooks fast.',
+      'Put the flour in a shallow dish. Coat the chicken on both sides and shake off the extra.',
+      'Melt most of the butter in a large skillet over high heat. Cook the chicken 2 to 3 minutes, until golden underneath. Flip and cook 2 to 3 minutes more.',
+      'Turn down to medium-high. Add the garlic and the rest of the butter and stir for a few seconds.',
+      'Pour in the vinegar, soy sauce and honey and stir. Simmer about 1 minute, until bubbly and syrupy.',
+      'Turn the chicken in the sauce to coat it. It is done at 165°F in the thickest part. If the sauce gets too thick before then, add a splash of water.',
+      'Take it off the heat right away, since honey burns quickly, and spoon the sauce over.',
     ],
     temperatures: [
       {
@@ -2850,11 +2906,12 @@ export default [
       },
     ],
     steps: [
-      'Stir 1/4 cup kosher salt into 1 quart warm water until dissolved. Soak the chops 15 minutes, then rinse and pat very dry.',
-      'Heat the oven to 375°F. Rub the chops with oil, 1 tsp kosher salt, 1/2 tsp pepper and the garlic powder.',
-      'Sear one side in a hot oven-safe skillet 2 to 3 minutes. Flip and move the pan to the oven.',
-      'Bake 3 minutes, flip again and bake 3 to 5 more, until 145°F.',
-      'Rest at least 5 minutes.',
+      'Stir 1/4 cup kosher salt into 1 quart warm water until dissolved. Add the chops and soak 15 minutes. This salt bath keeps them juicy. Rinse them and pat very dry.',
+      'Heat the oven to 375°F. Rub both sides of the chops with the oil, then with 1 tsp kosher salt, 1/2 tsp pepper and the garlic powder.',
+      'Heat an oven-safe skillet, cast iron if you have it, over high heat for 5 minutes. Turn on the fan, because there will be some smoke.',
+      'Lay in the chops and sear 2 to 3 minutes, until the underside is golden. Flip them and move the pan straight to the oven.',
+      'Bake 3 minutes, flip again and bake 3 to 5 minutes more. They are done when the thickest part, away from the bone, reads 145°F.',
+      'Move the chops to a plate, cover loosely with foil and rest at least 5 minutes. Spoon the pan juices over. The handle stays very hot, so keep a towel on it.',
     ],
     temperatures: [
       {
@@ -2919,10 +2976,11 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 450°F and line a baking sheet.',
-      'Mix the parsley, garlic, mustard, oil, lemon juice, 1/2 tsp salt and pepper.',
-      'Cut the salmon into 4 pieces, set skin side down and coat with the mix. Top with lemon slices.',
-      'Bake 12 to 15 minutes, until flaky and 145°F.',
+      'Heat the oven to 450°F and line a rimmed baking sheet with parchment paper or foil. Chop the parsley, mince the garlic and slice some lemon.',
+      'Run a finger along the salmon to feel for small bones and pull them out with tweezers. Cut it into 4 pieces and set them on the sheet, skin side down.',
+      'Stir together the parsley, garlic, mustard, oil, lemon juice, 1/2 tsp salt and a little pepper.',
+      'Spoon the mix over the top and sides of the fish and lay a lemon slice on each piece. Bake it right away, since lemon juice toughens raw fish as it sits.',
+      'Bake 12 to 15 minutes. It is done when it flakes easily with a fork and the thickest part reads 145°F.',
     ],
     temperatures: [
       {
@@ -2993,10 +3051,12 @@ export default [
       },
     ],
     steps: [
-      'Heat the oven to 400°F. Melt the butter with the oil and warm the garlic in it a minute or so.',
-      'Stir in the paprika, parsley and 1/4 tsp salt.',
-      'Pat the cod dry, put it in a baking dish and pour the butter over. Add lemon slices.',
-      'Bake 15 to 20 minutes, until it flakes and reads 145°F. Spoon the butter over.',
+      'Heat the oven to 400°F. Mince the garlic and chop the parsley. Cut half the lemon into thin slices and the other half into wedges.',
+      "Melt the butter with the oil in a small pan over low heat. Add the garlic and warm it about 1 minute, until it smells good but hasn't browned. Take it off the heat and stir in the paprika, parsley and 1/4 tsp salt.",
+      'Pat the cod dry with paper towels, so it roasts instead of steaming. Lay the pieces in a baking dish in one layer.',
+      'Pour the garlic butter over the fish and lay the lemon slices on top.',
+      'Bake 15 to 20 minutes, depending on how thick the fish is. It is done when it is white all the way through, flakes easily with a fork and reads 145°F.',
+      'Spoon the butter from the dish over the fish and serve with the lemon wedges.',
     ],
     temperatures: [
       {
