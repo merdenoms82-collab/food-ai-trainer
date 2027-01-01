@@ -233,7 +233,9 @@ const mealIn = (question) => {
 /** @returns {Answer} */
 export function answerQuestion(question) {
   const text = question.toLowerCase().replace(/’/g, "'");
-  const safety = safetyAnswers.find(({ pattern }) => pattern.test(text));
+  const safety = safetyAnswers.find(
+    ({ pattern, except }) => pattern.test(text) && !except?.test(text),
+  );
   if (safety) return { text: safety.answer };
 
   const context = { foods: findFoodsIn(text), options: recipesFor(mealIn(text)) };

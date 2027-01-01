@@ -1,3 +1,4 @@
+import { avoidFillers, avoidWords } from '../data/avoid-words.js';
 import { listWords } from '../lib/text.js';
 
 /**
@@ -86,25 +87,70 @@ export function findPossibleAllergens({ ingredients }, foods, certain) {
   return new Set(often.filter((allergen) => !certain.has(allergen)));
 }
 
-/** Everything a household leaves out, by diet or by choice. */
-export const excludedBy = ({ diet, avoid }) => [
-  ...new Set([...DIETS.find((choice) => choice.id === diet).excludes, ...avoid]),
+/** A typed word as a pattern that matches singular and plural. */
+function wordPattern(word) {
+  const stem = word
+    .replace(/ies$/, 'y')
+    .replace(/(oes|s)$/, (ending) => (ending === 'oes' ? 'o' : ''));
+  const escaped = stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return { word: escaped, pattern: new RegExp(`\\b${escaped}`, 'i') };
+}
+
+/**
+ * Reads the free-text leave-outs. Words for an allergen count as that allergen, the same as
+ * its button. The rest are looked up in the recipes.
+ *
+ * @returns {{ typed: string, excludes: string[], word?: string, pattern?: RegExp }[]}
+ */
+export function readAlsoAvoid({ alsoAvoid }) {
+  return alsoAvoid
+    .toLowerCase()
+    .replace(/[’']/g, '')
+    .split(/[,;.\n/&+]|\b(?:and|or)\b/)
+    .map((entry) => entry.replace(/-/g, ' ').replace(avoidFillers, ' ').replace(/\s+/g, ' ').trim())
+    .filter(Boolean)
+    .map((typed) => {
+      const excludes = avoidWords
+        .filter(({ pattern }) => pattern.test(typed))
+        .flatMap((entry) => entry.excludes);
+      return excludes.length
+        ? { typed, excludes: [...new Set(excludes)] }
+        : { typed, excludes, ...wordPattern(typed) };
+    });
+}
+
+/** Typed words that are looked up in the recipe text. */
+export const alsoAvoidPatterns = (household) =>
+  readAlsoAvoid(household).filter(({ pattern }) => pattern);
+
+/** Allergens a household leaves out, by button or by typing them. */
+export const avoidedBy = (household) => [
+  ...new Set([...household.avoid, ...readAlsoAvoid(household).flatMap(({ excludes }) => excludes)]),
 ];
 
-/** The free-text leave-outs as patterns, matching singular and plural. */
-export const alsoAvoidPatterns = ({ alsoAvoid }) =>
-  alsoAvoid
-    .toLowerCase()
-    .split(/[,;\n]|\band\b/)
-    .map((word) => word.trim())
-    .filter((word) => word.length > 2)
-    .map((word) => {
-      const stem = word
-        .replace(/ies$/, 'y')
-        .replace(/(oes|s)$/, (ending) => (ending === 'oes' ? 'o' : ''));
-      const escaped = stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      return { word: escaped, pattern: new RegExp(`\\b${escaped}`, 'i') };
-    });
+/** Everything a household leaves out, by diet or by choice. */
+export const excludedBy = (household) => [
+  ...new Set([
+    ...DIETS.find((choice) => choice.id === household.diet).excludes,
+    ...avoidedBy(household),
+  ]),
+];
+
+/** Whether a recipe names a typed word, in its title, ingredients or steps. */
+function mentions({ name, original: { ingredients, steps } }, { word, pattern }) {
+  const neutral = (text) => text.replace(/olive oil/gi, 'oil');
+  const names = neutral(
+    [name, ...ingredients.flatMap(({ food, label }) => [food, label])].join(' . '),
+  );
+  // Nearly every recipe says "salt and pepper" somewhere in its steps.
+  return pattern.test(word === 'pepper' ? names : names + neutral(steps.join(' ')));
+}
+
+/** Typed words that leave nothing out, because no recipe names them. */
+export const unknownAvoided = (household, recipes) =>
+  alsoAvoidPatterns(household)
+    .filter((entry) => !recipes.some((recipe) => mentions(recipe, entry)))
+    .map(({ typed }) => typed);
 
 /**
  * Why a recipe does not suit a household. An empty list means it does.
@@ -115,19 +161,12 @@ export function conflictsWith(recipe, household) {
   const certain = excludedBy(household)
     .filter((allergen) => recipe.allergens.has(allergen))
     .map(allergenLabel);
-  const possible = household.avoid
+  const possible = avoidedBy(household)
     .filter((allergen) => recipe.possibleAllergens.has(allergen))
     .map(allergenLabel);
 
-  const { ingredients, steps } = recipe.original;
-  const neutral = (text) => text.replace(/olive oil/gi, 'oil');
-  const names = neutral(
-    [recipe.name, ...ingredients.flatMap(({ food, label }) => [food, label])].join(' . '),
-  );
-  const everything = names + neutral(steps.join(' '));
-  for (const { word, pattern } of alsoAvoidPatterns(household)) {
-    // Nearly every recipe says "salt and pepper" somewhere in its steps.
-    if (pattern.test(word === 'pepper' ? names : everything)) certain.push(word);
+  for (const entry of alsoAvoidPatterns(household)) {
+    if (mentions(recipe, entry)) certain.push(entry.word);
   }
   return { certain, possible };
 }

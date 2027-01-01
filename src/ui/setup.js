@@ -31,6 +31,7 @@ import {
   draftSize,
   editHousehold,
   sizeEditor,
+  unknownNote,
 } from './sheets/household.js';
 import { closeSheet, openSheet } from './sheet.js';
 import { toast } from './toast.js';
@@ -256,7 +257,7 @@ function completeSetup() {
   goTo('tonight');
   refresh({ toTop: true });
   // Changing the page clears the toast, so this one waits for that.
-  setTimeout(() => toast('You are set up', { canUndo: Boolean(replaced) }), 60);
+  setTimeout(() => toast(`You are set up${unknownNote()}`, { canUndo: Boolean(replaced) }), 60);
 }
 
 /** Opens whatever a person needs to see before the kitchen. */

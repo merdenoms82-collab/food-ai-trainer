@@ -1,6 +1,12 @@
 /** Pieces of markup that several screens share. */
-import { allergenLabel, describeConflicts, labelsToRead } from '../domain/allergens.js';
-import { foods, recipeById, savingsOf } from '../domain/catalog.js';
+import {
+  allergenLabel,
+  avoidedBy,
+  describeConflicts,
+  labelsToRead,
+  unknownAvoided,
+} from '../domain/allergens.js';
+import { foods, recipeById, recipes, savingsOf } from '../domain/catalog.js';
 import { fitsTonight, minutesUntilReady } from '../domain/planner.js';
 import {
   conflictingMeals,
@@ -191,8 +197,9 @@ export function conflictNote() {
 }
 
 export function labelNote(recipe) {
-  const suspects = household()
-    .avoid.map((allergen) => ({ allergen, products: labelsToRead(recipe, allergen, foods) }))
+  const unknown = unknownAvoided(household(), recipes);
+  const suspects = avoidedBy(household())
+    .map((allergen) => ({ allergen, products: labelsToRead(recipe, allergen, foods) }))
     .filter(({ products }) => products.length)
     .map(
       ({ allergen, products }) =>
@@ -204,6 +211,7 @@ export function labelNote(recipe) {
       buy. It can miss allergens and cross-contact. Do not rely on it for a food allergy or a
       medical diet.
       ${suspects.length > 0 && `Some brands of these have what you leave out: ${suspects.join('; ')}.`}
+      ${unknown.length > 0 && html`<b>Not checked: ${listWords(unknown)}.</b> No recipe uses that word.`}
     </p>
   `;
 }
