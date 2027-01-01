@@ -79,17 +79,23 @@
   font-size: 72px;
 }
 
+/* Dishes off screen are not drawn until they are near. That clips each one to its box, so the
+   padding leaves room for the heart and the focus outline. */
 .menu-item {
   position: relative;
   display: grid;
   gap: 8px;
   align-content: space-between;
+  margin: -6px;
+  padding: 6px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
 }
 
 .menu-item .favorite {
   position: absolute;
-  top: -4px;
-  right: -4px;
+  top: 2px;
+  right: 2px;
   padding: 4px;
   background: var(--color-scrim) content-box;
 }

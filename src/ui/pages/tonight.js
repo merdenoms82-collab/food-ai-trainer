@@ -336,7 +336,7 @@ function nestSummary() {
 const footer = () => html`
   <footer class="footer">
     <p>
-      Recipes are adapted from published, highly rated ones, linked on each page. Grocery prices, cooking times and shelf lives are estimates. DarsNest is not affiliated with or
+      Recipes are adapted from published ones, named on each page with their rating where there is one. Grocery prices, cooking times and shelf lives are estimates. DarsNest is not affiliated with or
       endorsed by the sites it links to.
       ${
         store.isUnsaved
