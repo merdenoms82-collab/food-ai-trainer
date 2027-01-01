@@ -43,6 +43,16 @@ Markup names its handlers in data attributes (`data-click="open-recipe"`), and t
 
 **Allergens come from the catalog.** A new food needs `contains`, `mayContain` and `oftenContains` checked in `src/data/foods.js`.
 
+## Prices
+
+Food prices are in `src/data/foods.js`, as the price of one pack. They were last checked in December 2026 against:
+
+- Bureau of Labor Statistics average prices for November 2026: meat, eggs, butter, cheddar, flour, sugar, rice, pasta, bread and wine
+- The USDA weekly retail report for specialty crops, December 18, 2026: most fruit and vegetables
+- Walmart shelf prices, late 2026: seafood, herbs, cheese, cans and jars. These are on the low side, so the catalog sits a little above them.
+
+Foods without a good source keep an earlier estimate. A recipe's "food used" is the share of each pack that goes in the dish, oil and spices included. The shopping list counts full packs and leaves staples out.
+
 ## Adding a recipe
 
 1. Add the record to the matching file in `src/data/recipes`. Ingredient names must exist in `src/data/foods.js`.

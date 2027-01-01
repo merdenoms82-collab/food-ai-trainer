@@ -15,9 +15,10 @@ const recipesById = new Map();
 export const isFood = (name) => Object.hasOwn(foods, name);
 export const recipeById = (id) => recipesById.get(id);
 
+/** Price of the amount a recipe uses. Staples count too: nobody has to buy them, but they get used up. */
 const ingredientCost = ({ food, amount }) => {
-  const { staple, price, packSize } = foods[food];
-  return staple ? 0 : (amount * price) / packSize;
+  const { price, packSize } = foods[food];
+  return ((amount || 0) * price) / packSize;
 };
 
 function addRecipe(record) {

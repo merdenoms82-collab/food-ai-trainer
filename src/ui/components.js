@@ -22,7 +22,9 @@ import {
   costLabel,
   countOf,
   dollars,
+  dollarsAndCents,
   listWords,
+  peopleCount,
   plural,
 } from '../lib/text.js';
 import { household } from '../state/store.js';
@@ -129,10 +131,14 @@ export function reasonFor(usage) {
 export const savingsSummary = (recipe) => html`
   <div class="savings">
     <span class="negative">Restaurant<b>${dollars(recipe.restaurantCost)}</b></span>
-    <span>At home<b>${dollars(recipe.homeCost)}</b></span>
+    <span>Food used<b>${dollars(recipe.homeCost)}</b></span>
     <span class="positive">You keep<b>${dollars(savingsOf(recipe))}</b></span>
   </div>
-  <p class="muted small">Estimated prices and savings.</p>
+  <p class="muted small">
+    For ${peopleCount(recipe.servingsEaten)}. Food used is about
+    ${dollarsAndCents(recipe.homeCost / recipe.servingsEaten)} each and counts only what goes in the
+    dish. Full packages cost more at the store. Estimated from average US prices.
+  </p>
 `;
 
 /** A recipe to choose from a grid. `action` is the click handler. */
