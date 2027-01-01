@@ -1,0 +1,247 @@
+{
+  "pantry": [
+    {
+      "k": "salmon",
+      "q": 1.5,
+      "x": "2027-01-01"
+    },
+    {
+      "k": "broccoli",
+      "q": 2,
+      "x": "2027-01-02"
+    },
+    {
+      "k": "lemon",
+      "q": 2,
+      "x": "2027-01-16"
+    },
+    {
+      "k": "chicken",
+      "q": 1.5,
+      "x": "2027-01-02"
+    },
+    {
+      "k": "bell peppers",
+      "q": 2,
+      "x": "2027-01-03"
+    },
+    {
+      "k": "heavy cream",
+      "q": 1,
+      "x": "2027-01-03"
+    },
+    {
+      "k": "flour tortillas",
+      "q": 1,
+      "x": "2027-01-06"
+    },
+    {
+      "k": "milk",
+      "q": 5,
+      "x": "2027-01-05"
+    },
+    {
+      "k": "cheddar cheese",
+      "q": 6,
+      "x": "2027-01-12"
+    },
+    {
+      "k": "eggs",
+      "q": 8,
+      "x": "2027-01-15"
+    },
+    {
+      "k": "parmesan",
+      "q": 5,
+      "x": "2027-01-30"
+    },
+    {
+      "k": "sour cream",
+      "q": 8,
+      "x": "2027-01-09"
+    },
+    {
+      "k": "onion",
+      "q": 3,
+      "x": "2027-01-20"
+    },
+    {
+      "k": "garlic",
+      "q": 6,
+      "x": "2027-01-20"
+    },
+    {
+      "k": "lime",
+      "q": 1,
+      "x": "2027-01-12"
+    },
+    {
+      "k": "rice",
+      "q": 7,
+      "x": null
+    },
+    {
+      "k": "pasta",
+      "q": 1,
+      "x": null
+    },
+    {
+      "k": "black beans",
+      "q": 2,
+      "x": null
+    },
+    {
+      "k": "diced tomatoes",
+      "q": 1,
+      "x": null
+    },
+    {
+      "k": "salsa",
+      "q": 1,
+      "x": null
+    },
+    {
+      "k": "chicken broth",
+      "q": 4,
+      "x": null
+    }
+  ],
+  "plan": {
+    "2026-12-31": "r_salmon_veg",
+    "2027-01-01": "r_chicken_fajitas",
+    "2027-01-02": "r_broccoli_cheddar_soup",
+    "2027-01-03": "r_sweet_sour_pork",
+    "2027-01-04": "r_penne_arrabbiata",
+    "2027-01-05": "r_baked_drumsticks",
+    "2027-01-06": "r_sesame_noodles"
+  },
+  "budget": 60,
+  "got": {
+    "asparagus": true
+  },
+  "extra": [
+    {
+      "n": "Paper towels"
+    },
+    {
+      "n": "Olive oil",
+      "k": "olive oil",
+      "g": true
+    }
+  ],
+  "mode": "best",
+  "seen": [],
+  "goal": {
+    "n": "Weekend at the coast",
+    "a": 400
+  },
+  "cooked": [
+    {
+      "id": "r_shepherds_pie",
+      "d": "2026-12-18",
+      "g": 25
+    },
+    {
+      "id": "r_enchiladas",
+      "d": "2026-12-20",
+      "g": 30
+    },
+    {
+      "id": "r_chili",
+      "d": "2026-12-22",
+      "g": 32
+    },
+    {
+      "id": "r_fried_rice",
+      "d": "2026-12-23",
+      "g": 29
+    },
+    {
+      "id": "r_sheet_pan_sausage_veg",
+      "d": "2026-12-25",
+      "g": 31
+    },
+    {
+      "id": "r_chicken_caesar_salad",
+      "d": "2026-12-27",
+      "g": 28
+    },
+    {
+      "id": "r_mac_cheese_sausage",
+      "d": "2026-12-29",
+      "g": 28
+    },
+    {
+      "id": "r_beef_stew",
+      "d": "2026-12-30",
+      "g": 24
+    },
+    {
+      "id": "r_chili",
+      "d": "2026-12-30",
+      "g": 31.5,
+      "u": [["ground beef", 1, null]],
+      "m": "l"
+    }
+  ],
+  "other": [
+    {
+      "n": "Canned corn"
+    },
+    {
+      "n": "Pecans"
+    }
+  ],
+  "freq": {},
+  "pin": {
+    "2027-01-01": "r_chicken_fajitas"
+  },
+  "fav": {
+    "r_taco_soup": 1
+  },
+  "notes": {
+    "r_chicken_fajitas": "Less lime for the kids"
+  },
+  "batch": {
+    "r_chicken_fajitas": 1.5
+  },
+  "sides": {
+    "2027-01-01": ["r_pan_sauce"]
+  },
+  "mine": [
+    {
+      "id": "my_a1",
+      "n": "Mom's <b>stew</b>",
+      "c": "mine",
+      "sv": 4,
+      "t": 40,
+      "i": [["potatoes", 2, "Potatoes", "2"]],
+      "s": ["Cook it."],
+      "raw": "2 potatoes"
+    }
+  ],
+  "foods": {},
+  "last": null,
+  "more": {
+    "b": {
+      "2027-01-01": "r_avocado_toast_eggs",
+      "2027-01-02": "r_overnight_oats",
+      "2027-01-03": "r_avocado_toast_eggs",
+      "2027-01-04": "r_overnight_oats",
+      "2027-01-05": "r_sausage_egg_scramble",
+      "2027-01-06": "r_banana_pancakes"
+    },
+    "l": {}
+  },
+  "prep": {
+    "wd": 0,
+    "done": {}
+  },
+  "home": {
+    "n": 4,
+    "diet": "any",
+    "avoid": [],
+    "also": ""
+  },
+  "hi": 1
+}
