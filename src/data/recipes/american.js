@@ -604,7 +604,7 @@ export default [
       'Bake 15 to 20 minutes, until browned and crisp. Thicker bacon takes longer. Drain it on paper towels.',
       'Meanwhile mix the mayonnaise, sour cream and mustard. Wash the lettuce and dry it well, so the bread stays crisp. Cut the tomatoes into thick slices and the avocado into thin ones.',
       'Spread the butter on both sides of the bread. Toast it in a dry skillet over medium-high heat until golden on each side.',
-      'Spread about 1 tbsp sauce on each of 4 slices. Layer on the lettuce, tomato, bacon and avocado. Sprinkle the tomato and avocado with a little salt and pepper.',
+      'Spread about 1 tbsp sauce on half of the bread slices. Layer on the lettuce, tomato, bacon and avocado. Sprinkle the tomato and avocado with a little salt and pepper.',
       'Spread sauce on the other slices and set them on top, sauce side down. Cut in half and eat right away.',
     ],
     prep: {

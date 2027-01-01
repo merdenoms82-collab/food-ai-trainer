@@ -385,7 +385,7 @@ export default [
       'Flake the tuna into a bowl with a fork until no big lumps are left.',
       'Add the mayonnaise, celery, scallions, lemon juice, Dijon, relish, parsley, 1/4 tsp salt and 1/4 tsp pepper. Stir until evenly mixed.',
       'Taste and add more salt, pepper or lemon juice if it seems flat.',
-      'Spread it on 4 slices of the bread and close with the rest. Toast the bread first if you like more crunch. The salad keeps up to 3 days in the fridge.',
+      'Spread it on half of the bread slices and close with the rest. Toast the bread first if you like more crunch. The salad keeps up to 3 days in the fridge.',
     ],
     prep: {
       cookAhead: 'Mix the tuna salad',
