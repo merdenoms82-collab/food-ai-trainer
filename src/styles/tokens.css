@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+
+  --color-background: #0f1822;
+  --color-surface: #15212d;
+  --color-raised: #182533;
+  --color-inset: #22344a;
+  --color-feature: #1b3148;
+  --color-text: #f0f5f9;
+  --color-muted: #b3c3d1;
+  --color-accent: #9ed3f5;
+  --color-accent-hover: #c3e5fb;
+  --color-on-accent: #0c2239;
+  --color-positive: #8fd0aa;
+  --color-negative: #dfa098;
+  --color-urgent: #e3b272;
+  --color-favorite: #ff8fa3;
+  --color-rating: #dcbc78;
+  --color-warning: #46202c;
+  --color-on-warning: #ffe3e8;
+  --color-safety: #dcbc7814;
+  --color-safety-border: #dcbc7899;
+  --color-on-safety: #f4e6c4;
+
+  --color-line: #33485e;
+  --color-line-soft: #33485e99;
+  --color-accent-line: #9ed3f566;
+  --color-accent-line-soft: #9ed3f538;
+  --color-scrim: #0f1822cc;
+
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+
+  --radius-small: 10px;
+  --radius: 14px;
+  --radius-pill: 22px;
+
+  /* Touch targets are never smaller than this. */
+  --target: 44px;
+
+  --inset-top: env(safe-area-inset-top, 0px);
+  --inset-right: env(safe-area-inset-right, 0px);
+  --inset-bottom: env(safe-area-inset-bottom, 0px);
+  --inset-left: env(safe-area-inset-left, 0px);
+  --gutter: 20px;
+  --container: 1080px;
+  --header-height: calc(64px + var(--inset-top));
+  --tabs-height: calc(68px + var(--inset-bottom));
+
+  /* The gap between a round photo and its rim shows what is behind the photo. */
+  --plate-gap: var(--color-background);
+}

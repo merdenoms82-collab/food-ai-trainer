@@ -1,0 +1,233 @@
+#sheet {
+  width: min(640px, 100%);
+  height: fit-content;
+  max-height: 92dvh;
+  margin: auto auto 0;
+  padding: 18px var(--gutter) calc(24px + var(--inset-bottom));
+  overflow: auto;
+  border-radius: 26px 26px 0 0;
+  background: var(--color-raised);
+  overscroll-behavior: contain;
+
+  --plate-gap: var(--color-raised);
+}
+
+.sheet__close {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: block;
+  margin: 0 2px -44px auto;
+  background: var(--color-inset);
+}
+
+#sheet > .stack > h2:first-child {
+  padding: 8px 52px 0 0;
+}
+
+/* Recipe */
+
+.cover {
+  position: relative;
+  margin: -18px calc(-1 * var(--gutter)) 0;
+  padding: 26px 0 22px;
+  border-bottom: 1px solid var(--color-accent-line-soft);
+  background: var(--color-feature);
+
+  --plate-gap: var(--color-feature);
+}
+
+.cover .plate {
+  width: min(68vw, 300px);
+  margin: auto;
+}
+
+.cover .favorite {
+  position: absolute;
+  top: 18px;
+  left: 16px;
+  background: var(--color-scrim);
+  box-shadow: inset 0 0 0 1px var(--color-accent-line-soft);
+}
+
+.recipe-title {
+  font-size: 33px;
+}
+
+.recipe-facts {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.recipe-facts .stars {
+  margin-right: 10px;
+}
+
+.section-title {
+  margin-top: 8px;
+  font-size: 25px;
+}
+
+.note + .section-title {
+  margin-top: 22px;
+}
+
+#sheet .list + .safety-note {
+  margin-top: 14px;
+}
+
+.method {
+  gap: 16px;
+  font-size: 17px;
+}
+
+.recipe-source {
+  display: grid;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-line);
+  font-size: 14px;
+}
+
+.recipe-source a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+#sheet .list li:has(> .ingredient) {
+  display: block;
+  padding: 0;
+}
+
+.ingredient {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 0;
+  text-align: left;
+}
+
+.ingredient__status {
+  flex: none;
+  padding: 4px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ingredient__status::after {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 0 3px 8px;
+  border: solid;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  content: '';
+}
+
+.ingredient[aria-expanded='true'] .ingredient__status::after {
+  margin-bottom: 0;
+  transform: rotate(225deg);
+}
+
+.ingredient-editor {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--color-inset);
+}
+
+.ingredient-editor .stepper,
+.note .stepper {
+  box-shadow: inset 0 0 0 1px #9ed3f54d;
+}
+
+/* Prep day */
+
+.weekday-picker {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.weekday-picker .chip {
+  padding-inline: 0;
+  text-align: center;
+}
+
+#sheet .check-row {
+  grid-template-columns: 28px 1fr;
+  align-items: start;
+}
+
+/* Food photo credits */
+
+.photo-list {
+  column-gap: 20px;
+  columns: 2;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.photo-list li {
+  padding: 5px 0;
+  break-inside: avoid;
+}
+
+.photo-list a {
+  color: var(--color-accent);
+  text-decoration-color: var(--color-accent-line);
+  text-underline-offset: 3px;
+}
+
+/* Maya */
+
+.messages {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  min-height: 180px;
+}
+
+.messages > p {
+  justify-self: start;
+  max-width: 88%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  background: var(--color-inset);
+  overflow-wrap: anywhere;
+  scroll-margin-top: 68px;
+}
+
+.messages > .is-question {
+  justify-self: end;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #sheet[open] {
+    animation: slide-up 0.28s cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+}
+
+@media (min-width: 760px) {
+  #sheet {
+    margin: auto;
+    border-radius: 22px;
+  }
+}

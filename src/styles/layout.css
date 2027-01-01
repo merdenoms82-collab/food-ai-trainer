@@ -1,0 +1,320 @@
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-right: calc(var(--gutter) + var(--inset-right));
+  padding-left: calc(var(--gutter) + var(--inset-left));
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.row--between {
+  justify-content: space-between;
+}
+
+.row--wrap {
+  flex-wrap: wrap;
+}
+
+.grow {
+  flex: 1 1 150px;
+}
+
+.stack {
+  display: grid;
+  gap: 18px;
+}
+
+.stack--tight {
+  gap: 12px;
+}
+
+.panel {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 1px #33485e80;
+
+  --plate-gap: var(--color-surface);
+}
+
+.panel--compact {
+  gap: 12px;
+}
+
+/* Header */
+
+#header {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+  padding-top: var(--inset-top);
+  padding-right: calc(var(--gutter) + var(--inset-right));
+  padding-left: calc(var(--gutter) + var(--inset-left));
+}
+
+.brand,
+.header-tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo__mark {
+  flex: none;
+  width: 36px;
+  border-radius: 23%;
+}
+
+.logo__name {
+  height: 33px;
+  overflow: visible;
+}
+
+.logo__name path {
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.logo--large .logo__mark {
+  width: 60px;
+}
+
+.logo--large .logo__name {
+  height: 54px;
+}
+
+.logo--large .logo__name path {
+  stroke-width: 0.6;
+}
+
+.beta {
+  color: var(--color-accent);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Tabs, along the bottom on a phone */
+
+#tabs {
+  position: fixed;
+  z-index: 5;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  height: var(--tabs-height);
+  padding: 0 calc(6px + var(--inset-right)) var(--inset-bottom) calc(6px + var(--inset-left));
+  border-top: 1px solid var(--color-line);
+  background: #101a25;
+}
+
+#tabs a {
+  position: relative;
+  display: grid;
+  flex: 1;
+  gap: 4px;
+  align-content: center;
+  justify-items: center;
+  max-width: 120px;
+  color: var(--color-muted);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#tabs [aria-current] {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+#tabs [aria-current]::before {
+  position: absolute;
+  top: -1px;
+  width: 28px;
+  height: 2px;
+  background: var(--color-accent);
+  content: '';
+}
+
+#tabs svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#tabs i {
+  position: absolute;
+  top: 6px;
+  left: calc(50% + 7px);
+  padding: 0 5px;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font: 600 11px/16px var(--font-body);
+}
+
+/* Pages */
+
+.page {
+  display: grid;
+  gap: 24px;
+  padding-top: calc(var(--header-height) + 20px);
+}
+
+.page__intro {
+  margin-top: 8px;
+}
+
+.page section > h2 + .list {
+  margin-top: 10px;
+}
+
+.sections {
+  display: grid;
+  gap: 34px;
+  padding-top: 34px;
+}
+
+.sections section > h2:first-child,
+.sections section > .row:first-child {
+  margin-bottom: 12px;
+}
+
+.columns {
+  display: grid;
+  gap: 34px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main.is-entering {
+    animation: rise 0.28s ease-out;
+  }
+}
+
+@media (max-width: 399px) {
+  .header-tools {
+    gap: 6px;
+  }
+
+  #header .header-button {
+    padding-inline: 11px;
+  }
+
+  #header .logo {
+    gap: 6px;
+  }
+
+  #header .logo__mark {
+    width: 28px;
+  }
+
+  #header .logo__name {
+    height: 24px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+}
+
+@media (min-width: 760px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+
+  .columns--centered {
+    align-items: center;
+  }
+}
+
+/* On a computer the tabs move into a bar at the top. */
+@media (min-width: 960px) {
+  :root {
+    --tabs-height: 0px;
+  }
+
+  body {
+    padding-bottom: 48px;
+  }
+
+  .page {
+    padding-top: calc(var(--header-height) + 40px);
+  }
+
+  #header {
+    --side: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+
+    position: fixed;
+    padding-right: var(--side);
+    padding-left: var(--side);
+    border-bottom: 1px solid var(--color-accent-line-soft);
+    background: #101a25;
+  }
+
+  #tabs {
+    top: 0;
+    right: auto;
+    bottom: auto;
+    left: 50%;
+    height: var(--header-height);
+    padding: 0;
+    border: 0;
+    background: none;
+    transform: translateX(-50%);
+  }
+
+  #tabs a {
+    flex: none;
+    grid-auto-flow: column;
+    align-items: center;
+    padding-inline: 14px;
+    font-size: 15px;
+  }
+
+  #tabs a:hover {
+    color: var(--color-text);
+  }
+
+  #tabs [aria-current]::before {
+    top: auto;
+    right: 14px;
+    bottom: 0;
+    left: 14px;
+    width: auto;
+  }
+
+  #tabs svg {
+    display: none;
+  }
+
+  #tabs i {
+    position: static;
+    order: 1;
+    margin-left: 2px;
+  }
+}

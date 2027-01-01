@@ -1,0 +1,6 @@
+dist/
+package-lock.json
+public/
+index.html
+test-results/
+playwright-report/
