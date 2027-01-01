@@ -25,6 +25,12 @@ describe('backups', () => {
     expect(toStored(restored)).toEqual(savedKitchen);
   });
 
+  it('keep nights that are out, open or for leftovers', () => {
+    const plan = { '2026-12-31': 'out', '2027-01-01': 'open', '2027-01-02': 'L:r_chili' };
+    const backup = createBackup(load({ ...savedKitchen, plan }));
+    expect(parseBackup(backup).meals.dinner).toEqual(plan);
+  });
+
   it.each(['', 'hello', '{"nope":1}', '[]', 'null', '{"pantry":[]}'])('refuse %j', (contents) => {
     expect(parseBackup(contents)).toBeNull();
   });
