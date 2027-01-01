@@ -231,3 +231,7 @@
     border-radius: 22px;
   }
 }
+
+#sheet section {
+  margin-top: 14px;
+}

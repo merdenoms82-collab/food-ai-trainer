@@ -91,7 +91,7 @@ function stepView() {
       <div class="stack stack--tight">
         <div id="timer-slot"></div>
         <p class="muted small" id="dim-note" ${mayDim() ? '' : 'hidden'}>
-          This phone may dim while you cook. Timers ring only while DarsNest is open on screen.
+          This screen may dim while you cook. Timers ring only while DarsNest is open on screen.
         </p>
         <div class="row">
           ${!isFirst && html`<button class="button button--secondary" data-click="previous-step">Back</button>`}
