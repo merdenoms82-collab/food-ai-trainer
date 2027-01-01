@@ -42,27 +42,9 @@
   white-space: nowrap;
 }
 
-.savings {
-  display: flex;
-  gap: 30px;
-}
-
-.savings span {
-  display: grid;
-  font-size: 14px;
-}
-
-.savings span:not([class]) {
-  color: var(--color-muted);
-}
-
-.savings b {
+.cost b {
   font: 500 26px/1.15 var(--font-heading);
   letter-spacing: -0.02em;
-}
-
-.savings span:not([class]) b {
-  color: var(--color-text);
 }
 
 /* Cards in a grid */
@@ -228,4 +210,8 @@
   main .card-grid {
     grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   }
+}
+
+.list .staple .chip + .chip {
+  margin-left: -4px;
 }

@@ -5,7 +5,7 @@
  * These lean on the side of leaving out too much: someone who types "almonds" is taken to
  * avoid all tree nuts.
  *
- * @type {{ pattern: RegExp, excludes: import('../types.js').Allergen[] }[]}
+ * @type {{ pattern: RegExp, excludes: import('../types.js').Allergen[], word?: string }[]}
  */
 export const avoidWords = [
   { pattern: /\bpeanuts?\b|\bground ?nuts?\b/, excludes: ['peanuts'] },
@@ -34,7 +34,8 @@ export const avoidWords = [
       /\bshell ?fish\b|\b(crustacean|mollus[ck]|shrimp|prawn|crab|lobster|clam|mussel|scallop|crayfish|crawfish)s?\b|\boysters?\b(?! mushroom)/,
     excludes: ['shellfish'],
   },
-  { pattern: /\bred meat\b/, excludes: ['beef', 'pork'] },
+  // Lamb has no button of its own, so it is looked up by name.
+  { pattern: /\bred meat\b/, excludes: ['beef', 'pork'], word: 'lamb' },
   { pattern: /^meats?$/, excludes: ['meat'] },
   { pattern: /^pork$/, excludes: ['pork'] },
   { pattern: /^beef$/, excludes: ['beef'] },

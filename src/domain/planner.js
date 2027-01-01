@@ -1,7 +1,7 @@
 /** Chooses meals that fit the pantry, the budget and the household. */
 import { today, weekAhead } from '../lib/dates.js';
 import { store } from '../state/store.js';
-import { foods, recipeById, savingsOf } from './catalog.js';
+import { foods, recipeById } from './catalog.js';
 import {
   DAY_MEALS,
   MEALS,
@@ -58,7 +58,7 @@ export function fitsTonight(recipe) {
 export const fitsSameDay = (recipe) => minutesUntilReady(recipe) <= LONGEST_SAME_DAY_MEAL;
 export const isQuick = ({ minutes, wait }) => minutes <= 30 && !wait;
 
-/* Scores. The weights are tuned by hand: a dollar saved is worth about one point. */
+/* Scores. The weights are tuned by hand: a dollar is worth about one point. */
 
 const isFavorite = ({ id }) => Boolean(store.kitchen.favorites[id]);
 const isTrusted = ({ source, family }) => Boolean(source.rating || family);
@@ -68,20 +68,20 @@ const isTrusted = ({ source, family }) => Boolean(source.rating || family);
  * @param {number} [costWeight] How much the price of groceries counts against a recipe
  */
 export function score(recipe, usage, mode = 'best', costWeight = 1) {
-  const savings = savingsOf(recipe);
+  const { homeCost } = recipe;
   switch (mode) {
     case 'use':
       return usage.rescued * 8 - usage.cost * 0.4;
     case 'none':
-      return savings - usage.missing.length * 30;
+      return -homeCost - usage.missing.length * 30;
     case 'save':
-      return savings * 10 - usage.cost * 0.1;
+      return -homeCost * 10 - usage.cost * 0.1;
     default:
       return (
         (isFavorite(recipe) ? 4 : 0) +
         (isTrusted(recipe) ? 4 : 0) +
-        savings * 0.7 +
         usage.rescued * 2.6 -
+        homeCost * 0.7 -
         usage.cost * costWeight
       );
   }
@@ -241,7 +241,7 @@ export function pickAnotherDinner() {
 
   dinner[tonight] = bestOf(options, ({ recipe, usage }) =>
     needsNothing
-      ? savingsOf(recipe) - usage.missing.length * 10_000 - usage.cost * 100
+      ? -recipe.homeCost - usage.missing.length * 10_000 - usage.cost * 100
       : score(recipe, usage, kitchen.pickMode),
   ).recipe.id;
 }

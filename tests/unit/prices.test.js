@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { foods, recipeById, recipes, savingsOf } from '../../src/domain/catalog.js';
+import { foods, recipeById } from '../../src/domain/catalog.js';
 import { scaleRecipes } from '../../src/domain/scaling.js';
 
 describe('prices', () => {
@@ -22,10 +22,5 @@ describe('prices', () => {
     const forTwo = recipeById('r_chili').homeCost;
     scaleRecipes(4, {});
     expect(recipeById('r_chili').homeCost).toBeCloseTo(forTwo * 2, 1);
-  });
-
-  it('never claims a meal costs more at home than out', () => {
-    scaleRecipes(4, {});
-    for (const recipe of recipes) expect(savingsOf(recipe), recipe.id).toBeGreaterThanOrEqual(0);
   });
 });

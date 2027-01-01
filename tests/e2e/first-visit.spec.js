@@ -11,7 +11,7 @@ test('sets up a kitchen and keeps it', async ({ page }) => {
   await expect(page.locator('#setup')).toBeVisible();
   await page.getByRole('button', { name: 'I agree and continue' }).click();
 
-  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Next' }).click();
+  for (let i = 0; i < 2; i++) await page.getByRole('button', { name: 'Next' }).click();
   await page.locator('#setup-list').fill('eggs, 2 lb chicken, milk, rice, pasta, onion, garlic');
   await page.getByRole('button', { name: 'Add to pantry' }).click();
   await page.getByRole('button', { name: 'See tonight’s dinner' }).click();

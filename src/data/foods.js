@@ -212,21 +212,6 @@ export const foodRecords = {
       pexelsId: 40852753,
     },
   },
-  'egg yolks': {
-    unit: 'whole',
-    packSize: 12,
-    price: 2.3,
-    aisle: 'Dairy',
-    shelfLife: 28,
-    soldAs: 'dozen',
-    shelf: 'Dairy',
-    contains: ['eggs'],
-    photo: {
-      sheet: 'dairy',
-      index: 5,
-      pexelsId: 13376464,
-    },
-  },
   bacon: {
     unit: 'pack',
     packSize: 1,

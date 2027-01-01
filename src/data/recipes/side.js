@@ -5,7 +5,6 @@ export default [
     name: 'Garlicky Roasted Broccoli',
     category: 'side',
     minutes: 25,
-    restaurantPrice: 12,
     ingredients: [
       {
         food: 'broccoli',
@@ -68,7 +67,6 @@ export default [
     name: 'Greek Lemon Rice Pilaf',
     category: 'side',
     minutes: 35,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'rice',
@@ -145,7 +143,6 @@ export default [
     category: 'side',
     minutes: 20,
     wait: '20 minutes to rest',
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'cabbage',
@@ -220,7 +217,6 @@ export default [
     name: 'Creamy Mashed Potatoes',
     category: 'side',
     minutes: 40,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'russet potatoes',
@@ -273,7 +269,6 @@ export default [
     name: 'Mac & Cheese',
     category: 'side',
     minutes: 40,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'macaroni',
@@ -356,7 +351,6 @@ export default [
     name: 'Garlic Bread',
     category: 'side',
     minutes: 20,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'baguette',
@@ -419,7 +413,6 @@ export default [
     name: 'Cucumber Tomato Salad',
     category: 'side',
     minutes: 15,
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'tomatoes',
@@ -482,7 +475,6 @@ export default [
     category: 'side',
     minutes: 50,
     wait: '3 hours to rise',
-    restaurantPrice: 6,
     ingredients: [
       {
         food: 'milk',
@@ -542,7 +534,6 @@ export default [
     name: 'French Onion Soup',
     category: 'side',
     minutes: 110,
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'onion',
@@ -619,7 +610,6 @@ export default [
     name: 'Deviled Eggs',
     category: 'side',
     minutes: 35,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'eggs',
@@ -695,7 +685,6 @@ export default [
     name: 'Oven Roasted Potatoes',
     category: 'side',
     minutes: 40,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'potatoes',
@@ -771,7 +760,6 @@ export default [
     name: 'Caesar Salad',
     category: 'side',
     minutes: 25,
-    restaurantPrice: 10,
     ingredients: [
       {
         food: 'romaine',
@@ -859,7 +847,6 @@ export default [
     name: 'Crispy Onion Rings with Dipping Sauce',
     category: 'side',
     minutes: 30,
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'onion',
@@ -960,7 +947,6 @@ export default [
     name: 'Mexican Street Corn',
     category: 'side',
     minutes: 40,
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'corn on the cob',
@@ -1048,7 +1034,6 @@ export default [
     name: 'Garlic Lemon Green Beans',
     category: 'side',
     minutes: 15,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'green beans',
@@ -1111,7 +1096,6 @@ export default [
     name: 'Roasted Asparagus',
     category: 'side',
     minutes: 15,
-    restaurantPrice: 10,
     ingredients: [
       {
         food: 'asparagus',
@@ -1150,7 +1134,6 @@ export default [
     name: 'Cornbread with Creamed Corn',
     category: 'side',
     minutes: 50,
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'cornmeal',
@@ -1227,7 +1210,6 @@ export default [
     name: 'Baked Sweet Potato Fries',
     category: 'side',
     minutes: 45,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'sweet potatoes',
@@ -1286,7 +1268,6 @@ export default [
     category: 'side',
     minutes: 35,
     wait: '2 hours to chill',
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'potatoes',
@@ -1393,7 +1374,6 @@ export default [
     name: 'Brown Sugar Glazed Carrots',
     category: 'side',
     minutes: 35,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'carrots',
@@ -1457,7 +1437,6 @@ export default [
     name: 'Garlic Butter Roasted Mushrooms',
     category: 'side',
     minutes: 35,
-    restaurantPrice: 10,
     ingredients: [
       {
         food: 'mushrooms',
@@ -1520,7 +1499,6 @@ export default [
     name: 'Brussels Sprouts with Bacon & Pecans',
     category: 'side',
     minutes: 50,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'brussels sprouts',
@@ -1584,7 +1562,6 @@ export default [
     name: 'Scalloped Potatoes',
     category: 'side',
     minutes: 120,
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'potatoes',
@@ -1656,7 +1633,6 @@ export default [
     name: 'Mexican Rice',
     category: 'side',
     minutes: 35,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'rice',
@@ -1750,7 +1726,6 @@ export default [
     name: 'Classic Macaroni Salad',
     category: 'side',
     minutes: 30,
-    restaurantPrice: 10,
     ingredients: [
       {
         food: 'macaroni',
@@ -1845,7 +1820,6 @@ export default [
     name: 'Southern Baked Beans with Bacon',
     category: 'side',
     minutes: 75,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'kidney beans',
@@ -1945,7 +1919,6 @@ export default [
     name: 'Easy Roasted Cauliflower',
     category: 'side',
     minutes: 30,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'cauliflower',

@@ -13,5 +13,8 @@ export const STORAGE_KEY = 'darsnest-kitchen-1';
 /** The day recipe ratings were last checked against their sources. */
 export const RATINGS_CHECKED = 'December 29, 2026';
 
+/** One dinner a week in place of takeout, at a low guess for a plate. The household can change both. */
+export const DEFAULT_TAKEOUT = { nights: 1, price: 10 };
+
 export const MAX_HOUSEHOLD = 12;
 export const DEFAULT_HOUSEHOLD = { size: 4, diet: 'any', avoid: [], alsoAvoid: '' };

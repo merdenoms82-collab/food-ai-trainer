@@ -194,13 +194,6 @@ export const defaultBatch = ({ source }, people) =>
     (size) => source.servings * size >= people - 0.01,
   ) || BATCH_SIZES.at(-1);
 
-/** The least a plate costs out. Kept low, so savings are not oversold. */
-const MINIMUM_PLATE_PRICE = { lunch: 9, breakfast: 7, side: 4, sauce: 1 };
-const DEFAULT_PLATE_PRICE = 10;
-
-const restaurantPlatePrice = ({ restaurantPrice, source, category }) =>
-  Math.max(restaurantPrice / source.servings, MINIMUM_PLATE_PRICE[category] || DEFAULT_PLATE_PRICE);
-
 /** Sizes every recipe for the household: amounts, steps and cost. */
 export function scaleRecipes(people, batches) {
   for (const recipe of recipes) {
@@ -220,7 +213,6 @@ export function scaleRecipes(people, batches) {
       };
     });
     recipe.steps = original.steps.map((step) => scaleStep(step, batch));
-    recipe.restaurantCost = round2(restaurantPlatePrice(recipe) * recipe.servingsEaten);
     recipe.homeCost = round2((original.homeCost / source.servings) * recipe.servingsEaten);
   }
 }

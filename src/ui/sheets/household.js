@@ -5,10 +5,9 @@ import {
   DIETS,
   allergenLabel,
   readAlsoAvoid,
-  suits,
   unknownAvoided,
 } from '../../domain/allergens.js';
-import { isMainDish, recipes } from '../../domain/catalog.js';
+import { canServe, isMainDish, recipes } from '../../domain/catalog.js';
 import { fillDinners } from '../../domain/planner.js';
 import { conflictingMeals } from '../../domain/schedule.js';
 import { $, dialogs, render } from '../../lib/dom.js';
@@ -34,7 +33,7 @@ export const editHousehold = (current) => {
 export const draftSize = () => draft.size;
 
 function fittingDinners() {
-  const count = recipes.filter((recipe) => isMainDish(recipe) && suits(recipe, draft)).length;
+  const count = recipes.filter((recipe) => isMainDish(recipe) && canServe(recipe, draft)).length;
   if (!count) return 'No dinner fits all of that. Try leaving out less.';
   if (count > FEW_DINNERS) return `${count} dinners fit.`;
   return `Only ${countOf(count, 'dinner')} ${plural(count, 'fits', 'fit')}. Some nights will stay open.`;

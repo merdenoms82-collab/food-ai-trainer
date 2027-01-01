@@ -1,6 +1,6 @@
 /** Every dish, with search and filters. Pick a day, tap Add, and the next day is up. */
 import { isMeatless } from '../../domain/assistant.js';
-import { isSideDish, recipeById, savingsOf } from '../../domain/catalog.js';
+import { isSideDish, recipeById } from '../../domain/catalog.js';
 import { isQuick, score } from '../../domain/planner.js';
 import { durationLabel } from '../../domain/scaling.js';
 import {
@@ -22,15 +22,17 @@ import { assess } from '../../domain/shopping.js';
 import { mealDayLabel, nightLabel, shortDayLabel, weekAhead } from '../../lib/dates.js';
 import { $, $$, render } from '../../lib/dom.js';
 import { html } from '../../lib/html.js';
-import { capitalize, costLabel, countOf, dollars } from '../../lib/text.js';
+import { capitalize, costLabel, countOf } from '../../lib/text.js';
 import { markUndo, store } from '../../state/store.js';
 import {
+  costEach,
+  coveredLabel,
   emptyPlate,
   favoriteButton,
   mealsLabel,
   plate,
+  ratingWithSource,
   selectOptions,
-  stars,
 } from '../components.js';
 import { on } from '../events.js';
 import { goTo, isShowing, refresh, refreshTabs, saveKitchen } from '../screen.js';
@@ -78,13 +80,13 @@ const WITH_WAITING = 1000;
 const SORT_KEYS = {
   best: ({ recipe, usage }) => -score(recipe, usage),
   cost: ({ usage }) => usage.cost,
-  savings: ({ recipe }) => -savingsOf(recipe),
+  savings: ({ recipe }) => recipe.homeCost / recipe.servingsEaten,
   time: ({ recipe }) => recipe.minutes + (recipe.wait ? WITH_WAITING : 0),
 };
 const SORT_OPTIONS = [
   ['best', 'Best fit'],
   ['cost', 'Cheapest to buy'],
-  ['savings', 'Biggest saving'],
+  ['savings', 'Cheapest to make'],
   ['time', 'Quickest'],
   ['name', 'A to Z'],
 ];
@@ -184,7 +186,7 @@ function menuItem({ recipe, usage }) {
   const { missing, cost } = usage;
   const shopping = missing.length
     ? `Buy ${missing.length} for ${costLabel(cost)}`
-    : 'Nothing to buy';
+    : coveredLabel(recipe);
   const time = `${durationLabel(recipe)}${recipe.wait ? ' + wait' : ''}`;
   const canAdd = !isSideDish(recipe) || view.meal === 'dinner';
   return html`
@@ -192,8 +194,9 @@ function menuItem({ recipe, usage }) {
       <button class="card" data-click="open-recipe" data-recipe="${recipe.id}">
         ${plate(recipe)}
         <b>${recipe.name}</b>
-        <span class="small positive">Keep ${dollars(savingsOf(recipe))} ${stars(recipe)}</span>
+        <span class="small positive">${costEach(recipe)}</span>
         <span class="small muted">${shopping}, ${time}</span>
+        <span class="small muted">${ratingWithSource(recipe)}</span>
       </button>
       ${favoriteButton(recipe, store.kitchen.favorites[recipe.id])}
       ${canAdd && html`<div class="menu-item__add" data-add="${recipe.id}">${addButton(recipe)}</div>`}
@@ -278,7 +281,8 @@ export function menuPage() {
           <h1>Menu</h1>
           <button class="link" data-click="add-family-recipe">Add a family recipe</button>
         </div>
-        <p class="muted page__intro">Pick a day, then tap Add on a meal.</p>
+        <p class="muted page__intro">Pick a day, then tap Add on a meal. Stars are from the site each
+          recipe is based on, for the original.</p>
       </div>
       <div class="segmented" role="group" aria-label="Which meal">
         ${Object.keys(CATEGORIES).map(

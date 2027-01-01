@@ -1,5 +1,6 @@
 import { foodTitle, recipeById, usesFood } from '../../domain/catalog.js';
-import { totalSaved } from '../../domain/pantry.js';
+import { expiredItems, foodsInRecipes, removeExpired } from '../../domain/pantry.js';
+import { totalSaved } from '../../domain/savings.js';
 import { isDone, planPrep, prepDate } from '../../domain/prep-day.js';
 import { pickAnotherDinner } from '../../domain/planner.js';
 import {
@@ -21,33 +22,34 @@ import {
   today,
   useByLabel,
   weekAhead,
+  weekdayName,
 } from '../../lib/dates.js';
 import { html } from '../../lib/html.js';
-import { dollars, peopleCount } from '../../lib/text.js';
+import { capitalize, countOf, dollars, listWords, peopleCount } from '../../lib/text.js';
 import { markUndo, store } from '../../state/store.js';
 import {
   conflictFlag,
   conflictNote,
+  costEach,
   emptyPlate,
   lateNote,
   mealRow,
   plate,
   reasonFor,
-  savingsSummary,
   selectOptions,
   sidesLine,
   things,
   timeLine,
 } from '../components.js';
 import { on } from '../events.js';
-import { refresh } from '../screen.js';
+import { isShowing, refresh } from '../screen.js';
 import { toast } from '../toast.js';
 
 const PICK_MODES = [
   ['best', 'best overall fit'],
   ['use', 'what to use up'],
   ['none', 'nothing to buy'],
-  ['save', 'biggest saving'],
+  ['save', 'cheapest to make'],
 ];
 
 /* The dinner itself. It is cooked, leftovers, planned or open. */
@@ -55,7 +57,7 @@ const PICK_MODES = [
 const cookedDinner = (recipe, entry) => html`
   <h1>${recipe.name}</h1>
   <p class="lead">
-    ${entry.leftovers ? 'Leftovers eaten' : 'Cooked'}. ${dollars(entry.saved)} went in the nest.
+    ${entry.leftovers ? 'Leftovers eaten' : 'Cooked'}, and in the nest.
   </p>
 `;
 
@@ -66,7 +68,6 @@ const leftoverDinner = (recipe) => html`
   </p>
   ${conflictFlag(recipe)}
   ${sidesLine(today())}
-  ${savingsSummary(recipe)}
   <div class="row row--wrap">
     <button class="button" data-click="log-leftovers" data-recipe="${recipe.id}">We ate it</button>
     <button class="button button--secondary" data-click="pick-another-dinner">
@@ -83,16 +84,15 @@ function plannedDinner(recipe) {
     <h1>${recipe.name}</h1>
     <p class="lead">
       ${isClosest && 'Your kitchen does not cover a whole dinner yet. This one is closest. '}
-      ${reasonFor(usage)}
+      ${reasonFor(recipe, usage)}
     </p>
     ${conflictFlag(recipe)}
     ${lateNote(recipe)}
     ${sidesLine(today())}
     <p class="muted small">
-      ${timeLine(recipe)}, for ${peopleCount(recipe.servingsEaten)}.
+      ${timeLine(recipe)}, for ${peopleCount(recipe.servingsEaten)}. About ${costEach(recipe)}.
       <button class="link link--inline" data-click="open-recipe" data-recipe="${recipe.id}">See recipe</button>
     </p>
-    ${savingsSummary(recipe)}
     <div class="row row--wrap">
       <button class="button" data-click="start-cooking" data-recipe="${recipe.id}">Start cooking</button>
       <button class="button button--secondary" data-click="pick-another-dinner">Something else</button>
@@ -171,6 +171,50 @@ function lastNightNote() {
 
 /* The rest of the page */
 
+/** Dinners from days the app was not opened. */
+function missedNote() {
+  const { missedDinners } = store.kitchen;
+  return (
+    missedDinners.length > 0 &&
+    html`<section class="panel">
+      <h2>Did you make these?</h2>
+      <p>Your pantry stays right when what you cooked comes off it.</p>
+      <ul class="list">${missedDinners.map(({ date, recipeId }) => {
+        const { name } = recipeById(recipeId);
+        return html`<li>
+          <span class="grow"><b>${name}</b><br><span class="small muted">${weekdayName(date)}</span></span>
+          <button class="chip" data-click="confirm-missed" data-date="${date}" aria-label="Yes, we made ${name}">Yes</button>
+          <button class="chip" data-click="dismiss-missed" data-date="${date}" aria-label="No, we did not make ${name}">No</button>
+        </li>`;
+      })}</ul>
+      ${
+        missedDinners.length > 1 &&
+        html`<div><button class="link" data-click="dismiss-missed">None of these</button></div>`
+      }
+    </section>`
+  );
+}
+
+/** Food past its date, to be cleared in one go. */
+export function expiredNote() {
+  const names = [...new Set(expiredItems().map(({ food }) => food))];
+  const shown = names.length > 4 ? [...names.slice(0, 3), `${names.length - 3} more`] : names;
+  return (
+    names.length > 0 &&
+    html`<section class="panel">
+      <h2>Past its date</h2>
+      <p>
+        ${capitalize(listWords(shown))}. DarsNest does not plan meals with ${names.length > 1 ? 'these' : 'this'}.
+        The dates are estimates unless you set them.
+      </p>
+      <div class="row row--wrap">
+        <button class="button button--secondary" data-click="remove-expired">Used up or thrown out</button>
+        ${!isShowing('pantry') && html`<a class="link" href="#pantry">Change a date</a>`}
+      </div>
+    </section>`
+  );
+}
+
 function weekStrip() {
   const { dinner } = store.kitchen.meals;
   return html`
@@ -232,9 +276,9 @@ function prepNotes() {
 }
 
 /** When a food gets used, or that nothing uses it yet. */
-function plannedUse({ food, useBy }) {
+function plannedUse({ food, useBy }, usedFoods) {
   const meal = upcomingMeals().find(({ recipe, date }) => date <= useBy && usesFood(recipe, food));
-  if (!meal) return 'Not in your plan yet';
+  if (!meal) return usedFoods.has(food) ? 'Not in your plan yet' : 'Not used in any recipe here';
   const day = mealDayLabel(meal.date, meal.meal);
   const when = ['Tonight', 'Today'].includes(day) ? day.toLowerCase() : day;
   return `Planned for ${when}${meal.meal === 'dinner' ? '' : `, ${meal.meal}`}`;
@@ -242,8 +286,12 @@ function plannedUse({ food, useBy }) {
 
 function useFirst() {
   const items = store.kitchen.pantry
-    .filter(({ useBy, quantity }) => useBy && daysLeft(useBy) <= USE_SOON_DAYS && quantity > 0)
+    .filter(
+      ({ useBy, quantity }) =>
+        useBy && daysLeft(useBy) >= 0 && daysLeft(useBy) <= USE_SOON_DAYS && quantity > 0,
+    )
     .sort(byUseBy);
+  const usedFoods = foodsInRecipes();
   return html`
     <section>
       <div class="row row--between">
@@ -254,7 +302,7 @@ function useFirst() {
         items.length
           ? html`<ul class="list">${items.map(
               (item) => html`<li>
-                <span><b>${foodTitle(item.food)}</b><br><span class="muted small">${plannedUse(item)}</span></span>
+                <span><b>${foodTitle(item.food)}</b><br><span class="muted small">${plannedUse(item, usedFoods)}</span></span>
                 <span class="list__aside ${daysLeft(item.useBy) < 2 ? 'urgent' : ''}">${useByLabel(item.useBy)}</span>
               </li>`,
             )}</ul>`
@@ -288,8 +336,7 @@ function nestSummary() {
 const footer = () => html`
   <footer class="footer">
     <p>
-      Recipes are adapted from published, highly rated ones, linked on each page. Restaurant and
-      grocery prices, cooking times and shelf lives are estimates. DarsNest is not affiliated with or
+      Recipes are adapted from published, highly rated ones, linked on each page. Grocery prices, cooking times and shelf lives are estimates. DarsNest is not affiliated with or
       endorsed by the sites it links to.
       ${
         store.isUnsaved
@@ -315,6 +362,8 @@ export function tonightPage() {
     ${hero()}
     <div class="container sections">
       ${conflictNote()}
+      ${missedNote()}
+      ${expiredNote()}
       <section>
         <div class="row row--between"><h2>This week</h2><a class="link" href="#menu">See the menu</a></div>
         ${weekStrip()}
@@ -343,6 +392,21 @@ on('click', {
     store.kitchen.lastDinner.dismissed = true;
     refresh();
     toast('Left in your pantry', { canUndo: true });
+  },
+  'dismiss-missed'({ date }) {
+    const { kitchen } = store;
+    markUndo();
+    kitchen.missedDinners = date
+      ? kitchen.missedDinners.filter((entry) => entry.date !== date)
+      : [];
+    refresh();
+    toast('Left in your pantry', { canUndo: true });
+  },
+  'remove-expired'() {
+    markUndo();
+    const count = removeExpired();
+    refresh();
+    toast(`${countOf(count, 'food')} taken off your pantry`, { canUndo: true });
   },
   'finish-reminder'({ task }) {
     const finished = store.kitchen.prep.done[task];

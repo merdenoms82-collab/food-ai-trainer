@@ -99,7 +99,7 @@ function answerBreakfast() {
     text: `Done. ${choice.name} is planned for tomorrow, ${
       assess(choice).missing.length
         ? 'and what is missing is on your shopping list'
-        : 'and you have everything for it'
+        : 'and you have the main ingredients'
     }.`,
     recipeIds: [choice.id],
     planBreakfast: { date: tomorrow, recipeId: choice.id },
@@ -133,7 +133,7 @@ function answerNoShopping({ options }) {
   const covered = options.filter((recipe) => !assess(recipe).missing.length);
   return covered.length
     ? suggest(
-        'You have everything for these.',
+        'You have the main ingredients for these. Check the oils, spices and sauces.',
         rank(covered, ({ minutes }) => -minutes).slice(0, SUGGESTIONS),
       )
     : suggest(

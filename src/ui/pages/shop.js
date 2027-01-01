@@ -2,9 +2,16 @@ import { foodTitle, foods, packLabel, recipeById } from '../../domain/catalog.js
 import { parseFoods } from '../../domain/food-parser.js';
 import { describeMeals, plansMoreThanDinners, upcomingMeals } from '../../domain/schedule.js';
 import { planShopping } from '../../domain/shopping.js';
+import {
+  buyStaple,
+  haveExtra,
+  haveStaple,
+  stapleCost,
+  staplesToCheck,
+} from '../../domain/staples.js';
 import { $ } from '../../lib/dom.js';
 import { html } from '../../lib/html.js';
-import { aboutDollars, dollarsAndCents, round2 } from '../../lib/text.js';
+import { aboutDollars, countOf, dollarsAndCents, round2 } from '../../lib/text.js';
 import { addToPantry, markUndo, store } from '../../state/store.js';
 import { conflictNote, things } from '../components.js';
 import { on } from '../events.js';
@@ -14,7 +21,7 @@ import { toast } from '../toast.js';
 
 const AISLES = ['Produce', 'Meat', 'Dairy', 'Bakery', 'Frozen', 'Cupboard'];
 
-/** What a typed shopping item adds to the pantry. Staples are always assumed, so they are left out. */
+/** What a typed shopping item adds to the pantry. Staples are only remembered as being at home. */
 const pantryItemsIn = ({ name, staple }) =>
   staple ? [] : parseFoods(name).filter(({ food }) => food && !foods[food].staple);
 
@@ -49,16 +56,52 @@ function extraRow(extra, index) {
       <label for="extra-${index}">
         <b class="check-row__name">${extra.name}</b><br><span class="small muted">${note}</span>
       </label>
+      ${extra.staple && html`<b class="check-row__price">${dollarsAndCents(stapleCost(extra))}</b>`}
       <button class="link" data-click="remove-extra" data-index="${index}" aria-label="Remove ${extra.name}">Remove</button>
     </div>
+  `;
+}
+
+const staplesForWeek = () => staplesToCheck(upcomingMeals().map(({ recipe }) => recipe));
+
+function nothingToBuy() {
+  const count = staplesForWeek().length;
+  return count ? `Just ${countOf(count, 'staple')} to check` : 'Nothing to buy';
+}
+
+/** Staples the week needs that nobody has said are at home. */
+function staplesSection() {
+  const staples = staplesForWeek();
+  if (!staples.length) return '';
+  const most = staples.reduce((sum, { price }) => sum + price, 0);
+  return html`
+    <section class="panel">
+      <h2>Do you have these?</h2>
+      <p>
+        Your week also uses ${countOf(staples.length, 'staple')}. They are not in the total above. All
+        of them new would be ${aboutDollars(most)}. DarsNest asks once, then remembers.
+      </p>
+      <div><button class="button button--secondary" data-click="have-all-staples">I have all of these</button></div>
+      <ul class="list">${staples.map(
+        ({ key, name, price, usedIn }) => html`<li class="staple">
+          <span class="grow">
+            <b>${name}</b> <span class="muted">${dollarsAndCents(price)}</span><br>
+            <span class="small muted">${usedIn[0]}${usedIn.length > 1 && ` and ${usedIn.length - 1} more`}</span>
+          </span>
+          <button class="chip" data-click="have-staple" data-staple="${key}" aria-label="I have ${name}">Have it</button>
+          <button class="chip" data-click="buy-staple" data-staple="${key}" aria-label="Add ${name} to the list">Add</button>
+        </li>`,
+      )}</ul>
+    </section>
   `;
 }
 
 const aisleSection = (title, rows) => rows.length > 0 && html`<h3>${title}</h3>${rows}`;
 
 export function shopPage() {
-  const { purchases, cost } = planShopping();
+  const { purchases, cost: foodCost } = planShopping();
   const { extras, checkedOff } = store.kitchen;
+  const cost = extras.reduce((sum, extra) => sum + stapleCost(extra), foodCost);
   const checked =
     purchases.filter(({ food }) => checkedOff[food]).length +
     extras.filter((extra) => extra.checked).length;
@@ -67,11 +110,11 @@ export function shopPage() {
   return html`
     <div class="page container">
       <div>
-        <h1>${total ? `${things(total)}, ${aboutDollars(cost)}` : 'Nothing to buy'}</h1>
+        <h1>${total ? `${things(total)}, ${aboutDollars(cost)}` : nothingToBuy()}</h1>
         <p class="muted page__intro">${
           total
             ? `For ${describeMeals(upcomingMeals()) || 'your week'}. Anything you already have is left out.`
-            : `Your kitchen covers ${coverage} in the plan.`
+            : `Your pantry covers ${coverage} in the plan.`
         }</p>
       </div>
       ${conflictNote()}
@@ -84,6 +127,7 @@ export function shopPage() {
         )}
         ${aisleSection('Also', extras.map(extraRow))}
       </div>
+      ${staplesSection()}
       <form class="row" data-submit="add-extra">
         <input class="field" id="extra-name" aria-label="Add something else"
           placeholder="Add something else" autocomplete="off">
@@ -117,6 +161,10 @@ on('click', {
     const bought = planShopping().purchases.filter(({ food }) => kitchen.checkedOff[food]);
     for (const { food, packs } of bought) addToPantry(food, packs * foods[food].packSize);
     const extras = kitchen.extras.filter(({ checked }) => checked);
+    for (const { name, staple } of extras) {
+      if (staple) haveExtra(staple);
+      for (const { food } of parseFoods(name)) if (food && foods[food].staple) haveStaple(food);
+    }
     for (const { food, quantity, useBy } of extras.flatMap(pantryItemsIn)) {
       addToPantry(food, round2(quantity), useBy);
     }
@@ -124,6 +172,24 @@ on('click', {
     kitchen.checkedOff = {};
     refresh({ toTop: true });
     toast(`${bought.length + extras.length} put away`, { canUndo: true });
+  },
+  'have-staple'({ staple }) {
+    markUndo();
+    haveStaple(staple);
+    refresh();
+  },
+  'buy-staple'({ staple: key }) {
+    markUndo();
+    const staple = staplesForWeek().find((entry) => entry.key === key);
+    buyStaple(staple);
+    refresh();
+    toast(`${staple.name} is on your list`, { canUndo: true });
+  },
+  'have-all-staples'() {
+    markUndo();
+    for (const { key } of staplesForWeek()) haveStaple(key);
+    refresh();
+    toast('DarsNest will remember those', { canUndo: true });
   },
   'remove-extra'({ index }) {
     markUndo();

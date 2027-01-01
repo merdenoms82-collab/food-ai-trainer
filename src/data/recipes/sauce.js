@@ -5,7 +5,6 @@ export default [
     name: 'White Pizza Sauce',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'milk',
@@ -63,7 +62,6 @@ export default [
     name: 'Red Enchilada Sauce',
     category: 'sauce',
     minutes: 15,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'tomato sauce',
@@ -138,7 +136,6 @@ export default [
     name: 'Homemade BBQ Sauce',
     category: 'sauce',
     minutes: 35,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'ketchup',
@@ -214,7 +211,6 @@ export default [
     name: 'Easy No-Cook Pizza Sauce',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'crushed tomatoes',
@@ -283,10 +279,9 @@ export default [
     name: 'Blender Hollandaise Sauce',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 9,
     ingredients: [
       {
-        food: 'egg yolks',
+        food: 'eggs',
         amount: 3,
         label: 'Egg Yolks',
         measure: '3',
@@ -340,7 +335,6 @@ export default [
     name: 'Lighter Alfredo Sauce',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'heavy cream',
@@ -410,7 +404,6 @@ export default [
     name: 'Simple Marinara Sauce',
     category: 'sauce',
     minutes: 55,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'whole peeled tomatoes',
@@ -474,7 +467,6 @@ export default [
     name: 'Homestyle Gravy',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'butter',
@@ -531,7 +523,6 @@ export default [
     name: 'Basic Vinaigrette',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 6,
     ingredients: [
       {
         food: 'olive oil',
@@ -587,7 +578,6 @@ export default [
     name: 'Tartar Sauce',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'mayonnaise',
@@ -649,7 +639,6 @@ export default [
     name: 'Ranch Dressing',
     category: 'sauce',
     minutes: 15,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'sour cream',
@@ -724,7 +713,6 @@ export default [
     name: 'Fresh Homemade Salsa',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'tomatoes',
@@ -800,7 +788,6 @@ export default [
     name: 'Creamy Avocado Dressing',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'avocado',
@@ -857,7 +844,6 @@ export default [
     name: 'Creamy Chipotle Sauce',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'greek yogurt',
@@ -926,7 +912,6 @@ export default [
     category: 'sauce',
     minutes: 15,
     wait: '1 hour to chill',
-    restaurantPrice: 12,
     ingredients: [
       {
         food: 'greek yogurt',
@@ -989,7 +974,6 @@ export default [
     name: 'Honey Mustard Dressing',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 6,
     ingredients: [
       {
         food: 'mustard',
@@ -1045,7 +1029,6 @@ export default [
     name: 'Easy Garlic Aioli',
     category: 'sauce',
     minutes: 15,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'mayonnaise',
@@ -1096,7 +1079,6 @@ export default [
     name: 'Caesar Dressing',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 12,
     ingredients: [
       {
         food: 'mayonnaise',
@@ -1165,7 +1147,6 @@ export default [
     name: 'Avocado Sauce',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'avocado',
@@ -1228,7 +1209,6 @@ export default [
     name: 'Balsamic Vinaigrette',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 9,
     ingredients: [
       {
         food: 'vinegar',
@@ -1285,7 +1265,6 @@ export default [
     name: 'Basil Pesto',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'basil',
@@ -1349,7 +1328,6 @@ export default [
     name: 'Guacamole',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'avocado',
@@ -1414,7 +1392,6 @@ export default [
     category: 'sauce',
     minutes: 15,
     wait: '15 minutes to chill',
-    restaurantPrice: 10,
     ingredients: [
       {
         food: 'tomatoes',
@@ -1471,7 +1448,6 @@ export default [
     name: 'Peanut Dipping Sauce',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 7,
     ingredients: [
       {
         food: 'peanut butter',
@@ -1540,7 +1516,6 @@ export default [
     name: 'Chimichurri',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'parsley',
@@ -1603,7 +1578,6 @@ export default [
     name: 'Hummus',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'chickpeas',
@@ -1666,7 +1640,6 @@ export default [
     name: 'Nacho Cheese Sauce',
     category: 'sauce',
     minutes: 10,
-    restaurantPrice: 8,
     ingredients: [
       {
         food: 'cheddar cheese',
@@ -1723,7 +1696,6 @@ export default [
     name: 'Special Burger Sauce',
     category: 'sauce',
     minutes: 5,
-    restaurantPrice: 6,
     ingredients: [
       {
         food: 'mayonnaise',
@@ -1798,7 +1770,6 @@ export default [
     name: 'Creamy Mushroom Sauce',
     category: 'sauce',
     minutes: 20,
-    restaurantPrice: 12,
     ingredients: [
       {
         food: 'mushrooms',

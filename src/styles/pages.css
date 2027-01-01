@@ -12,7 +12,7 @@
 
 .hero__photo {
   display: block;
-  width: min(76vw, 330px, 40vh);
+  width: min(60vw, 330px, 27vh);
   margin: calc(var(--header-height) + 10px) -14px 0 auto;
   border-radius: 50%;
 }

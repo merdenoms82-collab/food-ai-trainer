@@ -5,7 +5,6 @@ export default [
     name: 'Sticky Honey Soy Chicken',
     category: 'asian',
     minutes: 65,
-    restaurantPrice: 26,
     kidFriendly: true,
     ingredients: [
       {
@@ -94,7 +93,6 @@ export default [
     name: 'Chicken Stir Fry',
     category: 'asian',
     minutes: 25,
-    restaurantPrice: 21,
     ingredients: [
       {
         food: 'chicken',
@@ -217,7 +215,6 @@ export default [
     name: 'Beef Stir Fry',
     category: 'asian',
     minutes: 40,
-    restaurantPrice: 23,
     ingredients: [
       {
         food: 'beef sirloin',
@@ -333,7 +330,6 @@ export default [
     name: 'Egg Fried Rice with Bacon',
     category: 'asian',
     minutes: 20,
-    restaurantPrice: 14,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -445,7 +441,6 @@ export default [
     category: 'asian',
     minutes: 25,
     wait: '30 minutes or more to marinate',
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -526,7 +521,6 @@ export default [
     name: 'Beef and Broccoli',
     category: 'asian',
     minutes: 30,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'beef sirloin',
@@ -630,7 +624,6 @@ export default [
     name: 'Korean Beef Bulgogi Bowls',
     category: 'asian',
     minutes: 40,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'ground beef',
@@ -765,7 +758,6 @@ export default [
     name: 'Thai Basil Chicken',
     category: 'asian',
     minutes: 15,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'chicken',
@@ -864,7 +856,6 @@ export default [
     name: 'Chicken Lo Mein',
     category: 'asian',
     minutes: 25,
-    restaurantPrice: 24,
     kidFriendly: true,
     ingredients: [
       {
@@ -981,7 +972,6 @@ export default [
     name: 'Mongolian Beef',
     category: 'asian',
     minutes: 30,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'beef sirloin',
@@ -1098,7 +1088,6 @@ export default [
     name: 'Egg Drop Soup',
     category: 'asian',
     minutes: 15,
-    restaurantPrice: 14,
     goodForLunch: true,
     lightMeal: true,
     ingredients: [
@@ -1175,7 +1164,6 @@ export default [
     name: "General Tso's Chicken",
     category: 'asian',
     minutes: 40,
-    restaurantPrice: 52,
     ingredients: [
       {
         food: 'chicken',
@@ -1280,7 +1268,6 @@ export default [
     name: 'Teriyaki Salmon',
     category: 'asian',
     minutes: 45,
-    restaurantPrice: 64,
     ingredients: [
       {
         food: 'salmon',
@@ -1378,7 +1365,6 @@ export default [
     category: 'asian',
     minutes: 75,
     wait: '30 minutes to marinate',
-    restaurantPrice: 38,
     ingredients: [
       {
         food: 'rice',
@@ -1549,7 +1535,6 @@ export default [
     name: 'Chicken Pad Thai',
     category: 'asian',
     minutes: 35,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'rice noodles',
@@ -1681,7 +1666,6 @@ export default [
     name: 'Thai Green Curry',
     category: 'asian',
     minutes: 35,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'curry paste',
@@ -1810,7 +1794,6 @@ export default [
     category: 'asian',
     minutes: 40,
     wait: '3 to 24 hours to marinate',
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -1915,7 +1898,6 @@ export default [
     name: 'Coconut Chickpea Curry',
     category: 'asian',
     minutes: 40,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'chickpeas',
@@ -2007,7 +1989,6 @@ export default [
     name: 'Crunchy Chicken Ramen Stir Fry',
     category: 'asian',
     minutes: 25,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'chicken',
@@ -2116,7 +2097,6 @@ export default [
     name: 'Shrimp Fried Rice',
     category: 'asian',
     minutes: 30,
-    restaurantPrice: 38,
     ingredients: [
       {
         food: 'shrimp',
@@ -2211,7 +2191,6 @@ export default [
     name: 'Kung Pao Chicken',
     category: 'asian',
     minutes: 40,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'chicken',
@@ -2340,7 +2319,6 @@ export default [
     name: 'Cashew Tofu Stir Fry',
     category: 'asian',
     minutes: 50,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'tofu',
@@ -2451,7 +2429,6 @@ export default [
     category: 'asian',
     minutes: 50,
     wait: '18 to 24 hours to marinate',
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'pork shoulder',
@@ -2581,7 +2558,6 @@ export default [
     category: 'asian',
     minutes: 35,
     wait: '4 hours to marinate',
-    restaurantPrice: 44,
     ingredients: [
       {
         food: 'chicken',
@@ -2678,7 +2654,6 @@ export default [
     name: 'Sesame Noodles',
     category: 'asian',
     minutes: 15,
-    restaurantPrice: 16,
     goodForLunch: true,
     ingredients: [
       {
@@ -2757,7 +2732,6 @@ export default [
     name: 'Sesame Chicken',
     category: 'asian',
     minutes: 35,
-    restaurantPrice: 20,
     kidFriendly: true,
     ingredients: [
       {
@@ -2876,7 +2850,6 @@ export default [
     category: 'asian',
     minutes: 50,
     wait: 'a few hours to marinate',
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'chicken',
@@ -2962,7 +2935,6 @@ export default [
     name: 'Spicy Peanut Tofu Bowls',
     category: 'asian',
     minutes: 55,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'tofu',
@@ -3079,7 +3051,6 @@ export default [
     category: 'asian',
     minutes: 50,
     wait: '1 hour to marinate',
-    restaurantPrice: 34,
     ingredients: [
       {
         food: 'chicken',

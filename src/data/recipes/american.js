@@ -5,7 +5,6 @@ export default [
     name: 'Sheet Pan Salmon and Asparagus',
     category: 'american',
     minutes: 25,
-    restaurantPrice: 54,
     ingredients: [
       {
         food: 'salmon',
@@ -82,7 +81,6 @@ export default [
     name: 'Steakhouse Burgers',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 64,
     kidFriendly: true,
     ingredients: [
       {
@@ -167,7 +165,6 @@ export default [
     name: 'Sloppy Joes',
     category: 'american',
     minutes: 55,
-    restaurantPrice: 22,
     kidFriendly: true,
     ingredients: [
       {
@@ -270,7 +267,6 @@ export default [
     category: 'american',
     minutes: 20,
     wait: '6 to 24 hours to marinate',
-    restaurantPrice: 28,
     kidFriendly: true,
     ingredients: [
       {
@@ -350,7 +346,6 @@ export default [
     name: 'Classic Meatloaf',
     category: 'american',
     minutes: 80,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'ground beef',
@@ -453,7 +448,6 @@ export default [
     category: 'american',
     minutes: 40,
     wait: '4 hours to marinate',
-    restaurantPrice: 28,
     kidFriendly: true,
     ingredients: [
       {
@@ -540,7 +534,6 @@ export default [
     name: 'BLT Sandwiches with Avocado',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 28,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -627,7 +620,6 @@ export default [
     name: 'Classic Pot Roast',
     category: 'american',
     minutes: 240,
-    restaurantPrice: 72,
     ingredients: [
       {
         food: 'beef roast',
@@ -732,7 +724,6 @@ export default [
     name: 'Egg Salad Sandwiches',
     category: 'american',
     minutes: 25,
-    restaurantPrice: 16,
     kidFriendly: true,
     goodForLunch: true,
     lightMeal: true,
@@ -840,7 +831,6 @@ export default [
     category: 'american',
     minutes: 45,
     wait: '2 to 4 hours to marinate',
-    restaurantPrice: 42,
     kidFriendly: true,
     ingredients: [
       {
@@ -961,7 +951,6 @@ export default [
     name: 'French Dip Sliders',
     category: 'american',
     minutes: 40,
-    restaurantPrice: 42,
     ingredients: [
       {
         food: 'deli roast beef',
@@ -1052,7 +1041,6 @@ export default [
     name: 'Chicken Schnitzel',
     category: 'american',
     minutes: 35,
-    restaurantPrice: 26,
     kidFriendly: true,
     ingredients: [
       {
@@ -1135,7 +1123,6 @@ export default [
     name: 'Steak with Creamy Peppercorn Sauce',
     category: 'american',
     minutes: 40,
-    restaurantPrice: 42,
     ingredients: [
       {
         food: 'steak',
@@ -1207,7 +1194,6 @@ export default [
     name: 'Apple Spice Pork Chops',
     category: 'american',
     minutes: 35,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'pork chops',
@@ -1295,7 +1281,6 @@ export default [
     name: 'Crispy Popcorn Chicken',
     category: 'american',
     minutes: 50,
-    restaurantPrice: 44,
     kidFriendly: true,
     ingredients: [
       {
@@ -1366,7 +1351,6 @@ export default [
     name: 'Pulled Pork Sandwiches',
     category: 'american',
     minutes: 420,
-    restaurantPrice: 84,
     kidFriendly: true,
     ingredients: [
       {
@@ -1467,7 +1451,6 @@ export default [
     name: 'Philly Cheesesteaks',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'steak',
@@ -1544,7 +1527,6 @@ export default [
     name: 'Oven-Baked Buffalo Wings',
     category: 'american',
     minutes: 90,
-    restaurantPrice: 42,
     ingredients: [
       {
         food: 'chicken wings',
@@ -1654,7 +1636,6 @@ export default [
     name: 'Roast Chicken with Potatoes',
     category: 'american',
     minutes: 125,
-    restaurantPrice: 44,
     ingredients: [
       {
         food: 'whole chicken',
@@ -1744,7 +1725,6 @@ export default [
     name: 'Oven BBQ Ribs',
     category: 'american',
     minutes: 200,
-    restaurantPrice: 66,
     kidFriendly: true,
     ingredients: [
       {
@@ -1868,7 +1848,6 @@ export default [
     name: 'Jambalaya',
     category: 'american',
     minutes: 60,
-    restaurantPrice: 38,
     ingredients: [
       {
         food: 'sausage',
@@ -2026,7 +2005,6 @@ export default [
     name: 'Chili Dogs',
     category: 'american',
     minutes: 210,
-    restaurantPrice: 34,
     kidFriendly: true,
     ingredients: [
       {
@@ -2167,7 +2145,6 @@ export default [
     name: 'Reuben Sandwiches',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 26,
     goodForLunch: true,
     ingredients: [
       {
@@ -2277,7 +2254,6 @@ export default [
     name: 'Creamy Cajun Chicken Pasta',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'chicken',
@@ -2390,7 +2366,6 @@ export default [
     name: 'Baked Chicken Drumsticks',
     category: 'american',
     minutes: 50,
-    restaurantPrice: 18,
     kidFriendly: true,
     ingredients: [
       {
@@ -2461,7 +2436,6 @@ export default [
     name: 'Crispy Tuna Patties',
     category: 'american',
     minutes: 20,
-    restaurantPrice: 13,
     goodForLunch: true,
     ingredients: [
       {
@@ -2550,7 +2524,6 @@ export default [
     name: 'One-Pot Cheeseburger Casserole',
     category: 'american',
     minutes: 35,
-    restaurantPrice: 24,
     kidFriendly: true,
     ingredients: [
       {
@@ -2687,7 +2660,6 @@ export default [
     name: 'One-Pot Chili Pasta',
     category: 'american',
     minutes: 35,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'macaroni',
@@ -2806,7 +2778,6 @@ export default [
     name: 'Honey Garlic Chicken Breast',
     category: 'american',
     minutes: 20,
-    restaurantPrice: 16,
     kidFriendly: true,
     ingredients: [
       {
@@ -2884,7 +2855,6 @@ export default [
     name: 'Juicy Baked Pork Chops',
     category: 'american',
     minutes: 40,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'pork chops',
@@ -2936,7 +2906,6 @@ export default [
     name: 'Baked Salmon with Garlic and Dijon',
     category: 'american',
     minutes: 25,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'salmon',
@@ -3005,7 +2974,6 @@ export default [
     name: 'Garlic Butter Baked Cod',
     category: 'american',
     minutes: 30,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'white fish',

@@ -1,7 +1,8 @@
 /** One step at a time in large type, with timers, ending with an egg in the nest. */
 import { recipeById } from '../../domain/catalog.js';
 import { durationsIn } from '../../domain/durations.js';
-import { logMeal, mealCookedNow, totalSaved } from '../../domain/pantry.js';
+import { logMeal, mealCookedNow } from '../../domain/pantry.js';
+import { totalSaved } from '../../domain/savings.js';
 import { fillDinners } from '../../domain/planner.js';
 import { leftoverDinners } from '../../domain/scaling.js';
 import { nightForLeftovers } from '../../domain/schedule.js';
@@ -125,15 +126,15 @@ function leftoversNote(recipe, meal) {
 
 const finishedView = ({ recipe, sides, meal, saved }) => {
   const dishes = [recipe, ...sides];
-  const restaurantCost = dishes.reduce((sum, dish) => sum + Math.round(dish.restaurantCost), 0);
+  const names = listWords(dishes.map(({ name }) => name));
   return html`
     <div class="full-screen">
       <div class="finished">
         <div class="finished__nest">${nestPicture({ isDropping: true })}</div>
-        <h1>${dollars(saved)} in the nest</h1>
+        <h1>${saved > 0 ? `${dollars(saved)} kept` : 'Another one for the nest'}</h1>
         <p class="muted">
-          ${listWords(dishes.map(({ name }) => name))} would have been about ${dollars(restaurantCost)}
-          out. You have kept ${dollars(totalSaved())} so far, and what you used is off the pantry list.
+          ${names} ${dishes.length > 1 ? 'are' : 'is'} done, and what you used is off the pantry list.
+          ${saved > 0 && `It counts as takeout you skipped. That makes ${dollars(totalSaved())} so far.`}
         </p>
         ${leftoversNote(recipe, meal)}
       </div>

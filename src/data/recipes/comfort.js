@@ -5,7 +5,6 @@ export default [
     name: 'Tuna Pasta Bake',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'pasta',
@@ -94,7 +93,6 @@ export default [
     name: 'Chicken Pot Pie',
     category: 'comfort',
     minutes: 110,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -225,7 +223,6 @@ export default [
     name: 'Beef Stew',
     category: 'comfort',
     minutes: 160,
-    restaurantPrice: 44,
     ingredients: [
       {
         food: 'beef stew meat',
@@ -343,7 +340,6 @@ export default [
     name: 'Beef Chili',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'ground beef',
@@ -460,7 +456,6 @@ export default [
     name: 'Loaded Twice-Baked Potatoes',
     category: 'comfort',
     minutes: 85,
-    restaurantPrice: 18,
     kidFriendly: true,
     ingredients: [
       {
@@ -532,7 +527,6 @@ export default [
     name: 'Three-Cheese Grilled Cheese',
     category: 'comfort',
     minutes: 15,
-    restaurantPrice: 18,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -592,7 +586,6 @@ export default [
     name: 'Ham and Cheese Sliders',
     category: 'comfort',
     minutes: 50,
-    restaurantPrice: 36,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -676,7 +669,6 @@ export default [
     name: 'Sheet Pan Sausage and Veggies',
     category: 'comfort',
     minutes: 35,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'sausage',
@@ -746,7 +738,6 @@ export default [
     category: 'comfort',
     minutes: 110,
     wait: '1 to 2 hours to chill',
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'ground beef',
@@ -890,7 +881,6 @@ export default [
     name: 'Beef Stroganoff',
     category: 'comfort',
     minutes: 30,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'beef sirloin',
@@ -985,7 +975,6 @@ export default [
     name: 'Creamy Potato Soup',
     category: 'comfort',
     minutes: 40,
-    restaurantPrice: 14,
     goodForLunch: true,
     ingredients: [
       {
@@ -1071,7 +1060,6 @@ export default [
     name: 'Tuna Noodle Casserole',
     category: 'comfort',
     minutes: 60,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'egg noodles',
@@ -1179,7 +1167,6 @@ export default [
     name: 'Swedish Meatballs',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 22,
     kidFriendly: true,
     ingredients: [
       {
@@ -1286,7 +1273,6 @@ export default [
     name: 'Chicken Noodle Soup',
     category: 'comfort',
     minutes: 95,
-    restaurantPrice: 32,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -1383,7 +1369,6 @@ export default [
     name: 'White Chicken Chili',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 34,
     ingredients: [
       {
         food: 'rotisserie chicken',
@@ -1494,7 +1479,6 @@ export default [
     name: 'Broccoli Cheddar Soup',
     category: 'comfort',
     minutes: 35,
-    restaurantPrice: 32,
     goodForLunch: true,
     ingredients: [
       {
@@ -1599,7 +1583,6 @@ export default [
     name: 'Lentil Soup',
     category: 'comfort',
     minutes: 55,
-    restaurantPrice: 16,
     goodForLunch: true,
     ingredients: [
       {
@@ -1699,7 +1682,6 @@ export default [
     name: 'Butternut Squash Soup',
     category: 'comfort',
     minutes: 55,
-    restaurantPrice: 20,
     lightMeal: true,
     ingredients: [
       {
@@ -1774,7 +1756,6 @@ export default [
     name: 'Stuffed Cabbage Rolls',
     category: 'comfort',
     minutes: 80,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'cabbage',
@@ -1894,7 +1875,6 @@ export default [
     name: 'American Goulash',
     category: 'comfort',
     minutes: 60,
-    restaurantPrice: 28,
     kidFriendly: true,
     ingredients: [
       {
@@ -2014,7 +1994,6 @@ export default [
     name: 'Creamy Tuscan Chicken',
     category: 'comfort',
     minutes: 30,
-    restaurantPrice: 34,
     ingredients: [
       {
         food: 'chicken',
@@ -2115,7 +2094,6 @@ export default [
     name: 'Beer Battered Fish and Chips',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 42,
     ingredients: [
       {
         food: 'white fish',
@@ -2192,7 +2170,6 @@ export default [
     name: 'Chicken Stew',
     category: 'comfort',
     minutes: 110,
-    restaurantPrice: 36,
     ingredients: [
       {
         food: 'chicken',
@@ -2308,7 +2285,6 @@ export default [
     name: 'Creamy Garlic Chicken',
     category: 'comfort',
     minutes: 30,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'chicken',
@@ -2397,7 +2373,6 @@ export default [
     category: 'comfort',
     minutes: 130,
     wait: 'a night to soak the beans',
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'kidney beans',
@@ -2523,7 +2498,6 @@ export default [
     name: 'One-Pot Ground Beef and Rice',
     category: 'comfort',
     minutes: 45,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'ground beef',
@@ -2636,7 +2610,6 @@ export default [
     name: 'Unstuffed Bell Peppers Skillet',
     category: 'comfort',
     minutes: 40,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'bell peppers',
@@ -2749,7 +2722,6 @@ export default [
     name: 'Honey Mustard Chicken Thighs',
     category: 'comfort',
     minutes: 55,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -2822,7 +2794,6 @@ export default [
     name: 'Hamburger Soup',
     category: 'comfort',
     minutes: 55,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'ground beef',
@@ -2932,7 +2903,6 @@ export default [
     name: 'Vegetable Beef Soup',
     category: 'comfort',
     minutes: 125,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'beef stew meat',
@@ -3067,7 +3037,6 @@ export default [
     name: 'Smoky Potato and Chickpea Stew',
     category: 'comfort',
     minutes: 65,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'chickpeas',
@@ -3165,7 +3134,6 @@ export default [
     name: 'Pork Chops in Creamy Mushroom Sauce',
     category: 'comfort',
     minutes: 35,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'pork chops',

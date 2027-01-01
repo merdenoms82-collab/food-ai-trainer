@@ -5,7 +5,6 @@ export default [
     name: 'Breakfast Burritos',
     category: 'breakfast',
     minutes: 35,
-    restaurantPrice: 26,
     kidFriendly: true,
     ingredients: [
       {
@@ -101,7 +100,6 @@ export default [
     name: 'Crispy Hash Browns with Eggs and Bacon',
     category: 'breakfast',
     minutes: 25,
-    restaurantPrice: 20,
     kidFriendly: true,
     ingredients: [
       {
@@ -178,7 +176,6 @@ export default [
     name: 'Buttermilk Pancakes with Bacon',
     category: 'breakfast',
     minutes: 25,
-    restaurantPrice: 32,
     kidFriendly: true,
     ingredients: [
       {
@@ -272,7 +269,6 @@ export default [
     category: 'breakfast',
     minutes: 10,
     wait: '8 hours in the fridge',
-    restaurantPrice: 12,
     kidFriendly: true,
     ingredients: [
       {
@@ -332,7 +328,6 @@ export default [
     name: 'Avocado Toast with Egg',
     category: 'breakfast',
     minutes: 10,
-    restaurantPrice: 11,
     ingredients: [
       {
         food: 'bread',
@@ -383,7 +378,6 @@ export default [
     name: 'Blueberry Almond Smoothie',
     category: 'breakfast',
     minutes: 5,
-    restaurantPrice: 12,
     kidFriendly: true,
     ingredients: [
       {
@@ -447,7 +441,6 @@ export default [
     name: 'Breakfast Egg Muffins',
     category: 'breakfast',
     minutes: 50,
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -534,7 +527,6 @@ export default [
     name: 'French Toast',
     category: 'breakfast',
     minutes: 20,
-    restaurantPrice: 14,
     kidFriendly: true,
     ingredients: [
       {
@@ -610,7 +602,6 @@ export default [
     name: 'Mushroom and Cheese Omelette',
     category: 'breakfast',
     minutes: 15,
-    restaurantPrice: 12,
     ingredients: [
       {
         food: 'eggs',
@@ -688,7 +679,6 @@ export default [
     category: 'breakfast',
     minutes: 35,
     wait: '45 minutes to cool',
-    restaurantPrice: 26,
     kidFriendly: true,
     ingredients: [
       {
@@ -768,7 +758,6 @@ export default [
     name: 'Soft Scrambled Eggs',
     category: 'breakfast',
     minutes: 10,
-    restaurantPrice: 8,
     kidFriendly: true,
     ingredients: [
       {
@@ -826,7 +815,6 @@ export default [
     name: 'Shakshuka',
     category: 'breakfast',
     minutes: 35,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'eggs',
@@ -939,7 +927,6 @@ export default [
     name: 'Biscuits and Sausage Gravy',
     category: 'breakfast',
     minutes: 45,
-    restaurantPrice: 34,
     ingredients: [
       {
         food: 'sausage',
@@ -1025,7 +1012,6 @@ export default [
     name: 'Eggs Benedict',
     category: 'breakfast',
     minutes: 25,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'eggs',
@@ -1034,7 +1020,7 @@ export default [
         measure: '4',
       },
       {
-        food: 'egg yolks',
+        food: 'eggs',
         amount: 2,
         label: 'Egg Yolks, for the Hollandaise',
         measure: '2',
@@ -1128,7 +1114,6 @@ export default [
     name: 'Homemade Waffles with Berries',
     category: 'breakfast',
     minutes: 25,
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -1226,7 +1211,6 @@ export default [
     name: 'Blueberry Muffins',
     category: 'breakfast',
     minutes: 50,
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -1314,7 +1298,6 @@ export default [
     name: 'Sheet Pan Sausage Breakfast Hash',
     category: 'breakfast',
     minutes: 60,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'potatoes',
@@ -1419,7 +1402,6 @@ export default [
     name: 'Honey Banana Bread',
     category: 'breakfast',
     minutes: 85,
-    restaurantPrice: 24,
     kidFriendly: true,
     ingredients: [
       {
@@ -1501,7 +1483,6 @@ export default [
     name: 'Blueberry Baked Oatmeal',
     category: 'breakfast',
     minutes: 65,
-    restaurantPrice: 24,
     kidFriendly: true,
     ingredients: [
       {
@@ -1600,7 +1581,6 @@ export default [
     name: 'Spinach Quiche',
     category: 'breakfast',
     minutes: 90,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'pie crust',
@@ -1692,7 +1672,6 @@ export default [
     name: 'Chorizo Breakfast Hash',
     category: 'breakfast',
     minutes: 45,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'chorizo',
@@ -1792,7 +1771,6 @@ export default [
     category: 'breakfast',
     minutes: 60,
     wait: 'a night in the fridge',
-    restaurantPrice: 36,
     ingredients: [
       {
         food: 'bread flour',
@@ -1871,7 +1849,6 @@ export default [
     category: 'breakfast',
     minutes: 30,
     wait: '1 hour to rest',
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -1943,7 +1920,6 @@ export default [
     name: 'Quiche Lorraine',
     category: 'breakfast',
     minutes: 100,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'pie crust',
@@ -2029,7 +2005,6 @@ export default [
     name: 'Easy Vegetable Frittata',
     category: 'breakfast',
     minutes: 30,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'eggs',
@@ -2114,7 +2089,6 @@ export default [
     name: 'Banana Pancakes',
     category: 'breakfast',
     minutes: 25,
-    restaurantPrice: 10,
     kidFriendly: true,
     ingredients: [
       {
@@ -2197,7 +2171,6 @@ export default [
     name: 'Peanut Butter Banana Smoothie',
     category: 'breakfast',
     minutes: 5,
-    restaurantPrice: 7,
     kidFriendly: true,
     ingredients: [
       {

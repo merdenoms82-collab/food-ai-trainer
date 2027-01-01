@@ -35,7 +35,6 @@
  * @property {string} category
  * @property {number} minutes Start to finish
  * @property {string} [wait] Time on top of that, such as "4 hours to marinate"
- * @property {number} restaurantPrice Estimated price of the whole dish eating out
  * @property {boolean} [kidFriendly]
  * @property {boolean} [goodForLunch] A dinner that is quick enough for lunch
  * @property {boolean} [lightMeal] Too small to be planned as a dinner
@@ -54,14 +53,27 @@
  *   batch: number,
  *   servingsMade: number,
  *   servingsEaten: number,
- *   restaurantCost: number,
  *   homeCost: number,
  *   allergens: Set<Allergen>,
  *   possibleAllergens: Set<Allergen>,
  *   original: { ingredients: Ingredient[], steps: string[], homeCost: number },
+ *   record: RecipeRecord,
+ *   changes: string,
  *   family?: boolean,
  *   deleted?: boolean,
  * }} Recipe
+ */
+
+/**
+ * A change that makes a recipe suit a household without a food.
+ *
+ * @typedef {object} RecipeChange
+ * @property {Allergen} without
+ * @property {string} note What is different, such as "without the parmesan"
+ * @property {string} [name] A name that still fits
+ * @property {string[]} [drop] Labels of ingredients to leave off
+ * @property {Record<string, { food: string, label: string }>} [swap] By label
+ * @property {[from: string, to: string][]} [steps] Text to replace in the steps
  */
 
 /** @typedef {'breakfast'|'lunch'|'dinner'} Meal */
@@ -92,6 +104,9 @@
  * @property {Record<string, string[]>} sides
  * @property {CookedMeal[]} cooked
  * @property {{ date: string, recipeId: string, dismissed?: boolean } | null} lastDinner
+ * @property {{ date: string, recipeId: string }[]} missedDinners Planned for days the app was not opened
+ * @property {Record<string, boolean>} staples Staples that are at home
+ * @property {{ nights: number, price: number }} takeout Nights a week, and dollars a person
  * @property {number} budget
  * @property {{ name: string, amount: number }} goal
  * @property {'best'|'use'|'none'|'save'} pickMode

@@ -110,11 +110,15 @@ export function readAlsoAvoid({ alsoAvoid }) {
     .map((entry) => entry.replace(/-/g, ' ').replace(avoidFillers, ' ').replace(/\s+/g, ' ').trim())
     .filter(Boolean)
     .map((typed) => {
-      const excludes = avoidWords
-        .filter(({ pattern }) => pattern.test(typed))
-        .flatMap((entry) => entry.excludes);
+      const matches = avoidWords.filter(({ pattern }) => pattern.test(typed));
+      const excludes = matches.flatMap((entry) => entry.excludes);
+      const alsoNamed = matches.find(({ word }) => word)?.word;
       return excludes.length
-        ? { typed, excludes: [...new Set(excludes)] }
+        ? {
+            typed,
+            excludes: [...new Set(excludes)],
+            ...(alsoNamed ? wordPattern(alsoNamed) : {}),
+          }
         : { typed, excludes, ...wordPattern(typed) };
     });
 }
