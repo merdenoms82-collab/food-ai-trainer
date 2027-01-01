@@ -18,8 +18,15 @@ export default defineConfig(({ command, mode }) => {
   return {
     // Relative, so the site works at any address.
     base: './',
-    // The recipes are most of the code, and every page needs them.
-    build: { modulePreload: { polyfill: false }, chunkSizeWarningLimit: 700 },
+    build: {
+      modulePreload: { polyfill: false },
+      // The recipes are most of the code and every page needs them. In a file of their own they
+      // stay in the browser's cache when only the app changes.
+      chunkSizeWarningLimit: 1000,
+      rolldownOptions: {
+        output: { codeSplitting: { groups: [{ name: 'recipes', test: /src\/data\/recipes\// }] } },
+      },
+    },
     plugins: [!isPublic && hideFromSearch(), serviceWorker({ source: 'src/service-worker.js' })],
     test: { include: ['tests/unit/**/*.test.js'] },
   };

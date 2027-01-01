@@ -61,6 +61,7 @@ const CATEGORIES = {
     ['breakfast', 'Breakfast for dinner'],
     ['side', 'Sides'],
     ['sauce', 'Sauces'],
+    ['dessert', 'Desserts'],
   ],
 };
 

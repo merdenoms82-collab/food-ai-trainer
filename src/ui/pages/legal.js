@@ -79,7 +79,7 @@ const terms = html`
     </li>
     <li>
       <b>Recipes and ratings.</b> Recipes are written in our own words, based on published recipes
-      that we link to. Ratings belong to the original recipe on that site, on the date shown. We are
+      that we name. Ratings belong to the original recipe on that site, on the date shown. We are
       not affiliated with or endorsed by those sites.
     </li>
     <li>
@@ -115,7 +115,7 @@ const credits = html`
 
   <h2>Recipes</h2>
   <p>
-    Each recipe names and links the published one it is based on. DarsNest is not affiliated with or
+    Each recipe names the published one it is based on, with a link if it is online. DarsNest is not affiliated with or
     endorsed by the sites we link to.
   </p>
   <p>

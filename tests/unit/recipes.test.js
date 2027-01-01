@@ -32,6 +32,19 @@ describe('the recipe collection', () => {
     },
   );
 
+  it('counts every allergen in a jar of dry mix', () => {
+    const withJar = recipes.filter(({ jar }) => jar);
+    expect(withJar.length).toBeGreaterThan(0);
+    for (const { jar, allergens, ingredients } of withJar) {
+      const inJar = findAllergens(
+        { name: jar.name, ingredients: [], steps: [...jar.amounts, ...jar.steps] },
+        foods,
+      );
+      expect([...inJar].filter((allergen) => !allergens.has(allergen))).toEqual([]);
+      expect(ingredients.some(({ measure }) => measure.includes('in the mix'))).toBe(true);
+    }
+  });
+
   it('gives a safe temperature for poultry', () => {
     const roast = recipes.find(({ id }) => id === 'r_baked_drumsticks');
     expect(JSON.stringify(temperaturesFor(roast))).toContain('165');

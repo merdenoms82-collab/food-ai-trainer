@@ -42,7 +42,9 @@
  * @property {string[]} steps
  * @property {{ item: string, target: string }[]} [temperatures]
  * @property {object} [prep] What can be done ahead on prep day
- * @property {{ site?: string, url?: string, rating?: number, votes?: number, servings: number }} source
+ * @property {{ name: string, makes: string, keeps: string, amounts: string[], steps: string[] }} [jar]
+ *   A dry mix made once and used over many batches. Its amounts never scale.
+ * @property {{ site?: string, url?: string, rating?: number, votes?: number, checked?: string, adapted?: string, servings: number }} source
  * @property {{ credit: string, page: string, license?: string, licenseUrl?: string, brightened?: boolean }} [photo]
  */
 

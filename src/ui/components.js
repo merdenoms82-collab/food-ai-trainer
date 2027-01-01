@@ -153,6 +153,17 @@ export function reasonFor(recipe, usage) {
   return reasons.join(' ');
 }
 
+/** The dry mix behind a recipe. It is made once, so its amounts stay as written. */
+export const mixJar = ({ name, makes, keeps, amounts, steps }) => html`
+  <section class="note stack stack--tight">
+    <h3 class="section-title">First, a jar of ${name.toLowerCase()}</h3>
+    <p class="small"><b>Makes:</b> ${makes}. Skip this if you have some left.</p>
+    <ul class="jar-list">${amounts.map((amount) => html`<li>${amount}</li>`)}</ul>
+    <ol class="jar-list">${steps.map((step) => html`<li>${step}</li>`)}</ol>
+    <p class="small"><b>Keep it:</b> ${keeps}.</p>
+  </section>
+`;
+
 export const costSummary = (recipe) => html`
   <p class="cost">
     <b>${dollarsAndCents(recipe.homeCost / recipe.servingsEaten)}</b> a person,

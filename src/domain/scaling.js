@@ -188,11 +188,19 @@ export function scaleStep(step, factor) {
     );
 }
 
-/** The smallest batch that feeds everyone. Quarter batches only suit very large recipes. */
-export const defaultBatch = ({ source }, people) =>
-  BATCH_SIZES.filter((size) => size >= 0.5 || source.servings >= 12).find(
-    (size) => source.servings * size >= people - 0.01,
-  ) || BATCH_SIZES.at(-1);
+/**
+ * The smallest batch that feeds everyone. Quarter batches only suit very large recipes, and a
+ * cake or a whole jar of mix is not split.
+ */
+export function defaultBatch({ source, category, jar }, people) {
+  let smallest = source.servings >= 12 ? 0.25 : 0.5;
+  if (jar || category === 'dessert') smallest = 1;
+  return (
+    BATCH_SIZES.filter((size) => size >= smallest).find(
+      (size) => source.servings * size >= people - 0.01,
+    ) || BATCH_SIZES.at(-1)
+  );
+}
 
 /** Sizes every recipe for the household: amounts, steps and cost. */
 export function scaleRecipes(people, batches) {

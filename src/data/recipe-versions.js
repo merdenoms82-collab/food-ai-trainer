@@ -176,4 +176,138 @@ export const recipeChanges = {
       note: 'without the sour cream',
     },
   ],
+  r_carrot_cake_mix_jar: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [['Fold in the carrots and the walnuts.', 'Fold in the carrots.']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_apple_oatmeal_mix_jar: [
+    {
+      without: 'nuts',
+      drop: ['Chopped Walnuts, optional'],
+      steps: [[' Top with the walnuts.', '']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_one_pan_spaghetti: [
+    {
+      without: 'milk',
+      drop: ['Grated Parmesan'],
+      steps: [['Top with the parmesan.', '']],
+      note: 'without the parmesan',
+    },
+  ],
+  r_chicken_korma: [
+    {
+      without: 'nuts',
+      drop: ['Almond Butter, optional'],
+      steps: [['coconut milk, almond butter and sugar', 'coconut milk and sugar']],
+      note: 'without the almond butter',
+    },
+  ],
+  r_bratwurst_bean_soup: [
+    {
+      without: 'milk',
+      drop: ['Parmesan, to Serve'],
+      steps: [
+        [
+          'Taste, add salt and pepper, and top with the parmesan.',
+          'Taste and add salt and pepper.',
+        ],
+      ],
+      note: 'without the parmesan',
+    },
+  ],
+  r_bulgur_veggie_chili: [
+    {
+      without: 'milk',
+      drop: ['Grated Cheddar, for Topping'],
+      steps: [['Taste for salt and top each bowl with the cheddar.', 'Taste for salt.']],
+      note: 'without the cheddar',
+    },
+  ],
+  r_french_toast_casserole: [
+    {
+      without: 'nuts',
+      drop: ['Sliced Almonds'],
+      steps: [['Scatter the almonds over the top and cover with foil.', 'Cover with foil.']],
+      note: 'without the almonds',
+    },
+  ],
+  r_zucchini_loaf: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [['are left, then fold in the walnuts.', 'are left.']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_tofu_scramble: [
+    {
+      without: 'milk',
+      drop: ['Cheddar, optional'],
+      steps: [['Take it off the heat and top with the cheddar.', 'Take it off the heat.']],
+      note: 'without the cheddar',
+    },
+  ],
+  r_pumpkin_breakfast_cookies: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [['Fold in the raisins and walnuts.', 'Fold in the raisins.']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_avocado_chicken_salad: [
+    {
+      without: 'eggs',
+      drop: ['Eggs, optional'],
+      steps: [
+        [
+          'Meanwhile lower the eggs into another pan of boiling water and cook 10 minutes. Cool them in cold water, peel and quarter.',
+          '',
+        ],
+        [' Top with the eggs.', ''],
+      ],
+      note: 'without the eggs',
+    },
+  ],
+  r_sweet_potato_casserole: [
+    {
+      without: 'nuts',
+      drop: ['Pecans or Walnuts, optional'],
+      name: 'Sweet Potato Casserole with Crumb Topping',
+      steps: [['crumbs, then mix in the nuts.', 'crumbs.']],
+      note: 'without the nuts',
+    },
+  ],
+  r_zucchini_fritters: [
+    {
+      without: 'milk',
+      drop: ['Sour Cream, to Serve'],
+      steps: [[' Serve with the sour cream.', '']],
+      note: 'without the sour cream',
+    },
+  ],
+  r_carrot_raisin_couscous: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [['couscous, oil, walnuts, cinnamon', 'couscous, oil, cinnamon']],
+      note: 'without the walnuts',
+    },
+  ],
+  r_cinnamon_baked_apples: [
+    {
+      without: 'nuts',
+      drop: ['Walnuts, optional'],
+      steps: [
+        ['Pack in the filling, scatter on the walnuts and top', 'Pack in the filling and top'],
+      ],
+      note: 'without the walnuts',
+    },
+  ],
 };

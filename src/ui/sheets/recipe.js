@@ -35,6 +35,7 @@ import {
   costSummary,
   favoriteButton,
   labelNote,
+  mixJar,
   plate,
   ratingWithSource,
   reasonFor,
@@ -202,13 +203,24 @@ function methodNotes(recipe) {
 }
 
 function ratingLine({ source }) {
-  if (!source.rating) return html`<p class="muted small">This recipe has not been rated.</p>`;
+  if (!source.rating) {
+    const site = source.url
+      ? html`<a href="${source.url}" target="_blank" rel="noopener">${source.site}</a>`
+      : `a ${source.site} cookbook`;
+    return html`
+      <p>
+        Based on a recipe from ${site}<span class="muted">. The original has no star rating that we
+        know of.</span>
+      </p>
+      ${source.adapted && html`<p><b>What we changed:</b> ${source.adapted}</p>`}
+    `;
+  }
   return html`
     <p>
       ${stars({ source })} from ${source.votes.toLocaleString('en-US')} ratings on
       <a href="${source.url}" target="_blank" rel="noopener">${source.site}</a><span class="muted">.
       The original serves ${source.servings}. The rating is for their recipe, not this version, as of
-      ${RATINGS_CHECKED}.</span>
+      ${source.checked ?? RATINGS_CHECKED}.</span>
     </p>
   `;
 }
@@ -278,6 +290,7 @@ function recipeSheet() {
       <ul class="list">${recipe.ingredients.map((ingredient, i) => ingredientRow(recipe, ingredient, i, usage))}</ul>
       ${labelNote(recipe)}
     </section>
+    ${recipe.jar && mixJar(recipe.jar)}
     <section class="stack stack--tight">
       <h3 class="section-title">Method</h3>
       ${methodNotes(recipe)}
