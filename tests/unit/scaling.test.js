@@ -14,6 +14,16 @@ describe('scaling', () => {
     );
   });
 
+  it('leaves the size of one piece alone', () => {
+    expect(scaleStep('Shape into about 32 balls, about 2 tbsp each.', 2)).toBe(
+      'Shape into about 64 balls, about 2 tbsp each.',
+    );
+    expect(scaleStep('Heat 1 tsp oil for each egg.', 2)).toBe('Heat 1 tsp oil for each egg.');
+    expect(scaleStep('Spread about 6 tbsp sauce over the dough.', 2)).toBe(
+      'Spread about 6 tbsp sauce over the dough.',
+    );
+  });
+
   it('feeds the household', () => {
     for (const people of [1, 2, 6]) {
       scaleRecipes(people, {});
