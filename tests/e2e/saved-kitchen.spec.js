@@ -119,3 +119,29 @@ test('opens without a connection', async ({ page, context }) => {
   await expect(page.locator('#view h1')).toBeVisible();
   await context.setOffline(false);
 });
+
+test('leaves out allergies typed before, and says which words it cannot check', async ({
+  page,
+}) => {
+  const home = { n: 4, diet: 'any', avoid: [], also: 'dairy, sulfites' };
+  await openKitchen(page, {
+    ...savedKitchen,
+    home,
+    plan: { '2026-12-31': 'r_chicken_alfredo' },
+    pin: { '2026-12-31': 'r_chicken_alfredo' },
+  });
+  await expect(page.locator('#view')).toContainText('Has dairy');
+  expect((await readKitchen(page)).home).toEqual(home);
+
+  await page.locator('[data-click="open-household"]').click();
+  await expect(page.locator('#typed-words')).toContainText('Also leaving out: dairy');
+  await expect(page.locator('#typed-words')).toContainText('Not left out: sulfites');
+
+  await page.locator('#also-avoid').fill('shellfish');
+  await expect(page.locator('#typed-words')).toContainText('Also leaving out: shellfish');
+  await expect(page.locator('#typed-words')).not.toContainText('Not left out');
+
+  await page.locator('#also-avoid').fill('nightshades');
+  await page.getByRole('button', { name: 'Save', exact: true }).click();
+  await expect(page.locator('#toast')).toContainText('cannot check for nightshades');
+});
