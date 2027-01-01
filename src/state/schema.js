@@ -5,10 +5,16 @@
  * Kitchens saved by every earlier version use this format, and so do backup files. New fields
  * can be added, but existing ones must keep their meaning.
  */
+import { DEFAULT_TAKEOUT } from '../config.js';
+
 const MEAL_CODES = { breakfast: 'b', lunch: 'l', dinner: 'd', extra: 'x' };
 const MEALS = { b: 'breakfast', l: 'lunch', x: 'extra' };
 
 export const mealCode = (meal) => MEAL_CODES[meal];
+
+/** Foods that went by another name in earlier versions. */
+const RENAMED = { 'egg yolks': 'eggs' };
+const currentName = (food) => RENAMED[food] ?? food;
 
 const flag = (key, value) => (value ? { [key]: 1 } : {});
 const mapValues = (record, convert) =>
@@ -17,11 +23,12 @@ const toFlags = (record) => mapValues(record, () => 1);
 const fromFlags = (record) => mapValues(record, Boolean);
 
 const storeUsed = (items) => items.map(({ food, quantity, useBy }) => [food, quantity, useBy]);
-const loadUsed = (items) => items.map(([food, quantity, useBy]) => ({ food, quantity, useBy }));
+const loadUsed = (items) =>
+  items.map(([food, quantity, useBy]) => ({ food: currentName(food), quantity, useBy }));
 
 /** @param {import('../types.js').Kitchen} kitchen */
 export function toStored(kitchen) {
-  const { household, goal, lastDinner, meals, prep } = kitchen;
+  const { household, goal, lastDinner, meals, prep, takeout, staples, missedDinners } = kitchen;
   return {
     pantry: kitchen.pantry.map(({ food, quantity, useBy }) => ({ k: food, q: quantity, x: useBy })),
     other: kitchen.otherItems.map((name) => ({ n: name })),
@@ -52,6 +59,13 @@ export function toStored(kitchen) {
       id: lastDinner.recipeId,
       ...flag('off', lastDinner.dismissed),
     },
+    ...(missedDinners.length
+      ? { missed: missedDinners.map(({ date, recipeId }) => ({ d: date, id: recipeId })) }
+      : {}),
+    ...(Object.keys(staples).length ? { have: toFlags(staples) } : {}),
+    ...(takeout.nights === DEFAULT_TAKEOUT.nights && takeout.price === DEFAULT_TAKEOUT.price
+      ? {}
+      : { out: { n: takeout.nights, p: takeout.price } }),
     fav: toFlags(kitchen.favorites),
     notes: kitchen.notes,
     freq: kitchen.timesAdded,
@@ -118,7 +132,11 @@ export function fromStored(stored) {
     household: home
       ? { size: home.n, diet: home.diet, avoid: home.avoid, alsoAvoid: home.also ?? '' }
       : null,
-    pantry: stored.pantry.map(({ k, q, x }) => ({ food: k, quantity: q, useBy: x ?? null })),
+    pantry: stored.pantry.map(({ k, q, x }) => ({
+      food: currentName(k),
+      quantity: q,
+      useBy: x ?? null,
+    })),
     otherItems: (stored.other ?? []).map(({ n }) => n),
     meals: {
       breakfast: { ...more?.b },
@@ -152,6 +170,9 @@ export function fromStored(stored) {
     lastDinner: last
       ? { date: last.d, recipeId: last.id, ...(last.off ? { dismissed: true } : {}) }
       : null,
+    missedDinners: (stored.missed ?? []).map(({ d, id }) => ({ date: d, recipeId: id })),
+    staples: fromFlags(stored.have),
+    takeout: stored.out ? { nights: stored.out.n, price: stored.out.p } : { ...DEFAULT_TAKEOUT },
     favorites: fromFlags(stored.fav),
     notes: stored.notes ?? {},
     timesAdded: stored.freq ?? {},
@@ -164,7 +185,7 @@ export function fromStored(stored) {
       servings: recipe.sv,
       minutes: recipe.t,
       ingredients: recipe.i.map(([food, amount, label, measure]) => ({
-        food,
+        food: currentName(food),
         amount,
         label,
         measure,

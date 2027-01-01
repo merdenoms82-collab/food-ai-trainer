@@ -108,3 +108,51 @@ test('Maya answers from the pantry', async ({ page }) => {
   await page.locator('#messages [data-click="open-recipe"]').last().click();
   await expect(page.locator('#sheet h2').first()).toBeVisible();
 });
+
+test('asks for missing staples once', async ({ page }) => {
+  await openSample(page);
+  await goTo(page, 'shop');
+  const panel = page.locator('section', { hasText: 'Do you have these?' });
+  const before = await panel.locator('li').count();
+  expect(before).toBeGreaterThan(2);
+  await panel.getByRole('button', { name: /^Add / }).first().click();
+  expect((await readKitchen(page)).extra.some(({ k }) => k)).toBe(true);
+  await panel
+    .getByRole('button', { name: /^I have (?!all)/ })
+    .first()
+    .click();
+  await expect(panel.locator('li')).toHaveCount(before - 2);
+  await panel.getByRole('button', { name: 'I have all of these' }).click();
+  await expect(panel).toBeHidden();
+  await page.reload();
+  await expect(panel).toBeHidden();
+});
+
+test('catches up after days away', async ({ page }) => {
+  await openKitchen(page, {
+    ...savedKitchen,
+    plan: { '2026-12-26': 'r_chili', '2026-12-28': 'r_penne_arrabbiata' },
+    last: null,
+    pantry: [
+      { k: 'milk', q: 1, x: '2026-12-29' },
+      { k: 'rice', q: 2, x: null },
+    ],
+  });
+  await page.getByRole('button', { name: 'None of these' }).click();
+  await page.getByRole('button', { name: 'Used up or thrown out' }).click();
+  await expect(page.locator('#view')).not.toContainText(/Did you make these|Past its date/);
+  expect((await readKitchen(page)).pantry.map(({ k }) => k)).not.toContain('milk');
+  await page.reload();
+  await expect(page.locator('#view')).not.toContainText('Did you make these');
+});
+
+test('counts takeout the way the household says', async ({ page }) => {
+  await openSample(page);
+  await goTo(page, 'nest');
+  await page.getByRole('button', { name: 'Change this' }).click();
+  await page.getByLabel('Nights a week').selectOption('3');
+  await page.getByLabel('Usual cost for one person').fill('14');
+  await page.getByRole('button', { name: 'Save' }).click();
+  await expect(page.locator('#view')).toContainText('3 dinners a week');
+  expect((await readKitchen(page)).out).toEqual({ n: 3, p: 14 });
+});

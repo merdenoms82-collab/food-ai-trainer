@@ -27,6 +27,7 @@ import {
   upcomingMeals,
 } from '../../domain/schedule.js';
 import { planShopping } from '../../domain/shopping.js';
+import { staplesToCheck } from '../../domain/staples.js';
 import { durationLabel } from '../../domain/scaling.js';
 import {
   mealDayLabel,
@@ -43,6 +44,7 @@ import { markUndo, snapshot, store } from '../../state/store.js';
 import {
   conflictFlag,
   conflictNote,
+  coveredLabel,
   emptyPlate,
   foodsToBuy,
   mealRow,
@@ -69,16 +71,10 @@ export const budgetSlider = ({ id, name, label }) => html`
     ${label ? html`aria-label="${label}"` : ''}>
 `;
 
-/** What the plan costs, next to eating out. */
+/** What the plan costs. */
 function planSummary(shopping) {
   const meals = upcomingMeals();
-  const leftovers = weekAhead().map((date) =>
-    cookedEntry(date, 'dinner') ? undefined : leftoverRecipe(plannedId(date, 'dinner')),
-  );
-  const restaurantCost = [...meals.map(({ recipe }) => recipe), ...leftovers].reduce(
-    (sum, recipe) => sum + (recipe?.restaurantCost ?? 0),
-    0,
-  );
+  const staples = staplesToCheck(meals.map(({ recipe }) => recipe));
   const cost = aboutDollars(shopping.cost);
 
   let summary;
@@ -93,7 +89,11 @@ function planSummary(shopping) {
   return html`
     <p>
       ${summary}
-      ${restaurantCost > 0 && `We estimate eating out would cost ${aboutDollars(restaurantCost)}.`}
+      ${
+        staples.length > 0 &&
+        html`That leaves out ${countOf(staples.length, 'staple')} to check, such as
+          ${staples[0].name.toLowerCase()}. <a class="link link--inline" href="#shop">See the list</a>.`
+      }
       ${
         shopping.rescued >= NOTABLE_RESCUE &&
         html`This plan also saves <b class="positive">${aboutDollars(shopping.rescued)}</b> of food
@@ -139,9 +139,9 @@ const openNight = (date) => html`
   </article>
 `;
 
-function dinnerShopping(usage) {
+function dinnerShopping(recipe, usage) {
   const { missing } = usage;
-  if (!missing.length) return html`<span class="positive">Nothing to buy</span>`;
+  if (!missing.length) return coveredLabel(recipe);
   const first = listWords(foodsToBuy(usage).slice(0, 2));
   return `Buy ${missing.length}: ${first}${missing.length > 2 ? ' and more' : ''}`;
 }
@@ -152,7 +152,7 @@ function cookedOrPlannedNight(date, recipe, shopping) {
     !cooked?.leftovers && leftoverDinners(recipe) > 0 && nightForLeftovers(date, recipe.id);
   const details = cooked
     ? html`<span class="positive">${cooked.leftovers ? 'Leftovers eaten' : 'Cooked'}</span>`
-    : html`${dinnerShopping(shopping.usageFor(date, 'dinner'))}${isHandPicked(date) && ', your pick'}, ${durationLabel(recipe)}`;
+    : html`${dinnerShopping(recipe, shopping.usageFor(date, 'dinner'))}${isHandPicked(date) && ', your pick'}, ${durationLabel(recipe)}`;
   return html`
     <article class="dinner">
       ${plate(recipe)}

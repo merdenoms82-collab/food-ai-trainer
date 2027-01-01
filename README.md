@@ -51,7 +51,9 @@ Food prices are in `src/data/foods.js`, as the price of one pack. They were last
 - The USDA weekly retail report for specialty crops, December 18, 2026: most fruit and vegetables
 - Walmart shelf prices, late 2026: seafood, herbs, cheese, cans and jars. These are on the low side, so the catalog sits a little above them.
 
-Foods without a good source keep an earlier estimate. A recipe's "food used" is the share of each pack that goes in the dish, oil and spices included. The shopping list counts full packs and leaves staples out.
+Foods without a good source keep an earlier estimate. What a recipe costs is the share of each pack that goes in the dish, oil and spices included. The shopping list counts full packs. Staples the week needs are listed apart, and are only in the total once someone adds them.
+
+The nest counts only the dinners that stood in for takeout: one a week at $10 a person, until the household changes either on the Nest page. Both defaults are estimates, in `DEFAULT_TAKEOUT`.
 
 ## Adding a recipe
 
@@ -59,6 +61,8 @@ Foods without a good source keep an earlier estimate. A recipe's "food used" is 
 2. Write the steps in your own words and link the recipe they are based on in `source`.
 3. Add an 800 × 640 photo as `public/images/recipes/<id without r_, with dashes>.jpg`, with its credit and page in `photo`.
 4. Run `npm test`, which checks that every recipe is complete.
+
+If a topping or an easy swap is all that keeps a recipe from a vegan or dairy-free household, list it in `src/data/recipe-versions.js`.
 
 ## Publishing
 

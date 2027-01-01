@@ -5,7 +5,6 @@ export default [
     name: 'Chicken Caesar Salad',
     category: 'lunch',
     minutes: 50,
-    restaurantPrice: 36,
     ingredients: [
       {
         food: 'chicken',
@@ -131,7 +130,6 @@ export default [
     name: 'Roasted Tomato Basil Soup',
     category: 'lunch',
     minutes: 100,
-    restaurantPrice: 22,
     kidFriendly: true,
     lightMeal: true,
     ingredients: [
@@ -219,7 +217,6 @@ export default [
     name: 'Thai Quinoa Salad',
     category: 'lunch',
     minutes: 35,
-    restaurantPrice: 20,
     lightMeal: true,
     ingredients: [
       {
@@ -320,7 +317,6 @@ export default [
     name: 'Tuna Salad Sandwiches',
     category: 'lunch',
     minutes: 15,
-    restaurantPrice: 13,
     kidFriendly: true,
     lightMeal: true,
     ingredients: [
@@ -407,7 +403,6 @@ export default [
     name: 'Chickpea and Avocado Wraps',
     category: 'lunch',
     minutes: 25,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'flour tortillas',
@@ -516,7 +511,6 @@ export default [
     name: 'Greek Salad',
     category: 'lunch',
     minutes: 25,
-    restaurantPrice: 22,
     lightMeal: true,
     ingredients: [
       {
@@ -607,7 +601,6 @@ export default [
     name: 'Caprese Salad',
     category: 'lunch',
     minutes: 10,
-    restaurantPrice: 14,
     lightMeal: true,
     ingredients: [
       {
@@ -665,7 +658,6 @@ export default [
     name: 'Southwest Steak Bowls',
     category: 'lunch',
     minutes: 50,
-    restaurantPrice: 38,
     ingredients: [
       {
         food: 'steak',
@@ -778,7 +770,6 @@ export default [
     name: 'Minestrone',
     category: 'lunch',
     minutes: 55,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'diced tomatoes',
@@ -893,7 +884,6 @@ export default [
     name: 'Mediterranean Pasta Salad',
     category: 'lunch',
     minutes: 30,
-    restaurantPrice: 28,
     kidFriendly: true,
     lightMeal: true,
     ingredients: [
@@ -1004,7 +994,6 @@ export default [
     name: 'Chicken and Rice Soup',
     category: 'lunch',
     minutes: 50,
-    restaurantPrice: 32,
     kidFriendly: true,
     ingredients: [
       {
@@ -1093,7 +1082,6 @@ export default [
     name: 'Cobb Salad',
     category: 'lunch',
     minutes: 40,
-    restaurantPrice: 48,
     ingredients: [
       {
         food: 'romaine',
@@ -1213,7 +1201,6 @@ export default [
     name: 'Chicken Salad with Grapes',
     category: 'lunch',
     minutes: 30,
-    restaurantPrice: 36,
     kidFriendly: true,
     ingredients: [
       {
@@ -1312,7 +1299,6 @@ export default [
     category: 'lunch',
     minutes: 45,
     wait: '4 hours to soak',
-    restaurantPrice: 19,
     ingredients: [
       {
         food: 'chickpeas',
@@ -1397,7 +1383,6 @@ export default [
     name: 'Quinoa Chickpea Salad',
     category: 'lunch',
     minutes: 40,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'quinoa',
@@ -1488,7 +1473,6 @@ export default [
     name: 'Niçoise Salad',
     category: 'lunch',
     minutes: 40,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'potatoes',
@@ -1606,7 +1590,6 @@ export default [
     category: 'lunch',
     minutes: 45,
     wait: '2 to 24 hours to marinate',
-    restaurantPrice: 42,
     ingredients: [
       {
         food: 'chicken',
@@ -1716,7 +1699,6 @@ export default [
     name: 'Cuban Sandwiches',
     category: 'lunch',
     minutes: 20,
-    restaurantPrice: 22,
     kidFriendly: true,
     ingredients: [
       {
@@ -1798,7 +1780,6 @@ export default [
     name: 'Strawberry Spinach Salad',
     category: 'lunch',
     minutes: 15,
-    restaurantPrice: 24,
     lightMeal: true,
     ingredients: [
       {
@@ -1895,7 +1876,6 @@ export default [
     name: 'Chickpea Salad Sandwich',
     category: 'lunch',
     minutes: 30,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'chickpeas',
@@ -2019,7 +1999,6 @@ export default [
     name: 'Spicy Black Bean Soup',
     category: 'lunch',
     minutes: 60,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'black beans',

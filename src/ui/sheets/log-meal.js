@@ -1,11 +1,11 @@
 /** Logging meals that were cooked without cook mode. */
-import { isSideDish, recipeById, savingsOf } from '../../domain/catalog.js';
+import { isSideDish, recipeById } from '../../domain/catalog.js';
 import { logMeal } from '../../domain/pantry.js';
 import { fillDinners } from '../../domain/planner.js';
 import { MEALS, cookedEntry } from '../../domain/schedule.js';
 import { daysFromToday, today } from '../../lib/dates.js';
 import { html } from '../../lib/html.js';
-import { capitalize, dollars, listWords, peopleCount } from '../../lib/text.js';
+import { capitalize, listWords, peopleCount } from '../../lib/text.js';
 import { markUndo, store } from '../../state/store.js';
 import { on } from '../events.js';
 import { refresh } from '../screen.js';
@@ -56,6 +56,10 @@ on('click', {
     const { recipeId, date } = store.kitchen.lastDinner;
     log(recipeId, date, 'dinner');
   },
+  'confirm-missed'({ date }) {
+    const missed = store.kitchen.missedDinners.find((entry) => entry.date === date);
+    log(missed.recipeId, date, 'dinner');
+  },
   'log-leftovers'({ recipe: id }) {
     const { kitchen } = store;
     const recipe = recipeById(id);
@@ -65,6 +69,6 @@ on('click', {
     );
     logMeal(recipe, today(), 'dinner', { leftovers: true });
     refresh({ toTop: true });
-    toast(`${dollars(savingsOf(recipe))} in the nest`, { canUndo: true });
+    toast('Leftovers are in the nest', { canUndo: true });
   },
 });

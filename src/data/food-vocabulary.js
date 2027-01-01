@@ -1,6 +1,8 @@
 /** Everyday names mapped to the catalog name. */
 export const aliases = {
   egg: 'eggs',
+  'egg yolk': 'eggs',
+  'egg yolks': 'eggs',
   tomato: 'tomatoes',
   potato: 'potatoes',
   carrot: 'carrots',
@@ -230,7 +232,7 @@ export const knownOutsideCatalog = new Set([
 
 /** Two catalog words that together name a different food, so they are not split. */
 export const compoundNames =
-  /^((oat|rice) milk|garlic bread|egg rolls?|banana bread|potato (bread|rolls?)|cheese bread|onion rolls?|chicken sausages?|turkey (bacon|sausages?|ham)|lemon lime|\w+ (muffins?|jam|pizza|cereal|granola|chips)|corn (bread|dogs?|chips?)|apple butter|cream(ed)? corn|egg bread|corn syrup|popcorn chicken|fish oil|crab apples?)$/;
+  /^((oat|rice) milk|(almond|coconut|oat|rice|cassava|chickpea) flour|garlic bread|egg rolls?|banana bread|potato (bread|rolls?)|cheese bread|onion rolls?|chicken sausages?|turkey (bacon|sausages?|ham)|lemon lime|\w+ (muffins?|jam|pizza|cereal|granola|chips)|corn (bread|dogs?|chips?)|apple butter|cream(ed)? corn|egg bread|corn syrup|popcorn chicken|fish oil|crab apples?)$/;
 
 /** Words that describe a food without changing which food it is. */
 export const descriptors = [

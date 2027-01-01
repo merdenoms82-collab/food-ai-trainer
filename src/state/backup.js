@@ -156,6 +156,16 @@ export function parseBackup(contents) {
       isIsoDay(object(last).d) && isRecipeId(last.id)
         ? { d: last.d, id: last.id, ...(last.off ? { off: 1 } : {}) }
         : null,
+    missed: objects(stored.missed).filter(({ d, id }) => isIsoDay(d) && isRecipeId(id)),
+    have: byName(stored.have, () => 1),
+    ...(stored.out
+      ? {
+          out: {
+            n: clamp(Math.round(number(object(stored.out).n, 1)), 0, 7),
+            p: clamp(number(object(stored.out).p, 10), 1, 100),
+          },
+        }
+      : {}),
     prep: cleanPrep(object(stored.prep)),
     ...(home ? { home: cleanHousehold(object(home)) } : {}),
     hi: 1,

@@ -1,5 +1,5 @@
 import { foodTitle, foods, quantityLabel } from '../../domain/catalog.js';
-import { stepFor } from '../../domain/pantry.js';
+import { foodsInRecipes, stepFor } from '../../domain/pantry.js';
 import { USE_SOON_DAYS } from '../../domain/shopping.js';
 import { byUseBy, daysFromToday, daysLeft, useByLabel } from '../../lib/dates.js';
 import { $ } from '../../lib/dom.js';
@@ -12,10 +12,11 @@ import { quickAdd } from '../quick-add.js';
 import { goTo, refresh } from '../screen.js';
 import { closeSheet, openSheet } from '../sheet.js';
 import { toast } from '../toast.js';
+import { expiredNote } from './tonight.js';
 
 const TRACE = 1e-6;
 
-function pantryRow(item) {
+const pantryRow = (usedFoods) => (item) => {
   const { food, quantity, useBy } = item;
   const index = store.kitchen.pantry.indexOf(item);
   const isUrgent = useBy && daysLeft(useBy) < 2;
@@ -25,6 +26,7 @@ function pantryRow(item) {
         <b>${foodTitle(food)}</b><br>
         <button class="date-button small ${isUrgent ? 'urgent' : 'muted'}" data-click="edit-use-by" data-index="${index}"
           aria-label="Change the use-by date of ${food}">${useBy ? useByLabel(useBy) : 'Add a use-by date'}</button>
+        ${!usedFoods.has(food) && html`<span class="small muted">Not used in any recipe here</span>`}
       </span>
       <span class="stepper">
         <button data-click="use-less" data-index="${index}" aria-label="Less ${food}">−</button>
@@ -33,10 +35,10 @@ function pantryRow(item) {
       </span>
     </li>
   `;
-}
+};
 
-const pantryGroup = (title, items) =>
-  items.length > 0 && html`<h3>${title}</h3><ul>${items.map(pantryRow)}</ul>`;
+const pantryGroup = (title, items, usedFoods) =>
+  items.length > 0 && html`<h3>${title}</h3><ul>${items.map(pantryRow(usedFoods))}</ul>`;
 
 const otherGroup = (names) =>
   names.length > 0 &&
@@ -54,7 +56,9 @@ const otherGroup = (names) =>
 export function pantryPage() {
   const { pantry, otherItems } = store.kitchen;
   const items = pantry.filter(({ quantity }) => quantity > TRACE).sort(byUseBy);
-  const isSoon = ({ useBy }) => daysLeft(useBy) <= USE_SOON_DAYS;
+  const isExpired = ({ useBy }) => daysLeft(useBy) < 0;
+  const isSoon = (item) => !isExpired(item) && daysLeft(item.useBy) <= USE_SOON_DAYS;
+  const usedFoods = foodsInRecipes();
   const value = items.reduce(
     (sum, { food, quantity }) => sum + (quantity * foods[food].price) / foods[food].packSize,
     0,
@@ -65,7 +69,7 @@ export function pantryPage() {
         <h1>About ${dollars(value)} of food at home</h1>
         <p class="muted page__intro">
           ${things(items.length + otherItems.length)}, soonest to go first. Oils, spices and other
-          staples are assumed.
+          staples are checked on the Shop page.
         </p>
       </div>
       <div class="panel">
@@ -85,14 +89,18 @@ export function pantryPage() {
         </p>
       </section>
       <div class="list">
-        ${pantryGroup('Use soon', items.filter(isSoon))}
+        ${expiredNote()}
+        ${pantryGroup('Past its date', items.filter(isExpired), usedFoods)}
+        ${pantryGroup('Use soon', items.filter(isSoon), usedFoods)}
         ${pantryGroup(
           'Fresh',
-          items.filter((item) => item.useBy && !isSoon(item)),
+          items.filter((item) => item.useBy && !isSoon(item) && !isExpired(item)),
+          usedFoods,
         )}
         ${pantryGroup(
           'Cupboard',
           items.filter(({ useBy }) => !useBy),
+          usedFoods,
         )}
         ${otherGroup(otherItems)}
       </div>
@@ -124,6 +132,7 @@ function useBySheet(index) {
         html`<button class="chip" data-click="set-use-by" data-days="${days}" data-index="${index}">${label}</button>`,
     )}</div>
     ${shelfLife && html`<p class="muted small">DarsNest guesses ${shelfLife} days for this when you add it.</p>`}
+    <button class="button button--secondary" data-click="all-gone" data-index="${index}">It is all gone</button>
   `;
 }
 
@@ -165,6 +174,13 @@ on('click', {
     if (isGone) pantry.splice(index, 1);
     refresh();
     if (isGone) toast(`${foodTitle(item.food)} removed`, { canUndo: true });
+  },
+  'all-gone'({ index }) {
+    markUndo();
+    const [{ food }] = store.kitchen.pantry.splice(index, 1);
+    closeSheet();
+    refresh();
+    toast(`${foodTitle(food)} removed`, { canUndo: true });
   },
   'add-more'({ index }) {
     const item = store.kitchen.pantry[index];

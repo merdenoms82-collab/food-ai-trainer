@@ -5,7 +5,6 @@ export default [
     name: 'Chicken Alfredo',
     category: 'italian',
     minutes: 30,
-    restaurantPrice: 22,
     kidFriendly: true,
     ingredients: [
       {
@@ -96,7 +95,6 @@ export default [
     name: 'Spaghetti with Meat Sauce',
     category: 'italian',
     minutes: 50,
-    restaurantPrice: 36,
     kidFriendly: true,
     ingredients: [
       {
@@ -197,7 +195,6 @@ export default [
     name: 'Baked Ziti with Sausage',
     category: 'italian',
     minutes: 65,
-    restaurantPrice: 40,
     kidFriendly: true,
     ingredients: [
       {
@@ -298,7 +295,6 @@ export default [
     name: 'One-Pot Creamy Pesto Chicken Pasta',
     category: 'italian',
     minutes: 30,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'chicken',
@@ -405,7 +401,6 @@ export default [
     name: 'Chicken Parmesan',
     category: 'italian',
     minutes: 45,
-    restaurantPrice: 26,
     kidFriendly: true,
     ingredients: [
       {
@@ -499,7 +494,6 @@ export default [
     name: 'Classic Lasagna',
     category: 'italian',
     minutes: 150,
-    restaurantPrice: 48,
     kidFriendly: true,
     ingredients: [
       {
@@ -650,7 +644,6 @@ export default [
     name: 'Spaghetti Carbonara',
     category: 'italian',
     minutes: 25,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'spaghetti',
@@ -671,7 +664,7 @@ export default [
         measure: '2',
       },
       {
-        food: 'egg yolks',
+        food: 'eggs',
         amount: 2,
         label: 'Egg Yolks',
         measure: '2',
@@ -721,7 +714,6 @@ export default [
     name: 'Pasta Bolognese',
     category: 'italian',
     minutes: 160,
-    restaurantPrice: 40,
     ingredients: [
       {
         food: 'pasta',
@@ -845,7 +837,6 @@ export default [
     name: 'Pasta Primavera',
     category: 'italian',
     minutes: 30,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'penne',
@@ -940,7 +931,6 @@ export default [
     name: 'Parmesan Risotto',
     category: 'italian',
     minutes: 45,
-    restaurantPrice: 36,
     ingredients: [
       {
         food: 'rice',
@@ -1024,7 +1014,6 @@ export default [
     name: 'Italian Stuffed Peppers',
     category: 'italian',
     minutes: 80,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'bell peppers',
@@ -1131,7 +1120,6 @@ export default [
     name: 'Chicken Cacciatore',
     category: 'italian',
     minutes: 65,
-    restaurantPrice: 36,
     ingredients: [
       {
         food: 'chicken',
@@ -1251,7 +1239,6 @@ export default [
     name: 'Pasta e Fagioli',
     category: 'italian',
     minutes: 55,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'white beans',
@@ -1364,7 +1351,6 @@ export default [
     name: 'Italian Wedding Soup',
     category: 'italian',
     minutes: 60,
-    restaurantPrice: 44,
     ingredients: [
       {
         food: 'ground beef',
@@ -1506,7 +1492,6 @@ export default [
     name: 'Chicken Florentine Pasta',
     category: 'italian',
     minutes: 40,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'chicken',
@@ -1614,7 +1599,6 @@ export default [
     name: 'Shrimp Scampi',
     category: 'italian',
     minutes: 25,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'spaghetti',
@@ -1710,7 +1694,6 @@ export default [
     name: 'Chicken Piccata',
     category: 'italian',
     minutes: 30,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -1806,7 +1789,6 @@ export default [
     name: 'Sheet Pan Gnocchi',
     category: 'italian',
     minutes: 35,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'gnocchi',
@@ -1888,7 +1870,6 @@ export default [
     name: 'Creamy Spinach Tortellini',
     category: 'italian',
     minutes: 25,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'tortellini',
@@ -1964,7 +1945,6 @@ export default [
     name: 'Margherita Pizza',
     category: 'italian',
     minutes: 35,
-    restaurantPrice: 34,
     kidFriendly: true,
     ingredients: [
       {
@@ -2047,7 +2027,6 @@ export default [
     name: 'Pepperoni Calzones',
     category: 'italian',
     minutes: 45,
-    restaurantPrice: 44,
     kidFriendly: true,
     ingredients: [
       {
@@ -2124,7 +2103,6 @@ export default [
     name: 'Eggplant Parmesan',
     category: 'italian',
     minutes: 120,
-    restaurantPrice: 40,
     ingredients: [
       {
         food: 'eggplant',
@@ -2225,7 +2203,6 @@ export default [
     name: "Penne all'Arrabbiata",
     category: 'italian',
     minutes: 40,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'penne',
@@ -2308,7 +2285,6 @@ export default [
     name: 'Cacio e Pepe',
     category: 'italian',
     minutes: 20,
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'spaghetti',
@@ -2361,7 +2337,6 @@ export default [
     name: 'Mushroom Risotto',
     category: 'italian',
     minutes: 45,
-    restaurantPrice: 24,
     ingredients: [
       {
         food: 'mushrooms',
@@ -2458,7 +2433,6 @@ export default [
     name: 'Homemade Meatballs in Marinara',
     category: 'italian',
     minutes: 85,
-    restaurantPrice: 40,
     kidFriendly: true,
     ingredients: [
       {
@@ -2595,7 +2569,6 @@ export default [
     name: 'Chicken Marsala',
     category: 'italian',
     minutes: 40,
-    restaurantPrice: 38,
     ingredients: [
       {
         food: 'chicken',
@@ -2702,7 +2675,6 @@ export default [
     name: 'Creamy Tomato and Spinach Pasta',
     category: 'italian',
     minutes: 30,
-    restaurantPrice: 16,
     ingredients: [
       {
         food: 'penne',
@@ -2797,7 +2769,6 @@ export default [
     name: 'Garlic and Lemon Tuna Pasta',
     category: 'italian',
     minutes: 20,
-    restaurantPrice: 14,
     ingredients: [
       {
         food: 'spaghetti',
@@ -2872,7 +2843,6 @@ export default [
     name: 'Spaghetti Aglio e Olio',
     category: 'italian',
     minutes: 20,
-    restaurantPrice: 13,
     ingredients: [
       {
         food: 'spaghetti',
@@ -2948,7 +2918,6 @@ export default [
     name: 'Spaghetti alla Puttanesca',
     category: 'italian',
     minutes: 25,
-    restaurantPrice: 13,
     ingredients: [
       {
         food: 'spaghetti',

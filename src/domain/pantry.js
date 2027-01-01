@@ -1,7 +1,8 @@
 import { byUseBy, today } from '../lib/dates.js';
 import { round2 } from '../lib/text.js';
 import { addToPantry, store } from '../state/store.js';
-import { amountOf, foods, isSideDish, savingsOf } from './catalog.js';
+import { amountOf, foods, isSideDish } from './catalog.js';
+import { savingsOf } from './savings.js';
 import { MEALS, cookedEntry, isTooLateFor, plannedId, recipesFor, sidesFor } from './schedule.js';
 
 const EPSILON = 1e-6;
@@ -99,6 +100,7 @@ export function logMeal(recipe, date, meal, { leftovers = false } = {}) {
   const sides = isDinner ? sidesFor(date) : [];
   const slot = meal !== 'extra' && cookedEntry(date, meal) ? 'extra' : meal;
   const used = leftovers ? [] : takeIngredients(recipe);
+  const sidesCost = slot === 'dinner' ? sides.reduce((sum, { homeCost }) => sum + homeCost, 0) : 0;
 
   if (slot === 'dinner' && !leftovers) {
     for (const [other, id] of Object.entries(meals.dinner)) {
@@ -109,11 +111,16 @@ export function logMeal(recipe, date, meal, { leftovers = false } = {}) {
     meals[slot][date] = recipe.id;
   }
 
+  if (slot === 'dinner') {
+    store.kitchen.missedDinners = store.kitchen.missedDinners.filter(
+      (missed) => missed.date !== date,
+    );
+  }
   cooked.push({
     recipeId: recipe.id,
     date,
     meal: slot,
-    saved: savingsOf(recipe),
+    saved: Math.max(0, savingsOf(recipe) - Math.round(sidesCost)),
     used,
     ...(leftovers ? { leftovers: true } : {}),
   });
@@ -123,11 +130,23 @@ export function logMeal(recipe, date, meal, { leftovers = false } = {}) {
       recipeId: side.id,
       date,
       meal: 'extra',
-      saved: savingsOf(side),
+      saved: 0,
       used: takeIngredients(side),
     });
   }
   return sides;
 }
 
-export const totalSaved = () => store.kitchen.cooked.reduce((sum, { saved }) => sum + saved, 0);
+/** Food past its date, which may have been eaten or thrown out. */
+export const expiredItems = () =>
+  store.kitchen.pantry.filter(({ useBy, quantity }) => useBy && useBy < today() && quantity > 0);
+
+export function removeExpired() {
+  const expired = expiredItems();
+  store.kitchen.pantry = store.kitchen.pantry.filter((item) => !expired.includes(item));
+  return expired.length;
+}
+
+/** Foods that some recipe for this household uses. */
+export const foodsInRecipes = () =>
+  new Set(store.available.flatMap(({ ingredients }) => ingredients.map(({ food }) => food)));

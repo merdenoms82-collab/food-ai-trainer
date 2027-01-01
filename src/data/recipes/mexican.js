@@ -6,7 +6,6 @@ export default [
     category: 'mexican',
     minutes: 20,
     wait: '4 to 8 hours in the slow cooker',
-    restaurantPrice: 48,
     ingredients: [
       {
         food: 'chicken',
@@ -103,7 +102,6 @@ export default [
     name: 'Ground Beef Tacos',
     category: 'mexican',
     minutes: 25,
-    restaurantPrice: 30,
     kidFriendly: true,
     ingredients: [
       {
@@ -223,7 +221,6 @@ export default [
     name: 'Chicken Quesadillas',
     category: 'mexican',
     minutes: 35,
-    restaurantPrice: 28,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -302,7 +299,6 @@ export default [
     name: 'Beef Burritos',
     category: 'mexican',
     minutes: 40,
-    restaurantPrice: 42,
     kidFriendly: true,
     ingredients: [
       {
@@ -386,7 +382,6 @@ export default [
     name: 'Chicken Enchiladas',
     category: 'mexican',
     minutes: 60,
-    restaurantPrice: 38,
     kidFriendly: true,
     ingredients: [
       {
@@ -529,7 +524,6 @@ export default [
     name: 'Sheet Pan Chicken Fajitas',
     category: 'mexican',
     minutes: 50,
-    restaurantPrice: 26,
     ingredients: [
       {
         food: 'chicken',
@@ -643,7 +637,6 @@ export default [
     category: 'mexican',
     minutes: 30,
     wait: '4 to 8 hours to marinate',
-    restaurantPrice: 48,
     ingredients: [
       {
         food: 'steak',
@@ -737,7 +730,6 @@ export default [
     name: 'Tex-Mex Stuffed Peppers',
     category: 'mexican',
     minutes: 80,
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'bell peppers',
@@ -830,7 +822,6 @@ export default [
     category: 'mexican',
     minutes: 65,
     wait: '1 hour to marinate',
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -955,7 +946,6 @@ export default [
     name: 'Huevos Rancheros',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 20,
     ingredients: [
       {
         food: 'eggs',
@@ -1056,7 +1046,6 @@ export default [
     name: 'Creamy Chicken Tortilla Soup',
     category: 'mexican',
     minutes: 45,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'chicken',
@@ -1164,7 +1153,6 @@ export default [
     category: 'mexican',
     minutes: 20,
     wait: '6 to 8 hours in the slow cooker',
-    restaurantPrice: 80,
     ingredients: [
       {
         food: 'beef roast',
@@ -1257,7 +1245,6 @@ export default [
     name: 'Loaded Beef Nachos',
     category: 'mexican',
     minutes: 35,
-    restaurantPrice: 46,
     kidFriendly: true,
     ingredients: [
       {
@@ -1377,7 +1364,6 @@ export default [
     name: 'Chicken Enchilada Soup',
     category: 'mexican',
     minutes: 70,
-    restaurantPrice: 30,
     ingredients: [
       {
         food: 'chicken',
@@ -1504,7 +1490,6 @@ export default [
     name: 'Chicken Taquitos',
     category: 'mexican',
     minutes: 40,
-    restaurantPrice: 38,
     kidFriendly: true,
     ingredients: [
       {
@@ -1581,7 +1566,6 @@ export default [
     name: 'Fish Tacos',
     category: 'mexican',
     minutes: 50,
-    restaurantPrice: 48,
     ingredients: [
       {
         food: 'white fish',
@@ -1721,7 +1705,6 @@ export default [
     name: 'Shrimp Tacos with Avocado Salsa',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'shrimp',
@@ -1841,7 +1824,6 @@ export default [
     category: 'mexican',
     minutes: 35,
     wait: '7 to 10 hours in the slow cooker',
-    restaurantPrice: 46,
     ingredients: [
       {
         food: 'pork shoulder',
@@ -1927,7 +1909,6 @@ export default [
     name: 'Beef Tostadas',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 32,
     ingredients: [
       {
         food: 'ground beef',
@@ -2033,7 +2014,6 @@ export default [
     name: 'Red Chilaquiles',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 18,
     ingredients: [
       {
         food: 'tortilla chips',
@@ -2153,7 +2133,6 @@ export default [
     category: 'mexican',
     minutes: 50,
     wait: '6 hours to marinate',
-    restaurantPrice: 54,
     ingredients: [
       {
         food: 'chicken',
@@ -2281,7 +2260,6 @@ export default [
     name: 'Pork Pozole Rojo',
     category: 'mexican',
     minutes: 150,
-    restaurantPrice: 56,
     ingredients: [
       {
         food: 'pork shoulder',
@@ -2380,7 +2358,6 @@ export default [
     name: 'Black Bean Quesadillas',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 17,
     kidFriendly: true,
     goodForLunch: true,
     ingredients: [
@@ -2458,7 +2435,6 @@ export default [
     name: 'Beef Empanadas',
     category: 'mexican',
     minutes: 75,
-    restaurantPrice: 22,
     ingredients: [
       {
         food: 'ground beef',
@@ -2553,7 +2529,6 @@ export default [
     name: 'Sweet Potato & Black Bean Tacos',
     category: 'mexican',
     minutes: 60,
-    restaurantPrice: 28,
     ingredients: [
       {
         food: 'sweet potatoes',
@@ -2660,7 +2635,6 @@ export default [
     name: 'Taco Soup',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 24,
     goodForLunch: true,
     ingredients: [
       {
@@ -2766,7 +2740,6 @@ export default [
     name: 'Mexican Beef and Rice Skillet',
     category: 'mexican',
     minutes: 40,
-    restaurantPrice: 21,
     ingredients: [
       {
         food: 'ground beef',
@@ -2866,7 +2839,6 @@ export default [
     name: 'One-Pot Beef Taco Pasta',
     category: 'mexican',
     minutes: 30,
-    restaurantPrice: 16,
     kidFriendly: true,
     ingredients: [
       {

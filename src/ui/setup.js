@@ -1,4 +1,4 @@
-/** The welcome screen, agreeing to the terms, and the four setup questions. */
+/** The welcome screen, agreeing to the terms, and the setup questions. */
 import { DEFAULT_HOUSEHOLD } from '../config.js';
 import { recipeById } from '../domain/catalog.js';
 import { fillDinners, planDinners } from '../domain/planner.js';
@@ -63,9 +63,8 @@ function placeNote() {
   return (
     isApplePhone &&
     html`<p class="note small">
-      <b>On an iPhone or iPad? Add the icon first.</b> Tap Share, then Add to Home Screen, and set up
-      your kitchen from the new icon. The icon keeps its own kitchen, so one set up here will not be in
-      it.
+      <b>Add the icon first.</b> Tap Share, then Add to Home Screen, and set up from there. A kitchen set
+      up here will not be in the icon.
     </p>`
   );
 }
@@ -79,8 +78,7 @@ function welcome() {
         <b class="logo logo--large">${trusted($('#header .logo').innerHTML)}</b>
         <h1 tabindex="-1" autofocus>Dinner from what you already have.</h1>
         <p>
-          Tell it what is in your kitchen. It picks tonight’s meal, writes the shopping list and counts
-          what you save by staying in.
+          Tell it what is in your kitchen. It picks tonight’s meal and writes the shopping list.
         </p>
         ${!isReturning && placeNote()}
         <button class="button" data-click="leave-welcome">${isReturning ? 'Open my kitchen' : 'Set up my kitchen'}</button>
@@ -153,19 +151,16 @@ const budgetPerPerson = () =>
 const QUESTIONS = [
   () => html`
     <h1>Who is eating?</h1>
-    <p class="muted">Recipes, shopping and savings are all sized to this.</p>
     ${sizeEditor()}
-  `,
-  () => html`<h1>How do you eat?</h1>${dietEditor()}`,
-  () => html`
-    <h1>What is your grocery budget for a week?</h1>
+    <h2>What is your grocery budget for a week?</h2>
     <b class="figure positive" id="setup-budget-amount">${dollars(store.kitchen.budget)}</b>
     ${budgetSlider({ id: 'setup-budget', name: 'setup-budget', label: 'Weekly grocery budget' })}
     <p class="muted" id="setup-budget-share">${budgetPerPerson()}</p>
   `,
+  () => html`<h1>How do you eat?</h1>${dietEditor()}`,
   () => html`
     <h1>What is in your kitchen?</h1>
-    <p class="muted">Tap what you have, or type a list below the pictures.</p>
+    <p class="muted">Start with the meat and vegetables that need using. You can skip the rest and add it later.</p>
     ${
       !isNewKitchen &&
       store.kitchen.pantry.length > 0 &&

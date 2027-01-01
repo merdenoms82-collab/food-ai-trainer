@@ -7,6 +7,13 @@ import {
   setQuantityAtHome,
   stepFor,
 } from '../../domain/pantry.js';
+import {
+  buyStaple,
+  haveStaple,
+  isStapleListed,
+  staplesIn,
+  staplesToCheck,
+} from '../../domain/staples.js';
 import { fillDinners } from '../../domain/planner.js';
 import { readyPrep } from '../../domain/prep-day.js';
 import { BATCH_SIZES, defaultBatch } from '../../domain/scaling.js';
@@ -25,11 +32,12 @@ import { capitalize, listWords, peopleCount } from '../../lib/text.js';
 import { RATINGS_CHECKED } from '../../config.js';
 import { applyHousehold, household, markUndo, store } from '../../state/store.js';
 import {
+  costSummary,
   favoriteButton,
   labelNote,
   plate,
+  ratingWithSource,
   reasonFor,
-  savingsSummary,
   servings,
   stars,
   temperatureNote,
@@ -41,17 +49,14 @@ import { closeSheet, openSheet, refreshSheet } from '../sheet.js';
 import { toast } from '../toast.js';
 
 const SPICY_FOODS = ['cayenne pepper', 'hot sauce', 'red pepper flakes'];
-const SPICE = 'spice';
 
 /** The open recipe, and which of its ingredients is being edited. */
 const open = { recipeId: undefined, ingredient: undefined };
 
 /* Ingredients, and what is at home */
 
-/** Staples on the shopping list. Seasonings share one food, so they are told apart by name. */
-const stapleKey = ({ food, label }) => (food === SPICE ? `${SPICE}:${label}` : food);
-const listedStaple = (ingredient) =>
-  store.kitchen.extras.find(({ staple }) => staple === stapleKey(ingredient));
+const isToCheck = (ingredient) =>
+  staplesToCheck([{ name: '', ingredients: [ingredient] }]).length > 0;
 const isStaple = ({ food, amount }) => foods[food].staple || !amount;
 
 const roundUpToQuarter = (value) => Math.ceil(value * 4 - 1e-6) / 4;
@@ -59,7 +64,8 @@ const roundUpToQuarter = (value) => Math.ceil(value * 4 - 1e-6) / 4;
 function ingredientStatus(ingredient, { missing, topUps }) {
   const { food } = ingredient;
   if (isStaple(ingredient)) {
-    return listedStaple(ingredient) ? ['On your list', 'urgent'] : ['Staple', 'muted'];
+    if (staplesIn(ingredient).some(isStapleListed)) return ['On your list', 'urgent'];
+    return isToCheck(ingredient) ? ['Check', 'urgent'] : ['Staple', 'muted'];
   }
   if (food in topUps) {
     return [`Buy ${quantityLabel(food, roundUpToQuarter(topUps[food]))} more`, 'urgent'];
@@ -71,11 +77,14 @@ const editorChip = (action, value, label, isPressed) =>
   html`<button class="chip" data-click="${action}" data-value="${value}" aria-pressed="${String(isPressed)}">${label}</button>`;
 
 function stapleEditor(ingredient) {
-  const isListed = Boolean(listedStaple(ingredient));
+  const staples = staplesIn(ingredient);
+  const isListed = staples.some(isStapleListed);
+  const isUnknown = isToCheck(ingredient);
+  if (!staples.length) return html`<p class="small muted">You may not need this one.</p>`;
   return html`
-    <p class="small muted">DarsNest assumes you have this.</p>
+    <p class="small muted">${isUnknown ? 'Is this in your kitchen?' : 'DarsNest remembers this until you run out.'}</p>
     <div class="chips chips--wrap">
-      ${editorChip('set-staple', 'have', 'I have it', !isListed)}
+      ${editorChip('set-staple', 'have', 'I have it', !isListed && !isUnknown)}
       ${editorChip('set-staple', 'out', 'I’m out, add to list', isListed)}
     </div>
   `;
@@ -248,8 +257,14 @@ function recipeSheet() {
     ${conflicts && html`<p class="warning"><b>Not for your household.</b> This ${conflicts}.</p>`}
     <div class="stack stack--tight">
       <h2 class="recipe-title">${name}</h2>
-      <p class="recipe-facts">${stars(recipe)} ${timeLine(recipe)}</p>
-      <p class="muted">${reasonFor(usage)}</p>
+      <p class="recipe-facts">${timeLine(recipe)}</p>
+      ${
+        recipe.source.rating &&
+        html`<p class="muted small">
+          ${ratingWithSource(recipe)}, for the original recipe. ${recipe.changes ? `Ours is ${recipe.changes}, to suit your household. The photo shows the original.` : 'Ours is adapted from it.'}
+        </p>`
+      }
+      <p class="muted">${reasonFor(recipe, usage)}</p>
     </div>
     <div class="button-grid">
       ${!isCookedToday && html`<button class="button" data-click="start-cooking" data-recipe="${id}">Start cooking</button>`}
@@ -269,8 +284,8 @@ function recipeSheet() {
       <ol class="method">${recipe.steps.map((step) => html`<li>${step}</li>`)}</ol>
     </section>
     <section class="stack stack--tight">
-      <h3 class="section-title">What you save</h3>
-      ${savingsSummary(recipe)}
+      <h3 class="section-title">What it costs</h3>
+      ${costSummary(recipe)}
     </section>
     <section class="stack stack--tight">
       <label for="recipe-note"><h3 class="section-title">Your note</h3></label>
@@ -345,17 +360,17 @@ on('click', {
   },
   'set-staple'({ value }) {
     const ingredient = openIngredient();
-    const listed = listedStaple(ingredient);
+    const staples = staplesIn(ingredient);
     const isOut = value === 'out';
-    if (Boolean(listed) === isOut) return;
-    const { food, label } = ingredient;
-    const name = food === SPICE ? label : foodTitle(food);
-    const { kitchen } = store;
+    if (!staples.length || (isOut && staples.every(isStapleListed))) return;
     markUndo();
-    if (isOut) kitchen.extras.push({ name, staple: stapleKey(ingredient) });
-    else kitchen.extras = kitchen.extras.filter((extra) => extra !== listed);
+    for (const staple of staples) {
+      if (isOut) buyStaple(staple);
+      else haveStaple(staple.key);
+    }
     refreshAll();
-    toast(isOut ? `${name} is on your shopping list` : `${name} is off your list`, {
+    const names = listWords(staples.map(({ name }) => name));
+    toast(isOut ? `On your shopping list: ${names}` : `At home: ${names}`, {
       canUndo: true,
     });
   },

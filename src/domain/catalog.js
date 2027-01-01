@@ -1,7 +1,8 @@
 import { foodRecords } from '../data/foods.js';
+import { recipeChanges } from '../data/recipe-versions.js';
 import { recipeRecords } from '../data/recipes/index.js';
 import { capitalize, countOf, round2 } from '../lib/text.js';
-import { findAllergens, findPossibleAllergens } from './allergens.js';
+import { excludedBy, findAllergens, findPossibleAllergens, suits } from './allergens.js';
 
 /** @type {Record<string, import('../types.js').Food>} */
 export const foods = { ...foodRecords };
@@ -21,19 +22,70 @@ const ingredientCost = ({ food, amount }) => {
   return ((amount || 0) * price) / packSize;
 };
 
-function addRecipe(record) {
+/** What is worked out from a recipe's name, ingredients and steps. */
+function readRecord(record) {
   const homeCost = record.ingredients.reduce((sum, item) => sum + ingredientCost(item), 0);
   const allergens = findAllergens(record, foods);
-  const recipe = {
-    ...record,
+  return {
+    name: record.name,
     allergens,
     possibleAllergens: findPossibleAllergens(record, foods, allergens),
+    temperatures: record.temperatures,
+    changes: '',
     original: {
       ingredients: record.ingredients,
       steps: record.steps,
       homeCost: record.family ? homeCost : round2(homeCost),
     },
   };
+}
+
+function applyChange(record, { name, drop = [], swap = {}, steps = [], without }) {
+  const rewrite = (step) => steps.reduce((text, [from, to]) => text.replace(from, to), step);
+  return {
+    ...record,
+    name: name ?? record.name,
+    ingredients: record.ingredients
+      .filter(({ label }) => !drop.includes(label))
+      .map((item) => ({ ...item, ...swap[item.label] })),
+    steps: record.steps.map(rewrite).filter(Boolean),
+    temperatures:
+      without === 'eggs'
+        ? record.temperatures?.filter(({ item }) => !/egg/i.test(item))
+        : record.temperatures,
+  };
+}
+
+/**
+ * A recipe the way a household can eat it. Where the published one does not suit, listed
+ * toppings are left off and plain swaps made, if that is enough to make it fit.
+ */
+export function versionFor(recipe, household) {
+  const { record } = recipe;
+  const published = readRecord(record);
+  const excluded = excludedBy(household);
+  const changes = (recipeChanges[record.id] ?? []).filter(({ without }) =>
+    excluded.includes(without),
+  );
+  if (!changes.length) return published;
+  const changed = readRecord(changes.reduce(applyChange, record));
+  if (!suits(changed, household)) return published;
+  return { ...changed, changes: changes.map(({ note }) => note).join(' and ') };
+}
+
+/** Whether a household can eat a recipe as published, or with its listed changes. */
+export const canServe = (recipe, household) =>
+  suits(recipeChanges[recipe.id] ? versionFor(recipe, household) : recipe, household);
+
+/** Puts the household's version of every recipe in use. Sizing comes after this. */
+export function useVersions(household) {
+  for (const recipe of recipes) {
+    if (recipeChanges[recipe.id]) Object.assign(recipe, versionFor(recipe, household));
+  }
+}
+
+function addRecipe(record) {
+  const recipe = { ...record, ...readRecord(record), record };
   recipes.push(recipe);
   recipesById.set(recipe.id, recipe);
 }
@@ -64,7 +116,6 @@ export function syncFamilyRecipes({ familyRecipes, customFoods }) {
       name: saved.name,
       category: saved.category,
       minutes: saved.minutes,
-      restaurantPrice: 0,
       ingredients: saved.ingredients.filter((item) => isFood(item.food)),
       steps: saved.steps.length ? saved.steps : ['Cook it the way you always do.'],
       source: { servings: saved.servings },
@@ -79,10 +130,6 @@ export const isMainDish = (recipe) => !isSideDish(recipe) && recipe.category !==
 export const usesFood = (recipe, food) => recipe.ingredients.some((item) => item.food === food);
 export const amountOf = (recipe, food) =>
   recipe.ingredients.reduce((sum, item) => sum + (item.food === food ? item.amount || 0 : 0), 0);
-
-/** Dollars kept by cooking a recipe instead of ordering it. */
-export const savingsOf = (recipe) =>
-  Math.round(recipe.restaurantCost) - Math.round(recipe.homeCost);
 
 export const foodTitle = (food) => (food === 'spice' ? 'Salt and pepper' : capitalize(food));
 

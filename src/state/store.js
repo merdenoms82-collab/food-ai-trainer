@@ -1,15 +1,16 @@
 /** The kitchen in memory, and everything that loads, saves and undoes it. */
-import { DEFAULT_HOUSEHOLD, STORAGE_KEY } from '../config.js';
+import { DEFAULT_HOUSEHOLD, DEFAULT_TAKEOUT, STORAGE_KEY } from '../config.js';
 import {
+  canServe,
   foods,
   isFood,
   isMainDish,
   recipeById,
   recipes,
-  savingsOf,
   syncFamilyRecipes,
+  useVersions,
 } from '../domain/catalog.js';
-import { suits } from '../domain/allergens.js';
+import { savingsOf } from '../domain/savings.js';
 import { scaleRecipes } from '../domain/scaling.js';
 import { daysFromToday, today } from '../lib/dates.js';
 import { fromStored, toStored } from './schema.js';
@@ -72,6 +73,9 @@ export const emptyKitchen = () => ({
   sides: {},
   cooked: [],
   lastDinner: null,
+  missedDinners: [],
+  staples: {},
+  takeout: { ...DEFAULT_TAKEOUT },
   budget: 60,
   goal: { name: 'A weekend away', amount: 400 },
   pickMode: 'best',
@@ -107,9 +111,40 @@ export const sampleKitchen = () => ({
 /** Sizes the recipes and filters out what the household avoids. Run after either changes. */
 export function applyHousehold() {
   syncFamilyRecipes(store.kitchen);
+  useVersions(household());
   scaleRecipes(household().size, store.kitchen.batches);
-  store.available = recipes.filter((recipe) => !recipe.deleted && suits(recipe, household()));
+  store.available = recipes.filter((recipe) => !recipe.deleted && canServe(recipe, household()));
   store.dinners = store.available.filter(isMainDish);
+}
+
+/** How far back dinners are asked about. */
+const ASK_ABOUT_DAYS = 6;
+
+/** Keeps planned dinners from days the app was not opened, to ask whether they were cooked. */
+function rememberMissedDinners(yesterday) {
+  const { kitchen } = store;
+  const { dinner } = kitchen.meals;
+  const { lastDinner } = kitchen;
+  const candidates = [
+    ...kitchen.missedDinners,
+    ...(lastDinner && !lastDinner.dismissed ? [lastDinner] : []),
+    // A dinner that was asked about the day after has its answer already.
+    ...(kitchen.household
+      ? Object.entries(dinner)
+          .filter(([date]) => date !== lastDinner?.date)
+          .map(([date, recipeId]) => ({ date, recipeId }))
+      : []),
+  ];
+  const oldest = daysFromToday(-ASK_ABOUT_DAYS);
+  const byDate = new Map();
+  for (const { date, recipeId } of candidates) {
+    const isCooked = kitchen.cooked.some((entry) => entry.date === date && entry.meal === 'dinner');
+    if (date >= oldest && date < yesterday && recipeById(recipeId) && !isCooked) {
+      byDate.set(date, { date, recipeId });
+    }
+  }
+  kitchen.missedDinners = [...byDate.values()].sort((a, b) => b.date.localeCompare(a.date));
+  for (const date of Object.keys(dinner)) if (date < yesterday) delete dinner[date];
 }
 
 /** Puts a kitchen in use, dropping whatever has passed or no longer exists. */
@@ -118,6 +153,7 @@ export function useKitchen(kitchen) {
   syncFamilyRecipes(kitchen);
 
   const yesterday = daysFromToday(-1);
+  rememberMissedDinners(yesterday);
   const lastPlanned = kitchen.meals.dinner[yesterday];
   if (recipeById(lastPlanned) && kitchen.lastDinner?.date !== yesterday) {
     kitchen.lastDinner = {

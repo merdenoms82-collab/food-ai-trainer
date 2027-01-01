@@ -6,7 +6,7 @@ import {
   labelsToRead,
   unknownAvoided,
 } from '../domain/allergens.js';
-import { foods, recipeById, recipes, savingsOf } from '../domain/catalog.js';
+import { foods, recipeById, recipes } from '../domain/catalog.js';
 import { fitsTonight, minutesUntilReady } from '../domain/planner.js';
 import {
   conflictingMeals,
@@ -17,6 +17,7 @@ import {
   sidesFor,
 } from '../domain/schedule.js';
 import { assess } from '../domain/shopping.js';
+import { nameStaples, staplesToCheck } from '../domain/staples.js';
 import { durationLabel } from '../domain/scaling.js';
 import { TEMPERATURE_SOURCE, temperaturesFor } from '../domain/temperatures.js';
 import { sheetRows } from '../data/quick-add.js';
@@ -27,7 +28,6 @@ import {
   capitalize,
   costLabel,
   countOf,
-  dollars,
   dollarsAndCents,
   listWords,
   peopleCount,
@@ -105,19 +105,35 @@ export const stars = ({ source }) =>
     ? html`<span class="stars" aria-label="Rated ${source.rating} out of 5">★ ${source.rating}</span>`
     : '';
 
+/** The stars with the site they come from, since they are not DarsNest's own. */
+export const ratingWithSource = ({ source }) =>
+  source.rating ? html`${stars({ source })} on ${source.site}` : '';
+
+export const costEach = (recipe) =>
+  `${dollarsAndCents(recipe.homeCost / recipe.servingsEaten)} a person`;
+
 export const timeLine = (recipe) =>
   `About ${durationLabel(recipe)}${recipe.wait ? `, plus ${recipe.wait}` : ''}`;
 
-export const purchaseLabel = ({ missing }) =>
-  missing.length ? `Buy ${missing.length}` : html`<span class="positive">Nothing to buy</span>`;
+/** Shown when nothing has to be bought: whether there are still staples to check. */
+export function coveredLabel(recipe) {
+  const count = staplesToCheck([recipe]).length;
+  return count
+    ? `Check ${countOf(count, 'staple')}`
+    : html`<span class="positive">Nothing to buy</span>`;
+}
+
+export const purchaseLabel = (recipe, { missing }) =>
+  missing.length ? `Buy ${missing.length}` : coveredLabel(recipe);
 
 /** Foods to buy, with "more" before those that are partly at home. */
 export const foodsToBuy = ({ missing, topUps }) =>
   missing.map((food) => (food in topUps ? `more ${food}` : food));
 
 /** Why a recipe is a good choice: what it uses up and what it still needs. */
-export function reasonFor(usage) {
+export function reasonFor(recipe, usage) {
   const { expiring, missing, cost } = usage;
+  const staples = staplesToCheck([recipe]);
   const reasons = [];
   if (expiring.length) {
     const isPlural = expiring.length > 1 || expiring[0].endsWith('s');
@@ -129,21 +145,22 @@ export function reasonFor(usage) {
     const needed = missing.length > 3 ? `${missing.length} things` : listWords(foodsToBuy(usage));
     reasons.push(`You need to buy ${needed}, ${aboutDollars(cost)}.`);
   } else {
-    reasons.push('Everything is already in your kitchen.');
+    reasons.push(
+      `${staples.length ? 'The main ingredients are' : 'Everything is'} in your kitchen.`,
+    );
   }
+  if (staples.length) reasons.push(`Check that you have ${nameStaples(staples)}.`);
   return reasons.join(' ');
 }
 
-export const savingsSummary = (recipe) => html`
-  <div class="savings">
-    <span class="negative">Restaurant<b>${dollars(recipe.restaurantCost)}</b></span>
-    <span>Food used<b>${dollars(recipe.homeCost)}</b></span>
-    <span class="positive">You keep<b>${dollars(savingsOf(recipe))}</b></span>
-  </div>
+export const costSummary = (recipe) => html`
+  <p class="cost">
+    <b>${dollarsAndCents(recipe.homeCost / recipe.servingsEaten)}</b> a person,
+    ${aboutDollars(recipe.homeCost)} for ${peopleCount(recipe.servingsEaten)}
+  </p>
   <p class="muted small">
-    For ${peopleCount(recipe.servingsEaten)}. Food used is about
-    ${dollarsAndCents(recipe.homeCost / recipe.servingsEaten)} each and counts only what goes in the
-    dish. Full packages cost more at the store. Estimated from average US prices.
+    Counts only the food that goes in the dish. Full packages cost more at the store. Estimated from
+    average US prices.
   </p>
 `;
 
@@ -152,13 +169,13 @@ export function recipeCard(recipe, action, { date, meal = 'dinner' } = {}) {
   const { missing, cost } = assess(recipe, date);
   const shopping = missing.length
     ? `Buy ${missing.length} for ${costLabel(cost)}`
-    : 'Nothing to buy';
+    : coveredLabel(recipe);
   return html`
     <button class="card" data-click="${action}" data-recipe="${recipe.id}" data-meal="${meal}"
       ${date ? html`data-date="${date}"` : ''}>
       ${plate(recipe)}
       <b>${recipe.name}</b>
-      <span class="small positive">Keep ${dollars(savingsOf(recipe))}</span>
+      <span class="small positive">${costEach(recipe)}</span>
       <span class="small muted">${shopping}, ${durationLabel(recipe)}</span>
     </button>
   `;
@@ -311,7 +328,7 @@ export function mealRow(date, meal, shopping, { showEmpty = false } = {}) {
     label,
     details: cooked
       ? html`<span class="positive">Cooked</span>`
-      : html`${purchaseLabel(shopping.usageFor(date, meal))}, ${durationLabel(recipe)}${conflictFlag(recipe)}`,
+      : html`${purchaseLabel(recipe, shopping.usageFor(date, meal))}, ${durationLabel(recipe)}${conflictFlag(recipe)}`,
     button:
       !cooked &&
       html`<button class="link" data-click="choose-meal" data-date="${date}" data-meal="${meal}"
@@ -323,7 +340,7 @@ export const sideRow = (date, recipe, shopping) =>
   mealRowFrame({
     recipe,
     label: 'With dinner',
-    details: html`${purchaseLabel(shopping.usageFor(date, recipe.id))}, ${durationLabel(recipe)}${conflictFlag(recipe)}`,
+    details: html`${purchaseLabel(recipe, shopping.usageFor(date, recipe.id))}, ${durationLabel(recipe)}${conflictFlag(recipe)}`,
     button: html`<button class="link" data-click="remove-side" data-recipe="${recipe.id}" data-date="${date}"
       aria-label="Remove ${recipe.name}, ${mealDayLabel(date, 'dinner')}">Remove</button>`,
   });
