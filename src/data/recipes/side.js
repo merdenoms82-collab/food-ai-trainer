@@ -2804,6 +2804,10 @@ export default [
       url: 'https://medlineplus.gov/recipes/sauteed-leeks-and-apples/',
       servings: 6,
     },
+    photo: {
+      credit: 'Pixabay',
+      page: 'https://pixabay.com/photos/leek-vegetables-fresh-healthy-640530/',
+    },
   },
   {
     id: 'r_sesame_broccoli',

@@ -3372,5 +3372,6 @@ export default [
       url: 'https://medlineplus.gov/recipes/pupusas-revueltas/',
       servings: 12,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/7613429/' },
   },
 ];

@@ -2723,6 +2723,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/5840079/' },
   },
   {
     id: 'r_croissant_french_toast_bake',

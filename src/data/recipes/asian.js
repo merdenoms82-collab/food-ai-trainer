@@ -3314,6 +3314,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/38766043/' },
   },
   {
     id: 'r_ground_beef_zucchini_stir_fry',
@@ -3852,6 +3853,7 @@ export default [
       url: 'https://medlineplus.gov/recipes/turkey-ginger-rice-lettuce-wraps/',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/27023352/' },
   },
   {
     id: 'r_chicken_cabbage_stir_fry',

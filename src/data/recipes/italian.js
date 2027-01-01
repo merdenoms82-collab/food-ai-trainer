@@ -3643,6 +3643,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 8,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/39999824/' },
   },
   {
     id: 'r_creamy_tortellini_soup',
