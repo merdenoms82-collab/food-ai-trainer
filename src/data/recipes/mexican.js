@@ -3019,6 +3019,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 6,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/32981296/' },
   },
   {
     id: 'r_cilantro_lime_chicken',
@@ -3053,6 +3054,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/2418486/' },
   },
   {
     id: 'r_bang_bang_shrimp_tacos',
@@ -3108,6 +3110,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/38895468/' },
   },
   {
     id: 'r_beef_taco_salad',
@@ -3153,6 +3156,7 @@ export default [
       checked: 'January 1, 2027',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/9218775/' },
   },
   {
     id: 'r_lentil_tacos',
@@ -3191,6 +3195,7 @@ export default [
       url: 'https://medlineplus.gov/recipes/lentil-taco-filling/',
       servings: 4,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/5848705/' },
   },
   {
     id: 'r_tofu_enchilada_bake',
@@ -3228,5 +3233,6 @@ export default [
       url: 'https://medlineplus.gov/recipes/vegetarian-tofu-enchiladas/',
       servings: 8,
     },
+    photo: { credit: 'Pexels', page: 'https://www.pexels.com/photo/18410573/' },
   },
 ];

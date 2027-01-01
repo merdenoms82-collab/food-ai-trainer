@@ -7,6 +7,7 @@ import breakfast from './breakfast.js';
 import lunch from './lunch.js';
 import side from './side.js';
 import sauce from './sauce.js';
+import dessert from './dessert.js';
 import homemadeMixes from './homemade-mixes.js';
 
 /** Every published recipe, grouped by category. */
@@ -20,5 +21,6 @@ export const recipeRecords = [
   ...lunch,
   ...side,
   ...sauce,
+  ...dessert,
   ...homemadeMixes,
 ];

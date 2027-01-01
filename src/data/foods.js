@@ -834,6 +834,34 @@ export const foodRecords = {
     soldAs: 'bag',
     mayContain: ['nuts', 'peanuts'],
   },
+  pumpkin: {
+    unit: 'can',
+    packSize: 1,
+    price: 1.75,
+    aisle: 'Cupboard',
+  },
+  'whole wheat flour': {
+    unit: 'cup',
+    packSize: 18,
+    price: 4.25,
+    aisle: 'Cupboard',
+    soldAs: 'bag',
+    staple: true,
+    contains: ['wheat'],
+  },
+  'cream-style corn': {
+    unit: 'can',
+    packSize: 1,
+    price: 1,
+    aisle: 'Cupboard',
+  },
+  'wild rice': {
+    unit: 'cup',
+    packSize: 1.25,
+    price: 4.5,
+    aisle: 'Cupboard',
+    soldAs: 'box',
+  },
   'pancake mix': {
     unit: 'cup',
     packSize: 10,
@@ -2283,6 +2311,13 @@ export const foodRecords = {
       index: 10,
       pexelsId: 39029998,
     },
+  },
+  cranberries: {
+    unit: 'bag',
+    packSize: 1,
+    price: 3.5,
+    aisle: 'Produce',
+    soldAs: 'bag',
   },
   mango: {
     unit: 'whole',
