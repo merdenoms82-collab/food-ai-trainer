@@ -1,6 +1,7 @@
 /**
- * Everything DarsNest knows about a food, keyed by name. Prices are US grocery estimates
- * and shelf lives are days in the fridge.
+ * Everything DarsNest knows about a food, keyed by name. Prices are US averages for a
+ * store brand or ordinary cut, last checked December 2026 (see the README). Shelf lives are days
+ * in the fridge.
  *
  * @type {Record<string, import('../types.js').Food>}
  */
@@ -8,7 +9,7 @@ export const foodRecords = {
   rice: {
     unit: 'cup',
     packSize: 10,
-    price: 4,
+    price: 4.6,
     aisle: 'Cupboard',
     soldAs: 'bag',
     shelf: 'Pasta and grains',
@@ -35,7 +36,7 @@ export const foodRecords = {
   salsa: {
     unit: 'cup',
     packSize: 2,
-    price: 3.5,
+    price: 3,
     aisle: 'Cupboard',
     soldAs: 'jar',
     shelf: 'Cans and jars',
@@ -55,7 +56,7 @@ export const foodRecords = {
   pasta: {
     unit: 'box',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Pasta and grains',
     contains: ['wheat'],
@@ -69,7 +70,7 @@ export const foodRecords = {
   parmesan: {
     unit: 'oz',
     packSize: 8,
-    price: 4.5,
+    price: 4,
     aisle: 'Dairy',
     shelfLife: 40,
     shelf: 'Dairy',
@@ -138,7 +139,7 @@ export const foodRecords = {
   cheese: {
     unit: 'oz',
     packSize: 8,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Dairy',
     shelfLife: 25,
     shelf: 'Dairy',
@@ -152,7 +153,7 @@ export const foodRecords = {
   salmon: {
     unit: 'lb',
     packSize: 1,
-    price: 9,
+    price: 11,
     aisle: 'Meat',
     shelfLife: 2,
     shelf: 'Fish',
@@ -178,7 +179,7 @@ export const foodRecords = {
   },
   'olive oil': {
     unit: 'tbsp',
-    packSize: 25,
+    packSize: 34,
     price: 8,
     aisle: 'Cupboard',
     staple: true,
@@ -186,7 +187,7 @@ export const foodRecords = {
   lemon: {
     unit: 'whole',
     packSize: 1,
-    price: 0.75,
+    price: 0.65,
     aisle: 'Produce',
     shelfLife: 21,
     shelf: 'Fruit',
@@ -199,7 +200,7 @@ export const foodRecords = {
   eggs: {
     unit: 'whole',
     packSize: 12,
-    price: 2.5,
+    price: 2.3,
     aisle: 'Dairy',
     shelfLife: 28,
     soldAs: 'dozen',
@@ -214,7 +215,7 @@ export const foodRecords = {
   'egg yolks': {
     unit: 'whole',
     packSize: 12,
-    price: 2.5,
+    price: 2.3,
     aisle: 'Dairy',
     shelfLife: 28,
     soldAs: 'dozen',
@@ -229,7 +230,7 @@ export const foodRecords = {
   bacon: {
     unit: 'pack',
     packSize: 1,
-    price: 6,
+    price: 5,
     aisle: 'Meat',
     shelfLife: 7,
     shelf: 'Meat',
@@ -259,7 +260,7 @@ export const foodRecords = {
   'beef sirloin': {
     unit: 'lb',
     packSize: 1,
-    price: 8,
+    price: 13.9,
     aisle: 'Meat',
     shelfLife: 3,
     shelf: 'Meat',
@@ -273,7 +274,7 @@ export const foodRecords = {
   'beef stew meat': {
     unit: 'lb',
     packSize: 1,
-    price: 6,
+    price: 8.8,
     aisle: 'Meat',
     shelfLife: 3,
     shelf: 'Meat',
@@ -287,7 +288,7 @@ export const foodRecords = {
   ham: {
     unit: 'lb',
     packSize: 1,
-    price: 5,
+    price: 5.1,
     aisle: 'Meat',
     shelfLife: 5,
     shelf: 'Meat',
@@ -390,7 +391,7 @@ export const foodRecords = {
   celery: {
     unit: 'stalk',
     packSize: 8,
-    price: 2,
+    price: 1.75,
     aisle: 'Produce',
     shelfLife: 14,
     soldAs: 'bunch',
@@ -404,7 +405,7 @@ export const foodRecords = {
   'green onions': {
     unit: 'bunch',
     packSize: 1,
-    price: 1.25,
+    price: 1,
     aisle: 'Produce',
     shelfLife: 7,
     shelf: 'Vegetables',
@@ -429,7 +430,7 @@ export const foodRecords = {
   cucumber: {
     unit: 'whole',
     packSize: 1,
-    price: 1.25,
+    price: 0.8,
     aisle: 'Produce',
     shelfLife: 7,
     shelf: 'Vegetables',
@@ -468,21 +469,21 @@ export const foodRecords = {
   basil: {
     unit: 'tbsp',
     packSize: 6,
-    price: 3,
+    price: 2.5,
     aisle: 'Produce',
     staple: true,
   },
   parsley: {
     unit: 'tbsp',
     packSize: 8,
-    price: 2.5,
+    price: 1.25,
     aisle: 'Produce',
     staple: true,
   },
   dill: {
     unit: 'tbsp',
     packSize: 8,
-    price: 2.5,
+    price: 2.25,
     aisle: 'Produce',
     staple: true,
   },
@@ -504,7 +505,7 @@ export const foodRecords = {
   butter: {
     unit: 'tbsp',
     packSize: 32,
-    price: 5,
+    price: 3.75,
     aisle: 'Dairy',
     staple: true,
     contains: ['milk'],
@@ -517,7 +518,7 @@ export const foodRecords = {
   mozzarella: {
     unit: 'oz',
     packSize: 8,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Dairy',
     shelfLife: 14,
     shelf: 'Dairy',
@@ -531,7 +532,7 @@ export const foodRecords = {
   ricotta: {
     unit: 'oz',
     packSize: 15,
-    price: 4,
+    price: 3.5,
     aisle: 'Dairy',
     shelfLife: 7,
     shelf: 'Dairy',
@@ -545,7 +546,7 @@ export const foodRecords = {
   'cheddar cheese': {
     unit: 'oz',
     packSize: 8,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Dairy',
     shelfLife: 25,
     shelf: 'Dairy',
@@ -559,7 +560,7 @@ export const foodRecords = {
   'sour cream': {
     unit: 'oz',
     packSize: 16,
-    price: 3,
+    price: 2.5,
     aisle: 'Dairy',
     shelfLife: 14,
     shelf: 'Dairy',
@@ -573,7 +574,7 @@ export const foodRecords = {
   'swiss cheese': {
     unit: 'oz',
     packSize: 8,
-    price: 4,
+    price: 3,
     aisle: 'Dairy',
     shelfLife: 25,
     shelf: 'Dairy',
@@ -615,8 +616,8 @@ export const foodRecords = {
   },
   flour: {
     unit: 'tbsp',
-    packSize: 100,
-    price: 2.5,
+    packSize: 290,
+    price: 2.65,
     aisle: 'Cupboard',
     staple: true,
     contains: ['wheat'],
@@ -624,14 +625,14 @@ export const foodRecords = {
   sugar: {
     unit: 'tsp',
     packSize: 432,
-    price: 3,
+    price: 3.7,
     aisle: 'Cupboard',
     staple: true,
   },
   bread: {
     unit: 'loaf',
     packSize: 1,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Bakery',
     shelfLife: 6,
     shelf: 'Bakery',
@@ -647,7 +648,7 @@ export const foodRecords = {
   'bread crumbs': {
     unit: 'cup',
     packSize: 4,
-    price: 3,
+    price: 2.25,
     aisle: 'Cupboard',
     staple: true,
     contains: ['wheat'],
@@ -657,7 +658,7 @@ export const foodRecords = {
   macaroni: {
     unit: 'box',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Pasta and grains',
     contains: ['wheat'],
@@ -670,7 +671,7 @@ export const foodRecords = {
   spaghetti: {
     unit: 'box',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Pasta and grains',
     contains: ['wheat'],
@@ -683,7 +684,7 @@ export const foodRecords = {
   'flour tortillas': {
     unit: 'pack',
     packSize: 1,
-    price: 3.5,
+    price: 2.75,
     aisle: 'Bakery',
     shelfLife: 14,
     shelf: 'Bakery',
@@ -757,7 +758,7 @@ export const foodRecords = {
   'hamburger buns': {
     unit: 'pack',
     packSize: 1,
-    price: 3.5,
+    price: 2.25,
     aisle: 'Bakery',
     shelfLife: 6,
     shelf: 'Bakery',
@@ -869,7 +870,7 @@ export const foodRecords = {
   'diced tomatoes': {
     unit: 'can',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Cans and jars',
     photo: {
@@ -912,7 +913,7 @@ export const foodRecords = {
   'chicken broth': {
     unit: 'cup',
     packSize: 4,
-    price: 3,
+    price: 2.25,
     aisle: 'Cupboard',
     soldAs: 'carton',
     shelf: 'Cans and jars',
@@ -927,7 +928,7 @@ export const foodRecords = {
   'beef broth': {
     unit: 'cup',
     packSize: 4,
-    price: 3.5,
+    price: 2.5,
     aisle: 'Cupboard',
     soldAs: 'carton',
     shelf: 'Cans and jars',
@@ -942,7 +943,7 @@ export const foodRecords = {
   mayonnaise: {
     unit: 'cup',
     packSize: 4,
-    price: 5.5,
+    price: 4.5,
     aisle: 'Cupboard',
     staple: true,
     contains: ['eggs'],
@@ -960,7 +961,7 @@ export const foodRecords = {
   honey: {
     unit: 'tbsp',
     packSize: 16,
-    price: 6,
+    price: 5,
     aisle: 'Cupboard',
     staple: true,
     contains: ['honey'],
@@ -1002,7 +1003,7 @@ export const foodRecords = {
   'soy sauce': {
     unit: 'tbsp',
     packSize: 30,
-    price: 3.5,
+    price: 2.75,
     aisle: 'Cupboard',
     staple: true,
     contains: ['wheat', 'soy'],
@@ -1049,7 +1050,7 @@ export const foodRecords = {
   'white wine': {
     unit: 'cup',
     packSize: 3,
-    price: 8,
+    price: 10.5,
     aisle: 'Cupboard',
     soldAs: 'bottle',
     shelf: 'Snacks and more',
@@ -1088,7 +1089,7 @@ export const foodRecords = {
   'frozen mixed vegetables': {
     unit: 'bag',
     packSize: 1,
-    price: 3,
+    price: 1.75,
     aisle: 'Frozen',
     shelf: 'Frozen',
     photo: {
@@ -1139,14 +1140,14 @@ export const foodRecords = {
   'garlic powder': {
     unit: 'tsp',
     packSize: 20,
-    price: 3,
+    price: 2,
     aisle: 'Cupboard',
     staple: true,
   },
   'onion powder': {
     unit: 'tsp',
     packSize: 20,
-    price: 3,
+    price: 2,
     aisle: 'Cupboard',
     staple: true,
   },
@@ -1174,7 +1175,7 @@ export const foodRecords = {
   tuna: {
     unit: 'can',
     packSize: 1,
-    price: 2,
+    price: 1.25,
     aisle: 'Cupboard',
     shelf: 'Fish',
     contains: ['fish', 'soy'],
@@ -1202,7 +1203,7 @@ export const foodRecords = {
   avocado: {
     unit: 'whole',
     packSize: 1,
-    price: 1.5,
+    price: 1.25,
     aisle: 'Produce',
     shelfLife: 4,
     shelf: 'Fruit',
@@ -1268,7 +1269,7 @@ export const foodRecords = {
   shrimp: {
     unit: 'lb',
     packSize: 1,
-    price: 9,
+    price: 9.5,
     aisle: 'Meat',
     shelfLife: 2,
     shelf: 'Fish',
@@ -1282,7 +1283,7 @@ export const foodRecords = {
   'white fish': {
     unit: 'lb',
     packSize: 1,
-    price: 8,
+    price: 10,
     aisle: 'Meat',
     shelfLife: 2,
     shelf: 'Fish',
@@ -1338,7 +1339,7 @@ export const foodRecords = {
   'whole chicken': {
     unit: 'whole',
     packSize: 1,
-    price: 8,
+    price: 9,
     aisle: 'Meat',
     shelfLife: 2,
     shelf: 'Meat',
@@ -1451,7 +1452,7 @@ export const foodRecords = {
   zucchini: {
     unit: 'whole',
     packSize: 1,
-    price: 0.9,
+    price: 0.75,
     aisle: 'Produce',
     shelfLife: 7,
     shelf: 'Vegetables',
@@ -1464,7 +1465,7 @@ export const foodRecords = {
   eggplant: {
     unit: 'whole',
     packSize: 1,
-    price: 2.25,
+    price: 1.9,
     aisle: 'Produce',
     shelfLife: 6,
     shelf: 'Vegetables',
@@ -1477,7 +1478,7 @@ export const foodRecords = {
   'sweet potatoes': {
     unit: 'lb',
     packSize: 1,
-    price: 1.25,
+    price: 1.1,
     aisle: 'Produce',
     shelf: 'Vegetables',
     photo: {
@@ -1515,7 +1516,7 @@ export const foodRecords = {
   'brussels sprouts': {
     unit: 'lb',
     packSize: 1,
-    price: 3,
+    price: 2.4,
     aisle: 'Produce',
     shelfLife: 7,
     shelf: 'Vegetables',
@@ -1528,7 +1529,7 @@ export const foodRecords = {
   cabbage: {
     unit: 'head',
     packSize: 1,
-    price: 2.75,
+    price: 2,
     aisle: 'Produce',
     shelfLife: 21,
     shelf: 'Vegetables',
@@ -1541,7 +1542,7 @@ export const foodRecords = {
   'butternut squash': {
     unit: 'whole',
     packSize: 1,
-    price: 3.5,
+    price: 2.75,
     aisle: 'Produce',
     shelf: 'Vegetables',
     photo: {
@@ -1566,7 +1567,7 @@ export const foodRecords = {
   strawberries: {
     unit: 'lb',
     packSize: 1,
-    price: 3.5,
+    price: 4.5,
     aisle: 'Produce',
     shelfLife: 4,
     shelf: 'Fruit',
@@ -1592,14 +1593,14 @@ export const foodRecords = {
   cilantro: {
     unit: 'tbsp',
     packSize: 8,
-    price: 1.25,
+    price: 1,
     aisle: 'Produce',
     staple: true,
   },
   'cream cheese': {
     unit: 'oz',
     packSize: 8,
-    price: 2.5,
+    price: 2,
     aisle: 'Dairy',
     shelfLife: 28,
     shelf: 'Dairy',
@@ -1719,7 +1720,7 @@ export const foodRecords = {
   'hot dog buns': {
     unit: 'pack',
     packSize: 1,
-    price: 2.5,
+    price: 2.25,
     aisle: 'Bakery',
     shelfLife: 6,
     shelf: 'Bakery',
@@ -1823,7 +1824,7 @@ export const foodRecords = {
   olives: {
     unit: 'can',
     packSize: 1,
-    price: 2,
+    price: 2.25,
     aisle: 'Cupboard',
     shelf: 'Cans and jars',
     photo: {
@@ -2081,7 +2082,7 @@ export const foodRecords = {
   grapes: {
     unit: 'lb',
     packSize: 2,
-    price: 5,
+    price: 6,
     aisle: 'Produce',
     shelfLife: 8,
     shelf: 'Fruit',
@@ -2094,7 +2095,7 @@ export const foodRecords = {
   blueberries: {
     unit: 'cup',
     packSize: 2,
-    price: 3.5,
+    price: 4.25,
     aisle: 'Produce',
     shelfLife: 8,
     soldAs: 'pint',
@@ -2108,7 +2109,7 @@ export const foodRecords = {
   raspberries: {
     unit: 'cup',
     packSize: 1.5,
-    price: 3.5,
+    price: 3,
     aisle: 'Produce',
     shelfLife: 4,
     soldAs: 'pack',
@@ -2161,7 +2162,7 @@ export const foodRecords = {
   mango: {
     unit: 'whole',
     packSize: 1,
-    price: 1.25,
+    price: 1.75,
     aisle: 'Produce',
     shelfLife: 6,
     shelf: 'Fruit',
@@ -2187,7 +2188,7 @@ export const foodRecords = {
   cherries: {
     unit: 'lb',
     packSize: 1,
-    price: 4.5,
+    price: 4.75,
     aisle: 'Produce',
     shelfLife: 6,
     shelf: 'Fruit',
@@ -2252,7 +2253,7 @@ export const foodRecords = {
   'red onion': {
     unit: 'whole',
     packSize: 1,
-    price: 1,
+    price: 0.85,
     aisle: 'Produce',
     shelfLife: 30,
     shelf: 'Vegetables',
@@ -2292,7 +2293,7 @@ export const foodRecords = {
   cauliflower: {
     unit: 'head',
     packSize: 1,
-    price: 3,
+    price: 3.5,
     aisle: 'Produce',
     shelfLife: 8,
     shelf: 'Vegetables',
@@ -2305,7 +2306,7 @@ export const foodRecords = {
   kale: {
     unit: 'bunch',
     packSize: 1,
-    price: 1.75,
+    price: 1.5,
     aisle: 'Produce',
     shelfLife: 6,
     shelf: 'Vegetables',
@@ -2410,7 +2411,7 @@ export const foodRecords = {
   'yellow squash': {
     unit: 'whole',
     packSize: 1,
-    price: 0.9,
+    price: 0.75,
     aisle: 'Produce',
     shelfLife: 7,
     shelf: 'Vegetables',
@@ -2423,7 +2424,7 @@ export const foodRecords = {
   mint: {
     unit: 'tbsp',
     packSize: 8,
-    price: 2.5,
+    price: 2.25,
     aisle: 'Produce',
     shelfLife: 7,
     soldAs: 'pack',
@@ -2479,7 +2480,7 @@ export const foodRecords = {
   'chicken drumsticks': {
     unit: 'lb',
     packSize: 1,
-    price: 2,
+    price: 1.75,
     aisle: 'Meat',
     shelfLife: 2,
     shelf: 'Meat',
@@ -2508,7 +2509,7 @@ export const foodRecords = {
   steak: {
     unit: 'lb',
     packSize: 1,
-    price: 11,
+    price: 13,
     aisle: 'Meat',
     shelfLife: 3,
     shelf: 'Meat',
@@ -2536,7 +2537,7 @@ export const foodRecords = {
   'beef roast': {
     unit: 'lb',
     packSize: 1,
-    price: 7,
+    price: 9.5,
     aisle: 'Meat',
     shelfLife: 4,
     shelf: 'Meat',
@@ -2550,7 +2551,7 @@ export const foodRecords = {
   lamb: {
     unit: 'lb',
     packSize: 1,
-    price: 9,
+    price: 10,
     aisle: 'Meat',
     shelfLife: 3,
     shelf: 'Meat',
@@ -2752,7 +2753,7 @@ export const foodRecords = {
   provolone: {
     unit: 'oz',
     packSize: 8,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Dairy',
     shelfLife: 21,
     shelf: 'Dairy',
@@ -2766,7 +2767,7 @@ export const foodRecords = {
   'pepper jack': {
     unit: 'oz',
     packSize: 8,
-    price: 3.5,
+    price: 2.9,
     aisle: 'Dairy',
     shelfLife: 28,
     shelf: 'Dairy',
@@ -2780,7 +2781,7 @@ export const foodRecords = {
   'american cheese': {
     unit: 'oz',
     packSize: 8,
-    price: 3,
+    price: 2.4,
     aisle: 'Dairy',
     shelfLife: 40,
     shelf: 'Dairy',
@@ -2808,7 +2809,7 @@ export const foodRecords = {
   'half and half': {
     unit: 'cup',
     packSize: 2,
-    price: 2.5,
+    price: 2.25,
     aisle: 'Dairy',
     shelfLife: 10,
     soldAs: 'pint',
@@ -2930,7 +2931,7 @@ export const foodRecords = {
   naan: {
     unit: 'pack',
     packSize: 1,
-    price: 3.5,
+    price: 3,
     aisle: 'Bakery',
     shelfLife: 7,
     shelf: 'Bakery',
@@ -3277,7 +3278,7 @@ export const foodRecords = {
   'vegetable broth': {
     unit: 'cup',
     packSize: 4,
-    price: 2.5,
+    price: 2.25,
     aisle: 'Cupboard',
     soldAs: 'carton',
     shelf: 'Cans and jars',
@@ -3379,7 +3380,7 @@ export const foodRecords = {
   'red wine': {
     unit: 'cup',
     packSize: 3,
-    price: 8,
+    price: 10.5,
     aisle: 'Cupboard',
     soldAs: 'bottle',
     shelf: 'Snacks and more',
@@ -3419,7 +3420,7 @@ export const foodRecords = {
   orzo: {
     unit: 'box',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Pasta and grains',
     contains: ['wheat'],
@@ -3432,7 +3433,7 @@ export const foodRecords = {
   penne: {
     unit: 'box',
     packSize: 1,
-    price: 1.75,
+    price: 1.4,
     aisle: 'Cupboard',
     shelf: 'Pasta and grains',
     contains: ['wheat'],
@@ -3558,7 +3559,7 @@ export const foodRecords = {
   walnuts: {
     unit: 'cup',
     packSize: 2,
-    price: 5,
+    price: 5.25,
     aisle: 'Cupboard',
     soldAs: 'bag',
     shelf: 'Snacks and more',
@@ -3741,7 +3742,7 @@ export const foodRecords = {
   cashews: {
     unit: 'cup',
     packSize: 2,
-    price: 6,
+    price: 5,
     aisle: 'Cupboard',
     soldAs: 'bag',
     shelf: 'Cans and jars',
