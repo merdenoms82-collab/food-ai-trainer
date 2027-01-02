@@ -55,8 +55,13 @@
   gap: 28px 18px;
 }
 
-.card-grid > p {
+.card-grid > p,
+.card-grid__more {
   grid-column: 1 / -1;
+}
+
+.card-grid__more {
+  justify-self: center;
 }
 
 .card {
@@ -216,8 +221,4 @@
   main .card-grid {
     grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   }
-}
-
-.list .staple .chip + .chip {
-  margin-left: -4px;
 }

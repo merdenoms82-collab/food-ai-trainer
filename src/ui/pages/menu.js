@@ -1,7 +1,7 @@
 /** Every dish, with search and filters. Pick a day, tap Add, and the next day is up. */
 import { isMeatless } from '../../domain/assistant.js';
 import { isSideDish, recipeById } from '../../domain/catalog.js';
-import { isQuick, score } from '../../domain/planner.js';
+import { isQuick, mixMeats, score } from '../../domain/planner.js';
 import { durationLabel } from '../../domain/scaling.js';
 import {
   OPEN,
@@ -31,8 +31,8 @@ import {
   favoriteButton,
   mealsLabel,
   plate,
-  ratingWithSource,
   selectOptions,
+  stars,
 } from '../components.js';
 import { on } from '../events.js';
 import { goTo, isShowing, refresh, refreshTabs, saveKitchen } from '../screen.js';
@@ -92,6 +92,9 @@ const SORT_OPTIONS = [
   ['name', 'A to Z'],
 ];
 
+/** Dishes drawn at once. The rest come with "Show more". */
+const PAGE_SIZE = 24;
+
 const view = {
   /** @type {import('../../types.js').Meal} */
   meal: 'dinner',
@@ -102,6 +105,7 @@ const view = {
   sort: 'best',
   /** @type {Set<string>} */
   filters: new Set(),
+  shown: PAGE_SIZE,
 };
 
 const nextOpenDay = () => {
@@ -153,11 +157,12 @@ function findRecipes() {
       [...view.filters].every((filter) => FILTERS[filter].matches(recipe, usage)),
     );
   const sortKey = SORT_KEYS[view.sort];
-  return results.sort(
+  results.sort(
     sortKey
       ? (a, b) => sortKey(a) - sortKey(b)
       : (a, b) => a.recipe.name.localeCompare(b.recipe.name),
   );
+  return view.sort === 'best' && !query ? mixMeats(results) : results;
 }
 
 const daysPlannedWith = (recipe) =>
@@ -195,9 +200,9 @@ function menuItem({ recipe, usage }) {
       <button class="card" data-click="open-recipe" data-recipe="${recipe.id}">
         ${plate(recipe)}
         <b>${recipe.name}</b>
+        <span class="small muted">${stars(recipe)} ${time}</span>
         <span class="small positive">${costEach(recipe)}</span>
-        <span class="small muted">${shopping}, ${time}</span>
-        <span class="small muted">${ratingWithSource(recipe)}</span>
+        <span class="small muted">${shopping}</span>
       </button>
       ${favoriteButton(recipe, store.kitchen.favorites[recipe.id])}
       ${canAdd && html`<div class="menu-item__add" data-add="${recipe.id}">${addButton(recipe)}</div>`}
@@ -223,10 +228,24 @@ function resultCount(count) {
   return hidden ? `${shown}, ${hidden} hidden for your household` : shown;
 }
 
+function resultCards(results) {
+  const more = results.length - view.shown;
+  return html`
+    ${results.slice(0, view.shown).map(menuItem)}
+    ${
+      more > 0 &&
+      html`<button class="button button--secondary card-grid__more" data-click="show-more">
+        Show ${Math.min(more, PAGE_SIZE)} more
+      </button>`
+    }
+  `;
+}
+
 /** Redraws the dishes only, so that typing in the search field is not interrupted. */
-function refreshResults() {
+function refreshResults({ fromStart = true } = {}) {
+  if (fromStart) view.shown = PAGE_SIZE;
   const results = findRecipes();
-  render($('#results'), results.length ? html`${results.map(menuItem)}` : nothingFound());
+  render($('#results'), results.length ? resultCards(results) : nothingFound());
   $('#result-count').textContent = resultCount(results.length);
   $('#filter-button').textContent = filterLabel();
   const showButton = $('#show-results');
@@ -306,7 +325,7 @@ export function menuPage() {
         </div>
         <span class="muted small" id="result-count" role="status">${resultCount(results.length)}</span>
       </div>
-      <div class="card-grid" id="results">${results.length ? results.map(menuItem) : nothingFound()}</div>
+      <div class="card-grid" id="results">${results.length ? resultCards(results) : nothingFound()}</div>
       <div><a class="button button--secondary" href="#week">See my week</a></div>
     </div>
   `;
@@ -373,6 +392,7 @@ function toggleSideDish(recipe) {
 
 /** Opens the menu for a day, such as from "Pick a meal" on the week page. */
 export function openMenu({ date, meal = 'dinner', category }) {
+  view.shown = PAGE_SIZE;
   if (meal !== view.meal || category) view.category = category ?? 'all';
   view.meal = meal;
   view.date = date;
@@ -390,6 +410,7 @@ on('click', {
   'select-meal'({ meal }) {
     view.meal = meal;
     view.category = 'all';
+    view.shown = PAGE_SIZE;
     view.date = nextOpenDay();
     refresh();
   },
@@ -402,9 +423,15 @@ on('click', {
     pressOnly('[data-category]', (data) => data.category === category);
     refreshResults();
   },
+  'show-more'() {
+    const first = view.shown;
+    view.shown += PAGE_SIZE;
+    refreshResults({ fromStart: false });
+    $$('#results .card')[first]?.focus({ preventScroll: true });
+  },
   'open-filters'() {
     openSheet(filterSheet());
-    refreshResults();
+    refreshResults({ fromStart: false });
   },
   'toggle-filter'({ filter }) {
     if (!view.filters.delete(filter)) view.filters.add(filter);
@@ -430,7 +457,7 @@ on('click', {
     else favorites[recipe] = true;
     saveKitchen();
     pressOnly(`.favorite[data-recipe="${recipe}"]`, () => favorites[recipe]);
-    if (view.filters.has('favorites') && isShowing('menu')) refreshResults();
+    if (view.filters.has('favorites') && isShowing('menu')) refreshResults({ fromStart: false });
   },
 });
 

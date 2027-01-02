@@ -9,6 +9,7 @@ import {
   stapleCost,
   staplesToCheck,
 } from '../../domain/staples.js';
+import { isFramed, isPhone } from '../../lib/device.js';
 import { $ } from '../../lib/dom.js';
 import { html } from '../../lib/html.js';
 import { aboutDollars, countOf, dollarsAndCents, round2 } from '../../lib/text.js';
@@ -78,20 +79,15 @@ function staplesSection() {
     <section class="panel">
       <h2>Do you have these?</h2>
       <p>
-        Your week also uses ${countOf(staples.length, 'staple')}. They are not in the total above. All
-        of them new would be ${aboutDollars(most)}. DarsNest asks once, then remembers.
+        Your week also uses ${countOf(staples.length, 'staple')}, not counted in the total. Tap what
+        you are out of and it goes on the list.
       </p>
-      <div><button class="button button--secondary" data-click="have-all-staples">I have all of these</button></div>
-      <ul class="list">${staples.map(
-        ({ key, name, price, usedIn }) => html`<li class="staple">
-          <span class="grow">
-            <b>${name}</b> <span class="muted">${dollarsAndCents(price)}</span><br>
-            <span class="small muted">${usedIn[0]}${usedIn.length > 1 && ` and ${usedIn.length - 1} more`}</span>
-          </span>
-          <button class="chip" data-click="have-staple" data-staple="${key}" aria-label="I have ${name}">Have it</button>
-          <button class="chip" data-click="buy-staple" data-staple="${key}" aria-label="Add ${name} to the list">Add</button>
-        </li>`,
-      )}</ul>
+      <div class="chips chips--wrap">${staples.map(
+        ({ key, name }) =>
+          html`<button class="chip" data-click="buy-staple" data-staple="${key}" aria-label="I am out of ${name}">${name}</button>`,
+      )}</div>
+      <div><button class="button button--secondary" data-click="have-all-staples">I have the rest</button></div>
+      <p class="muted small">DarsNest remembers, so it will not ask again. All of them new would be ${aboutDollars(most)}.</p>
     </section>
   `;
 }
@@ -118,6 +114,10 @@ export function shopPage() {
         }</p>
       </div>
       ${conflictNote()}
+      ${
+        total > 0 &&
+        html`<div><button class="button button--secondary" data-click="send-list">Send the list</button></div>`
+      }
       <div class="list">
         ${AISLES.map((aisle) =>
           aisleSection(
@@ -137,7 +137,6 @@ export function shopPage() {
         <button class="button" data-click="put-away" ${checked ? '' : 'disabled'}>
           ${checked ? `Put ${checked} away` : 'Tick what you bought'}
         </button>
-        ${total > 0 && html`<button class="button button--secondary" data-click="copy-list">Copy list</button>`}
       </div>
       <p class="muted small">
         Tick what you bought and put it away. Food goes into your pantry with a use-by estimate.
@@ -146,13 +145,24 @@ export function shopPage() {
   `;
 }
 
-const listAsText = () =>
-  [
-    ...planShopping().purchases.map(
-      ({ food, packs }) => `${foodTitle(food)}, ${packLabel(food, packs)}`,
-    ),
-    ...store.kitchen.extras.map(({ name }) => name),
-  ].join('\n');
+/** The list by aisle, leaving out what is already ticked. */
+function listAsText() {
+  const { checkedOff, extras } = store.kitchen;
+  const purchases = planShopping().purchases.filter(({ food }) => !checkedOff[food]);
+  const sections = AISLES.map((aisle) => [
+    aisle,
+    purchases
+      .filter(({ food }) => foods[food].aisle === aisle)
+      .map(({ food, packs }) => `${foodTitle(food)}, ${packLabel(food, packs)}`),
+  ]);
+  sections.push(['Also', extras.filter(({ checked }) => !checked).map(({ name }) => name)]);
+  return sections
+    .filter(([, lines]) => lines.length)
+    .map(([title, lines]) => [title.toUpperCase(), ...lines].join('\n'))
+    .join('\n\n');
+}
+
+const canShare = () => isPhone && !isFramed && Boolean(navigator.share);
 
 on('click', {
   'put-away'() {
@@ -173,11 +183,6 @@ on('click', {
     refresh({ toTop: true });
     toast(`${bought.length + extras.length} put away`, { canUndo: true });
   },
-  'have-staple'({ staple }) {
-    markUndo();
-    haveStaple(staple);
-    refresh();
-  },
   'buy-staple'({ staple: key }) {
     markUndo();
     const staple = staplesForWeek().find((entry) => entry.key === key);
@@ -197,11 +202,23 @@ on('click', {
     refresh();
     toast(`${name} removed`, { canUndo: true });
   },
-  async 'copy-list'() {
+  async 'send-list'() {
     const text = listAsText();
+    if (!text) {
+      toast('Everything is ticked');
+      return;
+    }
+    if (canShare()) {
+      try {
+        await navigator.share({ title: 'Shopping list', text });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
     try {
       await navigator.clipboard.writeText(text);
-      toast('List copied');
+      toast('List copied. Paste it in a message');
     } catch {
       // Without clipboard access, the list is shown ready to copy by hand.
       openSheet(html`

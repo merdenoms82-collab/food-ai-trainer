@@ -191,6 +191,10 @@ select.button {
   box-shadow: inset 0 0 0 1px var(--color-line);
 }
 
+.segmented--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .segmented button {
   min-height: var(--target);
   border-radius: 9px;

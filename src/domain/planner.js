@@ -95,6 +95,20 @@ const SANDWICH =
   /sandwich|burger|slider|panini|wrap|cheesesteak|dogs\b|gyro|pita|melt|grilled cheese/i;
 const mainMeat = (recipe) =>
   recipe.ingredients.find(({ food }) => foods[food].aisle === 'Meat')?.food ?? '';
+
+const NEIGHBORS = 3;
+/** Reorders ranked dishes so that the same meat does not fill a screen. The best one stays first. */
+export function mixMeats(ranked) {
+  const waiting = [...ranked];
+  const mixed = [];
+  while (waiting.length) {
+    const nearby = mixed.slice(-NEIGHBORS).map(({ recipe }) => mainMeat(recipe));
+    const index = waiting.findIndex(({ recipe }) => !nearby.includes(mainMeat(recipe)));
+    mixed.push(...waiting.splice(Math.max(index, 0), 1));
+  }
+  return mixed;
+}
+
 const countWhere = (list, test) => list.filter(test).length;
 
 /** Keeps a week varied: not the same meat or cuisine twice running, and not all sandwiches. */

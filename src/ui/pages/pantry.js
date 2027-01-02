@@ -2,7 +2,7 @@ import { foodTitle, foods, quantityLabel } from '../../domain/catalog.js';
 import { foodsInRecipes, stepFor } from '../../domain/pantry.js';
 import { USE_SOON_DAYS } from '../../domain/shopping.js';
 import { byUseBy, daysFromToday, daysLeft, useByLabel } from '../../lib/dates.js';
-import { $ } from '../../lib/dom.js';
+import { $, render } from '../../lib/dom.js';
 import { html } from '../../lib/html.js';
 import { dollars, round2 } from '../../lib/text.js';
 import { markUndo, store } from '../../state/store.js';
@@ -15,6 +15,14 @@ import { toast } from '../toast.js';
 import { expiredNote } from './tonight.js';
 
 const TRACE = 1e-6;
+/** A pantry this long gets a search field. */
+const SEARCH_FROM = 10;
+
+const view = {
+  /** @type {'home' | 'add'} */
+  side: 'home',
+  query: '',
+};
 
 const pantryRow = (usedFoods) => (item) => {
   const { food, quantity, useBy } = item;
@@ -40,25 +48,87 @@ const pantryRow = (usedFoods) => (item) => {
 const pantryGroup = (title, items, usedFoods) =>
   items.length > 0 && html`<h3>${title}</h3><ul>${items.map(pantryRow(usedFoods))}</ul>`;
 
-const otherGroup = (names) =>
-  names.length > 0 &&
+const otherGroup = (names, isMatch) =>
+  names.some(isMatch) &&
   html`
     <h3>Also at home</h3>
     <p class="muted small">No DarsNest recipe uses these yet.</p>
     <ul>${names.map(
-      (name, index) => html`<li>
+      (name, index) =>
+        isMatch(name) &&
+        html`<li>
         <b class="grow">${name}</b>
         <button class="link" data-click="remove-other" data-index="${index}" aria-label="Remove ${name}">Remove</button>
       </li>`,
     )}</ul>
   `;
 
-export function pantryPage() {
+const addFoodSide = () => html`
+  <div class="panel">
+    <h2>What do you have?</h2>
+    <p>Type it like a list. Amounts are optional.</p>
+    ${addFoodForm('pantry-list')}
+  </div>
+  <section class="stack stack--tight">
+    <div>
+      <h2>Quick add</h2>
+      <p class="muted small">Tap a picture to add a usual pack. Tap again for more.</p>
+    </div>
+    ${quickAdd()}
+    <p class="muted small">
+      Photos from Pexels.
+      <button class="link link--inline" data-click="open-food-photos">See each photo</button>
+    </p>
+  </section>
+`;
+
+function pantryList() {
   const { pantry, otherItems } = store.kitchen;
-  const items = pantry.filter(({ quantity }) => quantity > TRACE).sort(byUseBy);
+  const query = view.query.trim().toLowerCase();
+  const isMatch = (name) => name.toLowerCase().includes(query);
+  const items = pantry
+    .filter(({ food, quantity }) => quantity > TRACE && isMatch(food))
+    .sort(byUseBy);
   const isExpired = ({ useBy }) => daysLeft(useBy) < 0;
   const isSoon = (item) => !isExpired(item) && daysLeft(item.useBy) <= USE_SOON_DAYS;
   const usedFoods = foodsInRecipes();
+  if (!items.length && !otherItems.some(isMatch)) {
+    return html`<p class="muted">${
+      query ? `No ${view.query.trim()} at home.` : 'Nothing here yet. Tap Add food to start.'
+    }</p>`;
+  }
+  return html`
+    ${!query && expiredNote()}
+    ${pantryGroup('Past its date', items.filter(isExpired), usedFoods)}
+    ${pantryGroup('Use soon', items.filter(isSoon), usedFoods)}
+    ${pantryGroup(
+      'Fresh',
+      items.filter((item) => item.useBy && !isSoon(item) && !isExpired(item)),
+      usedFoods,
+    )}
+    ${pantryGroup(
+      'Cupboard',
+      items.filter(({ useBy }) => !useBy),
+      usedFoods,
+    )}
+    ${otherGroup(otherItems, isMatch)}
+  `;
+}
+
+const homeSide = (count) => html`
+  ${
+    count >= SEARCH_FROM &&
+    html`<input class="field" id="pantry-search" type="search" placeholder="Find a food"
+      aria-label="Find a food at home" value="${view.query}" data-input="search-pantry">`
+  }
+  <div class="list" id="pantry-items">${pantryList()}</div>
+`;
+
+export function pantryPage() {
+  const { pantry, otherItems } = store.kitchen;
+  const items = pantry.filter(({ quantity }) => quantity > TRACE);
+  const count = items.length + otherItems.length;
+  if (count < SEARCH_FROM) view.query = '';
   const value = items.reduce(
     (sum, { food, quantity }) => sum + (quantity * foods[food].price) / foods[food].packSize,
     0,
@@ -68,42 +138,20 @@ export function pantryPage() {
       <div>
         <h1>About ${dollars(value)} of food at home</h1>
         <p class="muted page__intro">
-          ${things(items.length + otherItems.length)}, soonest to go first. Oils, spices and other
+          ${things(count)}, soonest to go first. Oils, spices and other
           staples are checked on the Shop page.
         </p>
       </div>
-      <div class="panel">
-        <h2>What do you have?</h2>
-        <p>Type it like a list. Amounts are optional.</p>
-        ${addFoodForm('pantry-list')}
-      </div>
-      <section class="stack stack--tight">
-        <div>
-          <h2>Quick add</h2>
-          <p class="muted small">Tap a picture to add a usual pack. Tap again for more.</p>
-        </div>
-        ${quickAdd()}
-        <p class="muted small">
-          Photos from Pexels.
-          <button class="link link--inline" data-click="open-food-photos">See each photo</button>
-        </p>
-      </section>
-      <div class="list">
-        ${expiredNote()}
-        ${pantryGroup('Past its date', items.filter(isExpired), usedFoods)}
-        ${pantryGroup('Use soon', items.filter(isSoon), usedFoods)}
-        ${pantryGroup(
-          'Fresh',
-          items.filter((item) => item.useBy && !isSoon(item) && !isExpired(item)),
-          usedFoods,
+      <div class="segmented segmented--two" role="group" aria-label="Pantry">
+        ${[
+          ['home', 'At home'],
+          ['add', 'Add food'],
+        ].map(
+          ([side, label]) =>
+            html`<button data-click="show-pantry-side" data-side="${side}" aria-pressed="${String(side === view.side)}">${label}</button>`,
         )}
-        ${pantryGroup(
-          'Cupboard',
-          items.filter(({ useBy }) => !useBy),
-          usedFoods,
-        )}
-        ${otherGroup(otherItems)}
       </div>
+      ${view.side === 'add' ? addFoodSide() : homeSide(count)}
     </div>
   `;
 }
@@ -197,9 +245,21 @@ on('click', {
   'set-use-by': ({ days, index }) =>
     setUseBy(index, days === '' ? null : daysFromToday(Number(days))),
   'open-food-photos': () => openSheet(foodPhotosSheet()),
+  'show-pantry-side'({ side }) {
+    view.side = side;
+    refresh();
+  },
   'go-to-add-food'() {
+    view.side = 'add';
     goTo('pantry');
     window.addEventListener('hashchange', () => $('#pantry-list')?.focus(), { once: true });
+  },
+});
+
+on('input', {
+  'search-pantry'(_, { value }) {
+    view.query = value;
+    render($('#pantry-items'), pantryList());
   },
 });
 
